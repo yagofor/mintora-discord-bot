@@ -41,8 +41,8 @@
     "test:watch": "vitest"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.6",
-    "vitest": "5.1.0",
+    "@biomejs/biome": "2.6.9",
+    "vitest": "5.1.2",
     "@mintora/db": "workspace:*",
     "drizzle-orm": "0.45.4"
   }

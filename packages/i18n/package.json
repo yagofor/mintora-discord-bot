@@ -9,6 +9,6 @@
   },
   "dependencies": {
     "@mintora/config": "workspace:*",
-    "i18next": "27.0.0"
+    "i18next": "27.2.10"
   }
 }
