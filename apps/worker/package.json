@@ -16,7 +16,7 @@
     "@mintora/db": "workspace:*",
     "@mintora/discord-ui": "workspace:*",
     "@mintora/i18n": "workspace:*",
-    "croner": "11.0.0",
+    "croner": "11.0.1",
     "discord.js": "14.28.1",
     "drizzle-orm": "0.45.4",
     "pg": "8.23.1"
