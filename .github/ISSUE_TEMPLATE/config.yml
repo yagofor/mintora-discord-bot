@@ -3,6 +3,3 @@ contact_links:
   - name: Report a security vulnerability
     url: https://github.com/yagofor/mintora-discord-bot/security/advisories/new
     about: Please report security problems privately, not in an issue.
-  - name: Questions and help with the official bot
-    url: https://mintora.yagofor.space
-    about: Join the support server linked on the website.

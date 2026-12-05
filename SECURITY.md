@@ -5,8 +5,8 @@ seriously. Thank you for reporting responsibly.
 
 ## Supported versions
 
-Only the latest code on the `main` branch and the official instance
-([mintora.yagofor.space](https://mintora.yagofor.space)) receive security fixes.
+Only the latest code on the `main` branch and the official Mintora bot receive security
+fixes.
 
 ## How to report a vulnerability
 

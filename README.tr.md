@@ -9,8 +9,7 @@ Para arzı **sınırlı** olan global bir Discord ekonomi botu. Her coin çift k
 ledger'da durur, fiyatlar gerçek bir TÜFE'yi izler ve faizi bir merkez bankası belirler.
 Yetkililer para basabilir ama basmanın görünür ve ölçülebilir bedelleri vardır.
 
-**Sunucuna ekle:** resmî bot [mintora.yagofor.space](https://mintora.yagofor.space)
-adresinde çalışıyor. Bu depo onun kaynak kodunun tamamı; istersen kendi kopyanı da
+Bu depo, resmî Mintora botunun kaynak kodunun tamamıdır; istersen kendi kopyanı da
 çalıştırabilirsin.
 
 - **Gerçek ekonomi:** hazine sağlığı, TÜFE ve enflasyon, Taylor benzeri politika faizi,

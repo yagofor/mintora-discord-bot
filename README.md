@@ -9,9 +9,8 @@ A global Discord economy bot built around a **limited money supply**. Every coin
 double-entry ledger, prices follow a real CPI, and a central bank sets interest rates. Staff
 can print money, but printing has visible, measurable costs.
 
-**Add it to your server:** the official bot runs at
-[mintora.yagofor.space](https://mintora.yagofor.space). This repository is its complete
-source code, and you can run your own instance too.
+This repository is the complete source code of the official Mintora bot, and you can run
+your own instance too.
 
 - **Real economy:** treasury health, CPI and inflation, Taylor-style policy rate, a
   confidence index, the economy "weather", progressive taxes plus VAT, and wealth and
