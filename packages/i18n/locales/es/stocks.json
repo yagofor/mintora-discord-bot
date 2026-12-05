@@ -1,0 +1,89 @@
+{
+  "sectors": {
+    "finance": "Finanzas",
+    "mining": "Minería",
+    "farming": "Agricultura",
+    "fishing": "Pesca",
+    "forestry": "Silvicultura",
+    "food": "Alimentación",
+    "tech": "Tecnología",
+    "energy": "Energía",
+    "realestate": "Inmobiliario",
+    "entertainment": "Entretenimiento",
+    "logistics": "Logística",
+    "gaming": "Videojuegos",
+    "commodity": "Materias primas"
+  },
+  "market": {
+    "title": "Bolsa de valores",
+    "subtitle": "Los precios reaccionan a las noticias, al ciclo económico y a la actividad real de los jugadores",
+    "choose": "Abrir una acción…",
+    "hint": "Las acciones mineras suben cuando los jugadores minan mucho y las de alimentación cuando comen: el mercado refleja la economía real."
+  },
+  "view": {
+    "chart_24h": "Últimas 24 horas",
+    "chart_7d": "Últimos 7 días",
+    "price": "Precio",
+    "market_cap": "Capitalización",
+    "float": "Disponibles",
+    "dividend": "Rentabilidad por dividendo",
+    "sector": "Sector",
+    "position": "Tu posición",
+    "shares_unit": "acciones",
+    "halted": "Negociación suspendida hasta {{until}} (cortacircuitos)",
+    "fees": "0,5 % de comisión · 0,2 % de diferencial · 10 % de impuesto sobre ganancias"
+  },
+  "portfolio": {
+    "title": "Cartera",
+    "subtitle": "Valor {{value}} · {{pnl}}",
+    "empty": "Aún no tienes acciones.",
+    "recent": "Operaciones recientes"
+  },
+  "orders": {
+    "title": "Órdenes",
+    "none": "No hay órdenes abiertas.",
+    "hint": "Las órdenes límite y stop se ejecutan solas cuando se alcanza el precio (nivel 30).",
+    "cancel": "Cancelar una orden…",
+    "placed": "Orden #{{id}} creada.",
+    "types": {
+      "limit": "límite",
+      "stop": "stop"
+    }
+  },
+  "ipo": {
+    "title": "OPV",
+    "banner": "OPV abierta: {{names}}",
+    "none": "No hay ninguna OPV ahora mismo.",
+    "hint": "Si una OPV tiene sobredemanda, las acciones se reparten a prorrata y se devuelve el resto.",
+    "subscribe": "Suscribir {{ticker}}",
+    "subscribed": "Suscribiste {{amount}} a la OPV de {{ticker}}."
+  },
+  "trade": {
+    "title": "Operación ejecutada",
+    "quantity": "Cantidad",
+    "bought": "Compraste {{shares}} {{ticker}} por **{{total}}** (comisión {{fee}}).",
+    "sold": "Vendiste {{shares}} {{ticker}} por **{{net}}** (impuesto {{tax}}, ganancia {{profit}})."
+  },
+  "gold": {
+    "reserves": "Reservas de oro",
+    "underground": "⛏️ Quedan **{{grams}} g** bajo tierra · {{mined}} g extraídos hasta ahora",
+    "hint": "El oro es finito. Cuando se imprime dinero o cae la confianza, el oro suele subir.",
+    "refine": "Refinar {{bars}} lingotes → {{grams}} g",
+    "refined": "Refinado en {{grams}} g de oro."
+  },
+  "notify": {
+    "ipo_title": "Asignación de la OPV",
+    "ipo": "Recibiste **{{shares}}** acciones de {{name}} ({{ticker}}). Devuelto: {{refund}}."
+  },
+  "errors": {
+    "unknown": "Símbolo desconocido.",
+    "not_listed": "Esta empresa aún no cotiza.",
+    "halted": "La negociación está suspendida hasta {{until}}.",
+    "float": "Solo hay {{available}} acciones disponibles.",
+    "position": "Posición máxima por jugador: {{limit}} acciones.",
+    "not_enough": "Solo tienes {{have}}.",
+    "liquidity": "La bolsa no puede pagar ahora mismo. Prueba con una cantidad menor.",
+    "no_ipo": "No hay ninguna OPV abierta para esta empresa.",
+    "trade_size": "Una sola orden puede tener como máximo {{limit}} acciones. Divídela en órdenes más pequeñas."
+  }
+}

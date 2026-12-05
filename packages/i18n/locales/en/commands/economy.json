@@ -1,0 +1,30 @@
+{
+  "balance": {
+    "name": "balance",
+    "description": "Wallet, bank and net worth",
+    "options": { "user": { "name": "user", "description": "Show someone else's balance" } }
+  },
+  "daily": { "name": "daily", "description": "Claim your daily reward and grow your streak" },
+  "rewards": { "name": "rewards", "description": "Daily, weekly and monthly rewards" },
+  "pay": {
+    "name": "pay",
+    "description": "Send money to another player (transfer tax applies)",
+    "options": {
+      "user": { "name": "user", "description": "Recipient" },
+      "amount": { "name": "amount", "description": "Amount, e.g. 5000, 2.5k, half" },
+      "note": { "name": "note", "description": "Optional note for the recipient" }
+    }
+  },
+  "bank": { "name": "bank", "description": "Your bank account, capacity and interest" },
+  "deposit": {
+    "name": "deposit",
+    "description": "Move money from your wallet to the bank",
+    "options": { "amount": { "name": "amount", "description": "Amount, e.g. 5000, all, 50%" } }
+  },
+  "withdraw": {
+    "name": "withdraw",
+    "description": "Move money from the bank to your wallet",
+    "options": { "amount": { "name": "amount", "description": "Amount, e.g. 5000, all, 50%" } }
+  },
+  "tax": { "name": "tax", "description": "Tax rates and your tax bracket" }
+}

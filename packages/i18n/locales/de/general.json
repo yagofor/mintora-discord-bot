@@ -1,0 +1,14 @@
+{
+  "botinfo": {
+    "subtitle": "Version {{version}} · eine globale Wirtschaft mit begrenzter Geldmenge",
+    "servers": "Server",
+    "users": "Nutzer",
+    "shard": "Shard",
+    "ping": "Ping",
+    "uptime": "Laufzeit",
+    "memory": "Speicher",
+    "supply": "Geldmenge",
+    "cpi": "Preisindex",
+    "footer": "Jede Münze im Umlauf existiert genau einmal. Nichts wird umsonst gedruckt."
+  }
+}

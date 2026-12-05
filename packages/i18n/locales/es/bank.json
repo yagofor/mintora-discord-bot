@@ -1,0 +1,63 @@
+{
+  "loan": {
+    "title": "Préstamos",
+    "subtitle": "Pide prestado al banco central; devolverlo a tiempo mejora tu puntuación de crédito",
+    "score": "Puntuación de crédito",
+    "limit": "Límite de crédito",
+    "rate": "{{rate}} % al día",
+    "current": "Tu préstamo",
+    "outstanding": "Pendiente",
+    "principal": "capital",
+    "due": "Vence",
+    "status": {
+      "active": "🟢 activo",
+      "overdue": "🔴 vencido"
+    },
+    "overdue_hint": "¡Vencido! Se retiene el 30 % de cada ingreso hasta que lo pagues. El impago significa embargo y bancarrota.",
+    "repay_all": "Pagar todo",
+    "repay": "Pagar…",
+    "offer": "Oferta",
+    "offer_line": "Intereses ≈ {{interest}} · total ≈ {{total}}",
+    "hint": "Los intereses se cobran a diario sobre lo pendiente. Los retrasos dañan tu puntuación.",
+    "choose_term": "Elige un plazo…",
+    "take": "Pedir préstamo",
+    "already": "Ya tienes un préstamo activo.",
+    "over_limit": "Tu límite es {{limit}}.",
+    "none": "No tienes ningún préstamo activo."
+  },
+  "term": {
+    "title": "Depósitos a plazo",
+    "subtitle": "Bloquea dinero a cambio de un interés fijo y más alto",
+    "none": "No tienes depósitos a plazo activos.",
+    "hint": "Romper un depósito antes de tiempo cuesta un 5 % y no paga intereses.",
+    "open": "Bloquear {{days}} días",
+    "break": "Romper un depósito antes de tiempo…",
+    "opened": "Bloqueaste {{amount}}; interés esperado {{expected}}.",
+    "broken": "Depósito roto: se devolvieron {{payout}} (penalización {{penalty}})."
+  },
+  "insurance": {
+    "title": "Seguros",
+    "active_until": "activo hasta {{until}}",
+    "inactive": "sin seguro",
+    "extend": "Ampliar 7 días",
+    "buy": "Contratar 7 días",
+    "types": {
+      "theft": {
+        "name": "Seguro contra robos",
+        "desc": "Reembolsa parte de cada robo"
+      },
+      "business": {
+        "name": "Seguro de negocio",
+        "desc": "Cubre incendios, inspecciones y robos en tus negocios"
+      }
+    }
+  },
+  "notify": {
+    "overdue_title": "Tu préstamo está vencido",
+    "overdue": "Aún debes **{{amount}}**. Ahora se retiene el 30 % de tus ingresos. Paga en {{days}} días para evitar el impago.",
+    "default_title": "Préstamo impagado",
+    "default": "El banco embargó **{{seized}}** de tus cuentas y canceló {{written}}. Estás en bancarrota durante 7 días.",
+    "matured_title": "Depósito a plazo vencido",
+    "matured": "Se abonaron en tu banco {{principal}} + **{{interest}}** de intereses."
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "title": "Bajos fondos",
+  "subtitle": "Mucho riesgo, mucha recompensa",
+  "jailed_until": "🚔 Estás en la cárcel hasta {{until}}",
+  "hint": "Los crímenes fallidos cuestan una multa y pueden mandarte a la cárcel. Las pociones de suerte mejoran tus probabilidades.",
+  "chance": "{{pct}} de probabilidad",
+  "choose": "Elige un crimen…",
+  "bail": "Pagar la fianza ({{price}})",
+  "bail_paid": "Pagaste {{amount}} de fianza y saliste libre.",
+  "fined": "Multa: {{amount}}",
+  "jailed": "En la cárcel hasta {{until}}",
+  "success_title": "¡Huida limpia!",
+  "fail_title": "¡Te pillaron!",
+  "again": "Volver a los bajos fondos",
+  "crimes": {
+    "pickpocket": {
+      "name": "Carterista",
+      "desc": "Poco riesgo, poco botín",
+      "success": "Robaste una cartera sin que nadie se diera cuenta.",
+      "fail": "La víctima te agarró del brazo y llamó a la policía."
+    },
+    "shoplift": {
+      "name": "Hurto en tienda",
+      "desc": "Llévate mercancía de una tienda",
+      "success": "Saliste con la bolsa llena.",
+      "fail": "La alarma sonó en la puerta."
+    },
+    "hack": {
+      "name": "Hackear una empresa",
+      "desc": "Roba cripto de un servidor",
+      "success": "Vaciaste una cartera cripto olvidada.",
+      "fail": "El cortafuegos te rastreó."
+    },
+    "carjack": {
+      "name": "Robar un coche",
+      "desc": "Véndelo a un desguace",
+      "success": "El desguace pagó bien.",
+      "fail": "El coche tenía un localizador GPS."
+    },
+    "bank_job": {
+      "name": "Golpe al banco",
+      "desc": "El gran golpe",
+      "success": "¡Reventaste la cámara acorazada!",
+      "fail": "La puerta de la cámara no cedió y llegaron los GEO."
+    }
+  },
+  "rob": {
+    "success_title": "Robo con éxito",
+    "fail_title": "Robo fallido",
+    "success": "¡Le robaste **{{amount}}** a {{target}}!",
+    "fail": "{{target}} te pilló. Le pagaste {{fine}} de compensación.",
+    "padlock": "El candado de {{target}} te detuvo. Pagaste {{fine}} de compensación.",
+    "insured": "El seguro le reembolsó {{amount}} a la víctima.",
+    "you_passive": "Estás en modo pasivo. Desactívalo en /settings para robar.",
+    "target_passive": "Ese jugador está protegido por el modo pasivo.",
+    "protected": "Ese jugador tiene guardaespaldas.",
+    "recently": "A ese jugador le robaron hace poco. Inténtalo de nuevo {{until}}.",
+    "poor_target": "Tiene menos de {{min}} en la cartera.",
+    "need_cash": "Necesitas al menos {{min}} en la cartera como garantía."
+  },
+  "heist": {
+    "title": "Golpe a la cámara del banco central",
+    "subtitle": "La sala se cierra {{starts}}",
+    "intro": "Reúne una banda de 3 a 6 personas con roles distintos: cada rol diferente aumenta las probabilidades.",
+    "chance": "Probabilidad de éxito {{pct}}",
+    "hint": "Cada miembro necesita 15 de energía. Si falla: multa y 15 minutos de cárcel para todos.",
+    "start": "Empezar el golpe",
+    "won": "¡Golpe con éxito!",
+    "lost": "El golpe fracasó",
+    "loot": "Botín: **{{loot}}** · cada miembro recibe **{{share}}**",
+    "caught": "Pillaron a todos: multa y cárcel para la banda.",
+    "full": "La banda está completa.",
+    "already": "Ya estás en esta banda.",
+    "need_crew": "Necesitáis al menos {{min}} miembros.",
+    "roles": {
+      "hacker": "Hacker",
+      "driver": "Conductor",
+      "muscle": "Matón",
+      "lookout": "Vigía"
+    }
+  },
+  "notify": {
+    "robbed_title": "¡Te han robado!",
+    "robbed": "{{robber}} te robó **{{amount}}** de la cartera.",
+    "defended_title": "Intento de robo frustrado",
+    "defended": "{{robber}} intentó robarte y falló; recibiste {{fine}} de compensación.",
+    "padlock": "Tu candado detuvo a {{robber}}; recibiste {{fine}} de compensación.",
+    "tip": "Guarda el dinero en el banco, compra candados, un guardaespaldas o un seguro contra robos."
+  }
+}

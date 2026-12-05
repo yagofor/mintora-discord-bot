@@ -1,0 +1,66 @@
+{
+  "level": {
+    "name": "level",
+    "description": "Your global level and rewards roadmap",
+    "options": {
+      "user": {
+        "name": "user",
+        "description": "Show another player"
+      }
+    }
+  },
+  "quests": {
+    "name": "quests",
+    "description": "Daily and weekly quests"
+  },
+  "achievements": {
+    "name": "achievements",
+    "description": "Achievements and badges",
+    "options": {
+      "category": {
+        "name": "category",
+        "description": "Category to open",
+        "choices": {
+          "career": "Career",
+          "finance": "Finance",
+          "casino": "Casino",
+          "crime": "Crime",
+          "progress": "Progress"
+        }
+      }
+    }
+  },
+  "season": {
+    "name": "season",
+    "description": "Season pass"
+  },
+  "leaderboard": {
+    "name": "leaderboard",
+    "description": "Server and global leaderboards",
+    "options": {
+      "board": {
+        "name": "board",
+        "description": "Which ranking",
+        "choices": {
+          "networth": "Net worth",
+          "wallet": "Wallet",
+          "level": "Level",
+          "weekly": "Earned this week",
+          "streak": "Daily streak",
+          "season": "Season XP",
+          "achievements": "Achievements",
+          "casino": "Casino profit",
+          "portfolio": "Stock portfolio"
+        }
+      },
+      "scope": {
+        "name": "scope",
+        "description": "This server or everyone",
+        "choices": {
+          "server": "Server",
+          "global": "Global"
+        }
+      }
+    }
+  }
+}

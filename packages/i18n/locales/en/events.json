@@ -1,0 +1,230 @@
+{
+  "types": {
+    "trivia": "Trivia",
+    "math": "Quick math",
+    "chest": "Treasure chest",
+    "boss": "Boss fight",
+    "prediction": "Market prediction",
+    "auction": "Live auction",
+    "wordhunt": "Word hunt",
+    "effect": "Global bonus"
+  },
+  "trivia": {
+    "cpi": {
+      "q": "What does the CPI measure?",
+      "a0": "Stock prices",
+      "a1": "The general price level",
+      "a2": "Interest rates",
+      "a3": "Unemployment"
+    },
+    "inflation": {
+      "q": "Printing a lot of money usually causes…",
+      "a0": "Inflation",
+      "a1": "Deflation",
+      "a2": "Lower prices",
+      "a3": "A stronger currency"
+    },
+    "interest": {
+      "q": "When the central bank raises interest rates, borrowing becomes…",
+      "a0": "Free",
+      "a1": "Cheaper",
+      "a2": "More expensive",
+      "a3": "Illegal"
+    },
+    "dividend": {
+      "q": "What is a dividend?",
+      "a0": "A loan",
+      "a1": "A tax",
+      "a2": "A stock split",
+      "a3": "A share of company profits paid to shareholders"
+    },
+    "burn": {
+      "q": "In Mintora, what happens to burned money?",
+      "a0": "It goes to the treasury",
+      "a1": "It is destroyed and leaves the supply",
+      "a2": "It is paid to the casino",
+      "a3": "It returns next week"
+    },
+    "treasury": {
+      "q": "Which account pays wages and daily rewards in Mintora?",
+      "a0": "The treasury",
+      "a1": "The casino",
+      "a2": "The escrow",
+      "a3": "The lottery"
+    },
+    "vat": {
+      "q": "VAT is a tax on…",
+      "a0": "Income",
+      "a1": "Wealth",
+      "a2": "Purchases",
+      "a3": "Gifts"
+    },
+    "gold": {
+      "q": "Why do people buy gold during high inflation?",
+      "a0": "It pays dividends",
+      "a1": "It is required by law",
+      "a2": "It never changes price",
+      "a3": "It tends to keep its value"
+    },
+    "ipo": {
+      "q": "What is an IPO?",
+      "a0": "A company selling shares to the public for the first time",
+      "a1": "A bank loan",
+      "a2": "A tax refund",
+      "a3": "A lottery draw"
+    },
+    "bear": {
+      "q": "A \"bear market\" means prices are…",
+      "a0": "Rising",
+      "a1": "Falling",
+      "a2": "Frozen",
+      "a3": "Doubling"
+    },
+    "gdp": {
+      "q": "GDP measures…",
+      "a0": "Government debt",
+      "a1": "Money in banks",
+      "a2": "The value of everything an economy produces",
+      "a3": "Gold reserves"
+    },
+    "gini": {
+      "q": "The Gini coefficient measures…",
+      "a0": "Inequality",
+      "a1": "Inflation",
+      "a2": "Interest",
+      "a3": "Exports"
+    },
+    "diversify": {
+      "q": "\"Don't put all your eggs in one basket\" is advice to…",
+      "a0": "Save less",
+      "a1": "Borrow more",
+      "a2": "Gamble",
+      "a3": "Diversify"
+    },
+    "collateral": {
+      "q": "What is collateral?",
+      "a0": "A bonus",
+      "a1": "Something pledged to secure a loan",
+      "a2": "A tax",
+      "a3": "A type of stock"
+    },
+    "circuit": {
+      "q": "A stock exchange \"circuit breaker\"…",
+      "a0": "Cuts the power",
+      "a1": "Prints money",
+      "a2": "Pauses trading after a big move",
+      "a3": "Pays dividends"
+    },
+    "payout": {
+      "q": "If a game pays 1.96× on a coin flip, the house edge is…",
+      "a0": "2%",
+      "a1": "4%",
+      "a2": "0%",
+      "a3": "50%"
+    },
+    "planets": {
+      "q": "How many planets are in our solar system?",
+      "a0": "7",
+      "a1": "9",
+      "a2": "8",
+      "a3": "10"
+    },
+    "ocean": {
+      "q": "Which is the largest ocean?",
+      "a0": "Atlantic",
+      "a1": "Pacific",
+      "a2": "Indian",
+      "a3": "Arctic"
+    },
+    "element": {
+      "q": "Which element has the symbol \"Au\"?",
+      "a0": "Silver",
+      "a1": "Aluminium",
+      "a2": "Argon",
+      "a3": "Gold"
+    },
+    "continent": {
+      "q": "Which is the largest continent?",
+      "a0": "Asia",
+      "a1": "Africa",
+      "a2": "Europe",
+      "a3": "South America"
+    },
+    "speed": {
+      "q": "What travels fastest?",
+      "a0": "Sound",
+      "a1": "Light",
+      "a2": "A cheetah",
+      "a3": "A rocket"
+    },
+    "bones": {
+      "q": "About how many bones does an adult human have?",
+      "a0": "106",
+      "a1": "156",
+      "a2": "206",
+      "a3": "306"
+    },
+    "piano": {
+      "q": "How many keys does a standard piano have?",
+      "a0": "66",
+      "a1": "76",
+      "a2": "78",
+      "a3": "88"
+    },
+    "honey": {
+      "q": "Which insect makes honey?",
+      "a0": "Bee",
+      "a1": "Ant",
+      "a2": "Butterfly",
+      "a3": "Wasp"
+    }
+  },
+  "bosses": {
+    "tax_golem": "Tax Golem",
+    "inflation_dragon": "Inflation Dragon",
+    "market_kraken": "Market Kraken",
+    "debt_titan": "Debt Titan"
+  },
+  "effects": {
+    "double_xp": "Double XP for everyone!",
+    "happy_hour": "Happy hour: shifts pay ×{{multiplier}}!",
+    "gold_rush": "Gold rush: mining yields ×{{multiplier}}!"
+  },
+  "effect_until": "Ends {{when}}.",
+  "prizes": "Prizes: {{prizes}}",
+  "nobody": "No winners this time.",
+  "math_hint": "First three correct answers win. One try each!",
+  "word_hint": "Unscramble the word ({{letters}} letters). One try each!",
+  "answer": "Answer",
+  "chest_body": "A treasure chest appeared! The first to open it keeps the loot.",
+  "chest_open": "Open the chest",
+  "chest_opened": "{{user}} opened the chest and found {{amount}}!",
+  "chest_won": "You found {{amount}}!",
+  "boss_hint": "Hit the boss together — the reward pool of {{pool}} is split by damage",
+  "attack": "Attack",
+  "boss_defeated": "The boss was defeated! Rewards are paid.",
+  "boss_escaped": "The boss escaped… a small consolation prize was paid.",
+  "hit": "You dealt {{damage}} damage.",
+  "hit_crit": "Critical hit! {{damage}} damage!",
+  "prediction_body": "Will the price be higher or lower when the round ends {{when}}?",
+  "higher": "Higher ({{count}})",
+  "lower": "Lower ({{count}})",
+  "voted": "Vote saved — good luck!",
+  "prediction_up": "It closed higher at {{price}}.",
+  "prediction_down": "It closed lower at {{price}}.",
+  "prediction_flat": "No change ({{price}}) — nobody wins.",
+  "prediction_winners": "{{count}} players guessed right.",
+  "auction_start": "Starting bid: {{amount}}",
+  "auction_highest": "Highest bid: {{amount}} by {{user}}",
+  "auction_hint": "Each bid must beat the last by 5%. Late bids extend the auction. The money goes to the treasury.",
+  "auction_won": "{{user}} won the lot for {{amount}}!",
+  "bid": "Place a bid",
+  "bid_label": "Your bid",
+  "bid_placed": "Your bid of {{amount}} is the highest!",
+  "bid_extended": "Your bid of {{amount}} leads — the auction was extended.",
+  "wrong": "Wrong answer — better luck next time!",
+  "correct_rank": "Correct! You finished #{{rank}} and won {{amount}}.",
+  "correct_late": "Correct — but all prizes were already taken.",
+  "over": "This event is over.",
+  "ends": "Ends {{when}}"
+}

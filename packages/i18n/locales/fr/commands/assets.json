@@ -1,0 +1,72 @@
+{
+  "shop": {
+    "name": "boutique",
+    "description": "Achète des objets, des améliorations et des cosmétiques",
+    "options": {
+      "category": {
+        "name": "catégorie",
+        "description": "Ouvrir directement une catégorie",
+        "choices": {
+          "food": "Nourriture",
+          "tool": "Outils",
+          "consumable": "Consommables",
+          "security": "Sécurité",
+          "diploma": "Diplômes",
+          "upgrade": "Améliorations",
+          "vehicle": "Véhicules",
+          "crate": "Caisses",
+          "pet_egg": "Œufs de compagnon",
+          "pet_food": "Nourriture pour compagnon",
+          "cosmetic": "Cosmétiques",
+          "collectible": "Objets de collection"
+        }
+      }
+    }
+  },
+  "profile": {
+    "name": "profil",
+    "description": "Ta carte de profil",
+    "options": {
+      "user": {
+        "name": "joueur",
+        "description": "Afficher un autre joueur"
+      }
+    }
+  },
+  "View profile": {
+    "name": "Voir le profil"
+  },
+  "Send money": {
+    "name": "Envoyer de l'argent"
+  },
+  "pet": {
+    "name": "compagnon",
+    "description": "Adopte des compagnons et prends-en soin"
+  },
+  "property": {
+    "name": "immobilier",
+    "description": "Biens immobiliers en quantité limitée"
+  },
+  "business": {
+    "name": "entreprise",
+    "description": "Gère des entreprises qui rapportent même en ton absence"
+  },
+  "auction": {
+    "name": "enchères",
+    "description": "Hôtel des ventes entre joueurs"
+  },
+  "trade": {
+    "name": "échange",
+    "description": "Échange des objets et des pièces avec un joueur",
+    "options": {
+      "user": {
+        "name": "joueur",
+        "description": "Avec qui échanger"
+      }
+    }
+  },
+  "referral": {
+    "name": "parrainage",
+    "description": "Invite des amis et gagne des récompenses"
+  }
+}

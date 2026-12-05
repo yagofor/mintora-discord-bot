@@ -1,0 +1,529 @@
+{
+  "jobs": {
+    "courier": {
+      "name": "Kurye",
+      "short": "Şehirde paket taşı",
+      "desc": "Teslimat rotalarını ezberle ve şehirde yarış. Araçlar maaşını artırır."
+    },
+    "barista": {
+      "name": "Barista",
+      "short": "Kafede sipariş hazırla",
+      "desc": "Müşteri siparişlerini hızlı ve eksiksiz hazırla."
+    },
+    "miner": {
+      "name": "Madenci",
+      "short": "Cevher, mücevher ve sınırlı altın çıkar",
+      "desc": "Madende cevher için kaz — ama göçüklere dikkat. Dünyadaki altın sınırlıdır."
+    },
+    "farmer": {
+      "name": "Çiftçi",
+      "short": "Hasat yap",
+      "desc": "Olgun ürünleri hızlıca topla, yeşil ve çürük olanları bırak."
+    },
+    "fisher": {
+      "name": "Balıkçı",
+      "short": "Balık ve inci yakala",
+      "desc": "Oltanı at ve tam doğru anda çek."
+    },
+    "lumberjack": {
+      "name": "Oduncu",
+      "short": "Odun kes",
+      "desc": "Kütük toplamak için ritmi yakalayıp doğru ağaca vur."
+    },
+    "trader": {
+      "name": "Tüccar",
+      "short": "Kârlı ticaretleri yakala",
+      "desc": "Pazarlar arasındaki en iyi arbitrajı bul. Tüccarlar pazar komisyonunun sadece yarısını öder."
+    },
+    "developer": {
+      "name": "Yazılımcı",
+      "short": "İyi paraya hata düzelt",
+      "desc": "Teslim tarihinden önce hatalı kod satırını bul."
+    },
+    "lawyer": {
+      "name": "Avukat",
+      "short": "Sözleşme denetle",
+      "desc": "Bir sözleşmede gizlenmiş yanlış hesabı bul."
+    },
+    "doctor": {
+      "name": "Doktor",
+      "short": "Hastalara teşhis koy",
+      "desc": "Belirtileri oku ve doğru teşhisi seç."
+    }
+  },
+  "ranks": {
+    "0": "Stajyer",
+    "1": "Çaylak",
+    "2": "Uzman Yardımcısı",
+    "3": "Kıdemli",
+    "4": "Ekip Lideri",
+    "5": "Yönetici"
+  },
+  "types": {
+    "service": "Maaşlı meslek",
+    "production": "Üretim mesleği",
+    "trade": "Ticaret mesleği"
+  },
+  "shift": {
+    "title": "{{job}} vardiyası",
+    "subtitle": "Bu vardiya {{energy}} enerji harcar",
+    "start": "Başla",
+    "score_hint": "Skorun maaşını belirler: 0.6× ile 1.6× arası. Hızlı vardiya = mini-oyunsuz 0.7×."
+  },
+  "games": {
+    "round": "Tur {{round}}/{{total}}",
+    "route": {
+      "name": "Rota hafızası",
+      "rules": "Bir teslimat rotası gösterilecek. Ezberle, sonra aynı sırayla gir.",
+      "memorize": "Bu rotayı ezberle:",
+      "hint": "Ezberleyince hazırım'a bas — rota gizlenecek.",
+      "ready": "Hazırım",
+      "enter": "Rotayı gir ({{done}}/{{total}})"
+    },
+    "order": {
+      "name": "Sipariş telaşı",
+      "rules": "Tepsiye tam olarak sipariş edilen ürünleri koy ve servis et. Hız önemli!",
+      "customer": "Müşteri siparişi:",
+      "tray": "Tepsi",
+      "clear": "Temizle",
+      "serve": "Servis et"
+    },
+    "bughunt": {
+      "name": "Hata avı",
+      "rules": "Her birinde bir hatalı satır olan üç kod parçası. Hızlıca bul.",
+      "question": "🐞 Hangi satırda hata var?"
+    },
+    "diagnosis": {
+      "name": "Teşhis",
+      "rules": "Üç hasta. Belirtilerini oku ve doğru teşhisi seç.",
+      "question": "🩺 Hastanın şikayetleri:"
+    },
+    "audit": {
+      "name": "Sözleşme denetimi",
+      "rules": "Her sözleşmede bir yanlış hesap gizli. Onu bul.",
+      "question": "📄 Hangi satır yanlış?"
+    },
+    "arbitrage": {
+      "name": "Arbitraj",
+      "rules": "A pazarından al, B pazarında sat. En yüksek kârı getiren ticareti seç.",
+      "question": "📦 Hangi ticaret en çok kazandırır?",
+      "offer": "alış {{buy}} · satış {{sell}}"
+    },
+    "minegrid": {
+      "name": "Maden ızgarası",
+      "rules": "Cevher bulmak için kareleri kaz. Her kare bir kazma hakkı harcar. Göçük 💥 vardiyayı bitirir ve ganimetin yarısını kaybettirir — zamanında çekil!",
+      "intro": "⛏️ Kalan kazma: **{{picks}}** · 💥 kaçın",
+      "haul": "Ganimet",
+      "cashout": "Çekil"
+    },
+    "harvest": {
+      "name": "Hasat",
+      "rules": "Sadece olgun ürünleri olabildiğince hızlı topla. Yeşiller hazır değil, kahverengiler çürük.",
+      "intro": "Bütün {{crop}} ürünlerini topla — 🟩 ve 🟫 kaçın!",
+      "progress": "Toplanan {{picked}} · hata {{wrong}}",
+      "done": "Bitir"
+    },
+    "fishing": {
+      "name": "Balıkçılık",
+      "rules": "Oltanı at, balığın vurmasını bekle ve olabildiğince hızlı çek. Erken çekersen balık kaçar!",
+      "cast_intro": "Su sakin… oltanı at.",
+      "cast": "Olta at",
+      "waiting": "Balık bekleniyor… erken çekme!",
+      "bite": "VURDU! HEMEN ÇEK!",
+      "reel": "Çek"
+    },
+    "rhythm": {
+      "name": "Kesme ritmi",
+      "rules": "Altı ağaç sırayla yanar. 🪓 olana hızlıca vur.",
+      "intro": "🪓 Baltaya vur! Tur {{round}}/{{total}}"
+    }
+  },
+  "symptoms": {
+    "fever": "Ateş",
+    "cough": "Öksürük",
+    "fatigue": "Yorgunluk",
+    "sneezing": "Hapşırma",
+    "runny_nose": "Burun akıntısı",
+    "sore_throat": "Boğaz ağrısı",
+    "nausea": "Bulantı",
+    "stomach_ache": "Karın ağrısı",
+    "headache": "Baş ağrısı",
+    "light_sensitivity": "Işığa hassasiyet",
+    "itchy_eyes": "Göz kaşıntısı",
+    "rash": "Döküntü",
+    "swelling": "Şişlik",
+    "pain": "Ağrı",
+    "bruise": "Morluk",
+    "red_skin": "Kızarık cilt",
+    "heat": "Yanma hissi",
+    "irritability": "Huzursuzluk",
+    "itching": "Kaşıntı",
+    "dizziness": "Baş dönmesi",
+    "dry_mouth": "Ağız kuruluğu"
+  },
+  "diseases": {
+    "flu": "Grip",
+    "cold": "Soğuk algınlığı",
+    "food_poisoning": "Gıda zehirlenmesi",
+    "migraine": "Migren",
+    "allergy": "Alerji",
+    "fracture": "Kırık",
+    "sunburn": "Güneş yanığı",
+    "insomnia": "Uykusuzluk",
+    "chickenpox": "Su çiçeği",
+    "dehydration": "Susuzluk"
+  },
+  "audit": {
+    "rent": "Kira",
+    "salary": "Maaş",
+    "tax": "Vergi",
+    "deposit": "Depozito",
+    "fee": "Hizmet bedeli",
+    "bonus": "Prim",
+    "insurance": "Sigorta",
+    "materials": "Malzeme"
+  },
+  "result": {
+    "title": "{{job}} vardiyası tamamlandı",
+    "quick_title": "Hızlı {{job}} vardiyası",
+    "score": "Skor",
+    "gross": "Brüt",
+    "tax": "Vergi",
+    "net": "Net",
+    "capped": "Hazine azaldı — bu ödeme sınırlandı.",
+    "haul": "Ganimet",
+    "haul_value": "bugünkü pazar fiyatlarıyla ≈ {{value}}",
+    "durability": "Alet dayanıklılığı: {{left}}",
+    "tool_broken": "Aletin kırıldı! Yenisini al veya üret.",
+    "promoted": "Terfi! Artık {{rank}} oldun",
+    "job_xp": "+{{xp}} meslek XP",
+    "again": "Tekrar çalış",
+    "quick": "Hızlı vardiya",
+    "sell": "Ganimeti sat"
+  },
+  "nojob": {
+    "title": "Henüz bir mesleğin yok",
+    "body": "{{job}} ile bir kariyer seç — her mesleğin kendine özgü mini-oyunu var.",
+    "button": "Mesleklere göz at"
+  },
+  "job": {
+    "title": "Kariyerler",
+    "subtitle": "Bir meslek seç, altı kademe tırman, daha çok kazan",
+    "choose": "Bir mesleği incele…",
+    "locked_short": "{{level}}. seviyede açılır",
+    "unemployed": "Şu anda işsizsin.",
+    "max_rank": "En üst kademeye ulaşıldı",
+    "shifts": "{{count}} vardiya çalışıldı",
+    "hint": "{{work}} ile çalışmaya başla. Meslek değiştirmenin 6 saatlik bekleme süresi var; her meslekteki ilerlemen saklanır.",
+    "quit": "İşten ayrıl",
+    "produces": "{{items}} üretir (sat veya ürüne dönüştür)",
+    "salary": "Vardiya başı maaş: {{min}} – {{max}}",
+    "rank_line": "Kademen: {{rank}} · {{shifts}} vardiya",
+    "requirements": "Gereksinimler",
+    "starter_tool": "ücretsiz başlangıç aleti dahil",
+    "apply": "Başvur",
+    "current": "Mevcut meslek",
+    "hired_title": "İşe alındın!",
+    "hired": "Artık **{{job}}** olarak çalışıyorsun. İlk vardiyana {{work}} ile başla.",
+    "got_tool": "🎁 Başlangıç aleti: {{tool}}"
+  },
+  "energy": {
+    "title": "Enerji",
+    "next": "Sonraki puan {{when}}",
+    "full": "dolu {{when}}",
+    "is_full": "Enerjin dolu.",
+    "food": "Çantandaki yiyecekler",
+    "no_food": "Çantanda yiyecek yok. {{shop}} üzerinden satın al veya {{craft}} ile pişir."
+  },
+  "market": {
+    "title": "Şehir Pazarı",
+    "subtitle": "Fiyatlar gerçek arz ve talebi takip eder",
+    "hint": "Bir anda çok satmak fiyatı düşürür. Fiyatlar sonraki saatlerde toparlanır.",
+    "categories": {
+      "resource": "Kaynaklar",
+      "material": "Malzemeler",
+      "food": "Yiyecekler"
+    },
+    "choose": "Bir ürün seç…",
+    "stock": "şehir stoğu {{stock}}",
+    "sell_all": "Tüm {{category}} sat",
+    "sell_price": "Satış fiyatı",
+    "buy_price": "Alış fiyatı",
+    "no_stock_short": "stok yok",
+    "owned": "Sende",
+    "city_stock": "Şehir deposu",
+    "sell_all_value": "Hepsini satarsan",
+    "demand": "Talep",
+    "slippage_hint": "Bir anda ne kadar çok satarsan ortalama fiyat o kadar düşer.",
+    "sold": "{{item}} **{{amount}}** karşılığında satıldı (komisyon {{fee}})",
+    "bought": "{{item}} **{{amount}}** karşılığında alındı",
+    "not_tradeable": "Şehir pazarı bu ürünü almıyor.",
+    "worthless": "Pazar şu anda bunun için hiçbir şey ödemiyor.",
+    "no_stock": "Şehir deposunda bundan sadece {{stock}} adet var.",
+    "mine": "Eşyalarım",
+    "page": "Sayfa {{page}}/{{pages}}",
+    "mine_value": "Satılabilir eşyalarının değeri **{{amount}}**",
+    "top_up": "En çok yükselen",
+    "top_down": "En çok düşen",
+    "empty_mine": "Pazarın aldığı bir eşyan henüz yok. {{work}} ve {{explore}} ile kaynak topla.",
+    "stock_short": "Stok {{stock}}",
+    "sell_everything": "Hepsini sat",
+    "board_hint": "Almak veya satmak için bir ürün seç. Fiyatlar her saat arz ve talebe göre değişir.",
+    "no_sellable": "Pazarın aldığı bir eşyan yok",
+    "refresh": "Yenile"
+  },
+  "craft": {
+    "title": "Atölye",
+    "subtitle": "Kaynakları değerli ürünlere dönüştür",
+    "categories": {
+      "material": "Malzemeler",
+      "food": "Yiyecekler",
+      "tool": "Aletler"
+    },
+    "choose": "Bir tarif seç…",
+    "inputs": "Malzemeler",
+    "crafted": "{{item}} üretildi (ücret {{fee}})",
+    "unknown": "Bilinmeyen tarif."
+  },
+  "contracts": {
+    "title": "Şehir İhaleleri",
+    "subtitle": "Herkes teslim eder, herkes ödülü paylaşır",
+    "pool": "havuz {{pool}}",
+    "yours": "senin teslimin {{qty}}",
+    "deliver": "{{item}} teslim et",
+    "delivered": "{{item}} teslim edildi.",
+    "fulfilled": "İhale tamamlandı! Ödüller dağıtıldı ve 24 saat sunucu çapında bonus aktif.",
+    "none": "Şu anda aktif ihale yok. Birkaç saatte bir yenileri gelir.",
+    "closed": "Bu ihale kapandı.",
+    "footer": "Tamamlanan ihaleler herkese 24 saatlik bonus açar",
+    "buffs": {
+      "work_bonus": "+%10 maaş",
+      "double_xp": "+%50 XP",
+      "market_boom": "+%15 pazar talebi"
+    },
+    "payout_title": "İhale tamamlandı!",
+    "payout_expired_title": "İhalenin süresi doldu",
+    "payout": "{{qty}}× {{item}} teslim ettiğin için **{{amount}}** aldın."
+  },
+  "explore": {
+    "again": "Tekrar keşfet",
+    "abandoned_mine": {
+      "title": "Terk edilmiş maden",
+      "desc": "Eski bir maden girişi buldun. Karanlıktan soğuk hava esiyor.",
+      "choices": {
+        "enter": "İçeri gir",
+        "leave": "Uzaklaş"
+      },
+      "outcomes": {
+        "ore": "Bir demir cevheri damarı buldun!",
+        "gem": "Duvara saplanmış parlak bir mücevher vardı!",
+        "collapse": "Kayalar düştü — zar zor ve yorgun kurtuldun.",
+        "coins": "Tozun içinde eski bir madencinin kesesi duruyordu.",
+        "safe": "Risk almamaya karar verdin."
+      }
+    },
+    "street_musician": {
+      "title": "Sokak müzisyeni",
+      "desc": "Meydanda bir kemancı harika bir şarkı çalıyor.",
+      "choices": {
+        "tip": "Bahşiş ver",
+        "dance": "Dans et",
+        "ignore": "Yürümeye devam et"
+      },
+      "outcomes": {
+        "blessing": "Müzik içini enerjiyle dolduruyor.",
+        "friend": "Müzisyen sana bir kahveyle teşekkür ediyor.",
+        "crowd": "Kalabalık toplanıyor ve ikinize bozuk para atıyor!",
+        "trip": "Kendi ayağına takıldın. Ah.",
+        "nothing": "Günün geri kalanında melodiyi mırıldandın."
+      }
+    },
+    "lost_wallet": {
+      "title": "Kayıp cüzdan",
+      "desc": "Kaldırımda bir cüzdan duruyor. İçinde kimlik var.",
+      "choices": {
+        "return": "Sahibine ver",
+        "keep": "Parayı al"
+      },
+      "outcomes": {
+        "reward": "Sahibi sana cömert bir ödül veriyor!",
+        "thanks": "Sahibi gözyaşlarına boğuluyor. İyi karma!",
+        "cash": "Kimse bir şey görmedi…",
+        "caught": "Bir polis seni gördü. Ceza ödüyorsun."
+      }
+    },
+    "fishing_pier": {
+      "title": "Eski iskele",
+      "desc": "Deniz berrak. Dipte bir şey parlıyor.",
+      "choices": {
+        "dive": "Dal",
+        "rest": "İskelede dinlen"
+      },
+      "outcomes": {
+        "pearl": "Bir inci! Ne buluntu.",
+        "fish": "Çıplak elle somon yakaladın.",
+        "cold": "Su buz gibi. Titreyerek çıkıyorsun.",
+        "relax": "Deniz meltemi enerjini yeniliyor."
+      }
+    },
+    "mysterious_merchant": {
+      "title": "Gizemli tüccar",
+      "desc": "Kapüşonlu bir tüccar sana 'özel bir teklif' sunuyor.",
+      "choices": {
+        "buy": "Bir şey al",
+        "haggle": "Pazarlık et",
+        "walk": "Görmezden gel"
+      },
+      "outcomes": {
+        "potion": "Bir enerji iksiri aldın.",
+        "crate": "Sana mühürlü bir kasa sattı!",
+        "scam": "Şişe sadece renkli suymuş…",
+        "deal": "Senden kurtulmak için birkaç elma veriyor.",
+        "angry": "Hakarete uğramış gibi çekip gidiyor.",
+        "nothing": "Tedbirli olmak iyidir."
+      }
+    },
+    "forest_path": {
+      "title": "Orman yolu",
+      "desc": "İki yol var: biri ormanın derinliklerine, biri kenarından.",
+      "choices": {
+        "deep": "Derin ormana",
+        "edge": "Kenardan"
+      },
+      "outcomes": {
+        "wood": "Nadir abanoz ağaçları buldun.",
+        "lost": "Saatlerce kayboldun.",
+        "ancient": "Kadim bir ağaç sana odunundan bir dal bıraktı.",
+        "berries": "Her yerde yabani çilek!",
+        "logs": "Devrilmiş birkaç kütük topladın."
+      }
+    },
+    "startup_pitch": {
+      "title": "Girişim sunumu",
+      "desc": "İki kurucu 'kediler için Uber' uygulamalarına yatırım yapman için yalvarıyor.",
+      "choices": {
+        "invest": "Yatırım yap",
+        "advise": "Ücret karşılığı tavsiye ver"
+      },
+      "outcomes": {
+        "unicorn": "Unicorn oldu! Payın büyük kazandırdı.",
+        "flop": "Uygulama battı. Paran gitti.",
+        "breakeven": "Paranı geri verdiler. Kâr da yok zarar da.",
+        "fee": "Danışmanlığın için sana ödeme yapıyorlar."
+      }
+    },
+    "old_farm": {
+      "title": "Eski çiftlik",
+      "desc": "Yaşlı bir çiftçi hasatla boğuşuyor.",
+      "choices": {
+        "help": "Yardım et",
+        "steal": "Birkaç sebze kap"
+      },
+      "outcomes": {
+        "harvest": "Hasadını seninle paylaşıyor.",
+        "golden": "Gizli ağacından sana altın bir elma veriyor!",
+        "tired": "Zor iş — bitkin düştün.",
+        "veggies": "Domateslerle kaçtın.",
+        "dog": "Çiftlik köpeği seni yakaladı. Zararı ödüyorsun."
+      }
+    },
+    "casino_flyer": {
+      "title": "Kumarhane el ilanı",
+      "desc": "Bir el ilanı arka sokaktaki bir kumarhanede 'garantili kazanç' vaat ediyor.",
+      "choices": {
+        "go": "Şansını dene",
+        "throw": "At gitsin"
+      },
+      "outcomes": {
+        "win": "Şans sana gülüyor!",
+        "lose": "Kasa her zaman kazanır.",
+        "nothing": "Akıllıca bir seçim."
+      }
+    },
+    "treasure_map": {
+      "title": "Hazine haritası",
+      "desc": "Kütüphanedeki bir kitaptan eski bir harita düşüyor.",
+      "choices": {
+        "follow": "Haritayı takip et",
+        "sell": "Bir koleksiyoncuya sat"
+      },
+      "outcomes": {
+        "chest": "Çarpı işaretinin altında para dolu bir sandık!",
+        "crate": "Nadir bir kasa çıkardın!",
+        "fake": "Harita bir şakaymış. Saatlerce boşuna kazdın.",
+        "sold": "Koleksiyoncu adil bir fiyat ödüyor."
+      }
+    },
+    "power_outage": {
+      "title": "Elektrik kesintisi",
+      "desc": "Bütün sokak karanlık. Komşular panikte.",
+      "choices": {
+        "fix": "Tamir etmeyi dene",
+        "wait": "Mum yak ve bekle"
+      },
+      "outcomes": {
+        "paid": "Tamir ettin! Komşular sana ödeme yapıyor.",
+        "shock": "Çarpıldın! Acıdı.",
+        "candle": "Mum ışığında keyifli bir akşam."
+      }
+    },
+    "charity_run": {
+      "title": "Yardım koşusu",
+      "desc": "Bir yardım maratonu başlamak üzere.",
+      "choices": {
+        "run": "Maratonu koş",
+        "donate": "Bağış yap"
+      },
+      "outcomes": {
+        "medal": "Bitirdin! Yol için bir enerji içeceği.",
+        "cramp": "Yarı yolda kramp girdi.",
+        "karma": "Bağışın iyi karma getiriyor."
+      }
+    }
+  },
+  "inventory": {
+    "title": "Envanter",
+    "subtitle": "{{count}} eşya · satış değeri ≈ {{value}}",
+    "empty": "Çantan boş.",
+    "filter": "Kategoriye göre filtrele…",
+    "choose": "Bir eşya seç…",
+    "categories": {
+      "resource": "Kaynaklar",
+      "material": "Malzemeler",
+      "food": "Yiyecekler",
+      "tool": "Aletler",
+      "diploma": "Diplomalar",
+      "consumable": "Tüketilebilirler",
+      "security": "Güvenlik",
+      "upgrade": "Yükseltmeler",
+      "cosmetic": "Kozmetikler",
+      "vehicle": "Araçlar",
+      "crate": "Kasalar",
+      "pet_egg": "Evcil yumurtaları",
+      "pet_food": "Evcil yiyecekleri",
+      "collectible": "Koleksiyon"
+    }
+  },
+  "use": {
+    "energy": "+{{gained}} enerji (şimdi {{energy}}).",
+    "boost": "{{effect}} ×{{multiplier}} {{until}} kadar aktif.",
+    "boosts": {
+      "xp": "XP güçlendirici",
+      "work": "İş güçlendirici",
+      "luck": "Şans"
+    },
+    "freeze": "Seri dondurucuları: {{total}}.",
+    "released": "Avukatın seni hapisten çıkardı!",
+    "protected": "Bir koruma seni {{until}} kadar koruyor.",
+    "energy_max": "Maksimum enerjin artık {{max}}.",
+    "not_usable": "Bu eşya doğrudan kullanılamaz.",
+    "not_jailed": "Hapiste değilsin."
+  },
+  "errors": {
+    "unknown_job": "Bilinmeyen meslek.",
+    "already_employed": "Zaten bu meslekte çalışıyorsun.",
+    "diploma_required": "Bu meslek mağazadan bir diploma gerektiriyor.",
+    "no_job": "Bir mesleğin yok. Önce /meslek kullan.",
+    "no_tool": "Bu meslek için bir alete ihtiyacın var. Mağazadan al veya üret."
+  }
+}

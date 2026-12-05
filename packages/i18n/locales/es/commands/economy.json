@@ -1,0 +1,30 @@
+{
+  "balance": {
+    "name": "saldo",
+    "description": "Cartera, banco y patrimonio",
+    "options": { "user": { "name": "usuario", "description": "Ver el saldo de otra persona" } }
+  },
+  "daily": { "name": "diaria", "description": "Reclama tu recompensa diaria y alarga tu racha" },
+  "rewards": { "name": "recompensas", "description": "Recompensas diarias, semanales y mensuales" },
+  "pay": {
+    "name": "pagar",
+    "description": "Envía dinero a otro jugador (se aplica el impuesto de transferencia)",
+    "options": {
+      "user": { "name": "usuario", "description": "Destinatario" },
+      "amount": { "name": "cantidad", "description": "Cantidad, p. ej. 5000, 2,5k, mitad" },
+      "note": { "name": "nota", "description": "Nota opcional para el destinatario" }
+    }
+  },
+  "bank": { "name": "banco", "description": "Tu cuenta bancaria, capacidad e intereses" },
+  "deposit": {
+    "name": "depositar",
+    "description": "Pasa dinero de la cartera al banco",
+    "options": { "amount": { "name": "cantidad", "description": "Cantidad, p. ej. 5000, todo, 50%" } }
+  },
+  "withdraw": {
+    "name": "retirar",
+    "description": "Pasa dinero del banco a la cartera",
+    "options": { "amount": { "name": "cantidad", "description": "Cantidad, p. ej. 5000, todo, 50%" } }
+  },
+  "tax": { "name": "impuestos", "description": "Tipos impositivos y tu tramo fiscal" }
+}

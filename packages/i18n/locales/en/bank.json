@@ -1,0 +1,63 @@
+{
+  "loan": {
+    "title": "Loans",
+    "subtitle": "Borrow from the central bank — repay on time to grow your credit score",
+    "score": "Credit score",
+    "limit": "Credit limit",
+    "rate": "{{rate}}% per day",
+    "current": "Your loan",
+    "outstanding": "Outstanding",
+    "principal": "principal",
+    "due": "Due",
+    "status": {
+      "active": "🟢 active",
+      "overdue": "🔴 overdue"
+    },
+    "overdue_hint": "Overdue! 30% of every income is withheld until it's repaid. Default means seizure and bankruptcy.",
+    "repay_all": "Repay all",
+    "repay": "Repay…",
+    "offer": "Offer",
+    "offer_line": "Interest ≈ {{interest}} · total ≈ {{total}}",
+    "hint": "Interest is charged daily on the outstanding amount. Late loans damage your score.",
+    "choose_term": "Choose a term…",
+    "take": "Take loan",
+    "already": "You already have an active loan.",
+    "over_limit": "Your limit is {{limit}}.",
+    "none": "You have no active loan."
+  },
+  "term": {
+    "title": "Term deposits",
+    "subtitle": "Lock money for a fixed, higher rate",
+    "none": "No active term deposits.",
+    "hint": "Breaking a deposit early costs 5% and pays no interest.",
+    "open": "Lock for {{days}} days",
+    "break": "Break a deposit early…",
+    "opened": "Locked {{amount}} — expected interest {{expected}}.",
+    "broken": "Deposit broken: {{payout}} returned (penalty {{penalty}})."
+  },
+  "insurance": {
+    "title": "Insurance",
+    "active_until": "active until {{until}}",
+    "inactive": "not insured",
+    "extend": "Extend 7 days",
+    "buy": "Buy 7 days",
+    "types": {
+      "theft": {
+        "name": "Theft insurance",
+        "desc": "Refunds part of every robbery"
+      },
+      "business": {
+        "name": "Business insurance",
+        "desc": "Covers fires, inspections and burglaries at your businesses"
+      }
+    }
+  },
+  "notify": {
+    "overdue_title": "Your loan is overdue",
+    "overdue": "You still owe **{{amount}}**. 30% of your income is now withheld. Repay within {{days}} days to avoid default.",
+    "default_title": "Loan defaulted",
+    "default": "The bank seized **{{seized}}** from your accounts and wrote off {{written}}. You are bankrupt for 7 days.",
+    "matured_title": "Term deposit matured",
+    "matured": "{{principal}} + **{{interest}}** interest were paid into your bank."
+  }
+}

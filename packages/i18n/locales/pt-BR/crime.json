@@ -1,0 +1,90 @@
+{
+  "title": "Submundo",
+  "subtitle": "Alto risco, alta recompensa",
+  "jailed_until": "🚔 Você está preso até {{until}}",
+  "hint": "Crimes que dão errado custam uma multa e podem te levar para a cadeia. Poções de sorte melhoram suas chances.",
+  "chance": "{{pct}} de chance",
+  "choose": "Escolha um crime…",
+  "bail": "Pagar fiança ({{price}})",
+  "bail_paid": "Você pagou {{amount}} de fiança e saiu livre.",
+  "fined": "Multa: {{amount}}",
+  "jailed": "Preso até {{until}}",
+  "success_title": "Fuga perfeita!",
+  "fail_title": "Pego no flagra!",
+  "again": "Voltar ao submundo",
+  "crimes": {
+    "pickpocket": {
+      "name": "Batedor de carteira",
+      "desc": "Pouco risco, pouca recompensa",
+      "success": "Você pegou uma carteira sem ninguém perceber.",
+      "fail": "A vítima segurou seu braço e chamou a polícia."
+    },
+    "shoplift": {
+      "name": "Furto em loja",
+      "desc": "Pegue mercadorias de uma loja",
+      "success": "Você saiu com a sacola cheia.",
+      "fail": "O alarme disparou na porta."
+    },
+    "hack": {
+      "name": "Hackear uma empresa",
+      "desc": "Roubar cripto de um servidor",
+      "success": "Você esvaziou uma carteira cripto esquecida.",
+      "fail": "O firewall rastreou você."
+    },
+    "carjack": {
+      "name": "Roubar um carro",
+      "desc": "Vender para um desmanche",
+      "success": "O desmanche pagou bem.",
+      "fail": "O carro tinha rastreador GPS."
+    },
+    "bank_job": {
+      "name": "Assalto ao banco",
+      "desc": "O grande golpe",
+      "success": "Você abriu o cofre!",
+      "fail": "A porta do cofre não cedeu — a tropa de elite chegou."
+    }
+  },
+  "rob": {
+    "success_title": "Roubo bem-sucedido",
+    "fail_title": "Roubo fracassado",
+    "success": "Você roubou **{{amount}}** de {{target}}!",
+    "fail": "{{target}} pegou você. Você pagou {{fine}} de indenização.",
+    "padlock": "O cadeado de {{target}} te impediu. Você pagou {{fine}} de indenização.",
+    "insured": "O seguro reembolsou {{amount}} à vítima.",
+    "you_passive": "Você está no modo passivo. Desative em /settings para roubar.",
+    "target_passive": "Esse jogador está protegido pelo modo passivo.",
+    "protected": "Esse jogador tem um guarda-costas.",
+    "recently": "Esse jogador foi roubado há pouco. Tente de novo {{until}}.",
+    "poor_target": "Ele tem menos de {{min}} na carteira.",
+    "need_cash": "Você precisa de pelo menos {{min}} na carteira como garantia."
+  },
+  "heist": {
+    "title": "Assalto ao cofre do banco central",
+    "subtitle": "O lobby fecha {{starts}}",
+    "intro": "Monte uma equipe de 3 a 6 pessoas com funções diferentes — cada função distinta aumenta as chances.",
+    "chance": "Chance de sucesso {{pct}}",
+    "hint": "Cada membro precisa de 15 de energia. Se der errado: multa + 15 minutos de cadeia para todos.",
+    "start": "Começar o assalto",
+    "won": "Assalto bem-sucedido!",
+    "lost": "O assalto fracassou",
+    "loot": "Saque: **{{loot}}** · cada membro recebe **{{share}}**",
+    "caught": "Todos foram pegos, multados e presos.",
+    "full": "A equipe está completa.",
+    "already": "Você já está nessa equipe.",
+    "need_crew": "É preciso ter pelo menos {{min}} membros.",
+    "roles": {
+      "hacker": "Hacker",
+      "driver": "Motorista",
+      "muscle": "Brutamontes",
+      "lookout": "Vigia"
+    }
+  },
+  "notify": {
+    "robbed_title": "Você foi roubado!",
+    "robbed": "{{robber}} roubou **{{amount}}** da sua carteira.",
+    "defended_title": "Tentativa de roubo frustrada",
+    "defended": "{{robber}} tentou te roubar e falhou — você recebeu {{fine}} de indenização.",
+    "padlock": "Seu cadeado parou {{robber}} — você recebeu {{fine}} de indenização.",
+    "tip": "Guarde dinheiro no banco, compre cadeados, um guarda-costas ou seguro contra roubo."
+  }
+}

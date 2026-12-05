@@ -1,0 +1,14 @@
+{
+  "botinfo": {
+    "subtitle": "Versión {{version}} · una economía global con oferta de dinero limitada",
+    "servers": "Servidores",
+    "users": "Usuarios",
+    "shard": "Shard",
+    "ping": "Ping",
+    "uptime": "Tiempo activo",
+    "memory": "Memoria",
+    "supply": "Oferta monetaria",
+    "cpi": "Índice de precios",
+    "footer": "Cada moneda en circulación existe exactamente una vez. No se imprime nada gratis."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "loan": {
+    "name": "kredi",
+    "description": "Bankadan borç al"
+  },
+  "insurance": {
+    "name": "sigorta",
+    "description": "Hırsızlığa ve felaketlere karşı korun"
+  },
+  "deposits": {
+    "name": "vadeli",
+    "description": "Daha yüksek sabit faizli vadeli mevduat"
+  },
+  "crime": {
+    "name": "suç",
+    "description": "Riskli suçlar — büyük ödül ya da hapis"
+  },
+  "rob": {
+    "name": "soy",
+    "description": "Başka bir oyuncunun cüzdanını soymayı dene",
+    "options": {
+      "user": {
+        "name": "kullanıcı",
+        "description": "Hedefin"
+      }
+    }
+  },
+  "heist": {
+    "name": "vurgun",
+    "description": "Ekibinle ortak bir soygun planla",
+    "options": {
+      "role": {
+        "name": "rol",
+        "description": "Ekipteki rolün",
+        "choices": {
+          "hacker": "Hacker",
+          "driver": "Şoför",
+          "muscle": "Kas gücü",
+          "lookout": "Gözcü"
+        }
+      }
+    }
+  }
+}

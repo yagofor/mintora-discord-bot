@@ -1,0 +1,230 @@
+{
+  "types": {
+    "trivia": "Trivial",
+    "math": "Cálculo rápido",
+    "chest": "Cofre del tesoro",
+    "boss": "Combate contra jefe",
+    "prediction": "Predicción de mercado",
+    "auction": "Subasta en vivo",
+    "wordhunt": "Caza de palabras",
+    "effect": "Bono global"
+  },
+  "trivia": {
+    "cpi": {
+      "q": "¿Qué mide el IPC?",
+      "a0": "Los precios de las acciones",
+      "a1": "El nivel general de precios",
+      "a2": "Los tipos de interés",
+      "a3": "El desempleo"
+    },
+    "inflation": {
+      "q": "Imprimir mucho dinero suele causar…",
+      "a0": "Inflación",
+      "a1": "Deflación",
+      "a2": "Precios más bajos",
+      "a3": "Una moneda más fuerte"
+    },
+    "interest": {
+      "q": "Cuando el banco central sube los tipos de interés, pedir prestado se vuelve…",
+      "a0": "Gratis",
+      "a1": "Más barato",
+      "a2": "Más caro",
+      "a3": "Ilegal"
+    },
+    "dividend": {
+      "q": "¿Qué es un dividendo?",
+      "a0": "Un préstamo",
+      "a1": "Un impuesto",
+      "a2": "Un desdoblamiento de acciones",
+      "a3": "Una parte de los beneficios que se paga a los accionistas"
+    },
+    "burn": {
+      "q": "En Mintora, ¿qué pasa con el dinero quemado?",
+      "a0": "Va al tesoro",
+      "a1": "Se destruye y sale de la oferta",
+      "a2": "Se paga al casino",
+      "a3": "Vuelve la semana siguiente"
+    },
+    "treasury": {
+      "q": "¿Qué cuenta paga los salarios y las recompensas diarias en Mintora?",
+      "a0": "El tesoro",
+      "a1": "El casino",
+      "a2": "El depósito en garantía",
+      "a3": "La lotería"
+    },
+    "vat": {
+      "q": "El IVA es un impuesto sobre…",
+      "a0": "Los ingresos",
+      "a1": "El patrimonio",
+      "a2": "Las compras",
+      "a3": "Los regalos"
+    },
+    "gold": {
+      "q": "¿Por qué se compra oro cuando la inflación es alta?",
+      "a0": "Paga dividendos",
+      "a1": "Lo exige la ley",
+      "a2": "Su precio nunca cambia",
+      "a3": "Suele conservar su valor"
+    },
+    "ipo": {
+      "q": "¿Qué es una OPV?",
+      "a0": "Una empresa que vende acciones al público por primera vez",
+      "a1": "Un préstamo bancario",
+      "a2": "Una devolución de impuestos",
+      "a3": "Un sorteo de lotería"
+    },
+    "bear": {
+      "q": "Un \"mercado bajista\" significa que los precios…",
+      "a0": "Suben",
+      "a1": "Bajan",
+      "a2": "Están congelados",
+      "a3": "Se duplican"
+    },
+    "gdp": {
+      "q": "El PIB mide…",
+      "a0": "La deuda pública",
+      "a1": "El dinero en los bancos",
+      "a2": "El valor de todo lo que produce una economía",
+      "a3": "Las reservas de oro"
+    },
+    "gini": {
+      "q": "El coeficiente de Gini mide…",
+      "a0": "La desigualdad",
+      "a1": "La inflación",
+      "a2": "Los intereses",
+      "a3": "Las exportaciones"
+    },
+    "diversify": {
+      "q": "\"No pongas todos los huevos en la misma cesta\" es un consejo para…",
+      "a0": "Ahorrar menos",
+      "a1": "Pedir más prestado",
+      "a2": "Apostar",
+      "a3": "Diversificar"
+    },
+    "collateral": {
+      "q": "¿Qué es una garantía en un préstamo?",
+      "a0": "Un bono",
+      "a1": "Algo que se compromete para asegurar un préstamo",
+      "a2": "Un impuesto",
+      "a3": "Un tipo de acción"
+    },
+    "circuit": {
+      "q": "Un \"cortacircuitos\" en la bolsa…",
+      "a0": "Corta la luz",
+      "a1": "Imprime dinero",
+      "a2": "Pausa la negociación tras un gran movimiento",
+      "a3": "Paga dividendos"
+    },
+    "payout": {
+      "q": "Si un juego paga 1,96× en cara o cruz, la ventaja de la casa es…",
+      "a0": "2 %",
+      "a1": "4 %",
+      "a2": "0 %",
+      "a3": "50 %"
+    },
+    "planets": {
+      "q": "¿Cuántos planetas hay en nuestro sistema solar?",
+      "a0": "7",
+      "a1": "9",
+      "a2": "8",
+      "a3": "10"
+    },
+    "ocean": {
+      "q": "¿Cuál es el océano más grande?",
+      "a0": "Atlántico",
+      "a1": "Pacífico",
+      "a2": "Índico",
+      "a3": "Ártico"
+    },
+    "element": {
+      "q": "¿Qué elemento tiene el símbolo \"Au\"?",
+      "a0": "Plata",
+      "a1": "Aluminio",
+      "a2": "Argón",
+      "a3": "Oro"
+    },
+    "continent": {
+      "q": "¿Cuál es el continente más grande?",
+      "a0": "Asia",
+      "a1": "África",
+      "a2": "Europa",
+      "a3": "América del Sur"
+    },
+    "speed": {
+      "q": "¿Qué viaja más rápido?",
+      "a0": "El sonido",
+      "a1": "La luz",
+      "a2": "Un guepardo",
+      "a3": "Un cohete"
+    },
+    "bones": {
+      "q": "¿Cuántos huesos tiene aproximadamente un ser humano adulto?",
+      "a0": "106",
+      "a1": "156",
+      "a2": "206",
+      "a3": "306"
+    },
+    "piano": {
+      "q": "¿Cuántas teclas tiene un piano estándar?",
+      "a0": "66",
+      "a1": "76",
+      "a2": "78",
+      "a3": "88"
+    },
+    "honey": {
+      "q": "¿Qué insecto produce miel?",
+      "a0": "La abeja",
+      "a1": "La hormiga",
+      "a2": "La mariposa",
+      "a3": "La avispa"
+    }
+  },
+  "bosses": {
+    "tax_golem": "Gólem de los Impuestos",
+    "inflation_dragon": "Dragón de la Inflación",
+    "market_kraken": "Kraken del Mercado",
+    "debt_titan": "Titán de la Deuda"
+  },
+  "effects": {
+    "double_xp": "¡XP doble para todos!",
+    "happy_hour": "Hora feliz: los turnos pagan ×{{multiplier}}.",
+    "gold_rush": "Fiebre del oro: la minería rinde ×{{multiplier}}."
+  },
+  "effect_until": "Termina {{when}}.",
+  "prizes": "Premios: {{prizes}}",
+  "nobody": "Esta vez no hay ganadores.",
+  "math_hint": "Ganan las tres primeras respuestas correctas. ¡Un intento por persona!",
+  "word_hint": "Ordena la palabra ({{letters}} letras). ¡Un intento por persona!",
+  "answer": "Respuesta",
+  "chest_body": "¡Apareció un cofre del tesoro! Quien lo abra primero se queda el botín.",
+  "chest_open": "Abrir el cofre",
+  "chest_opened": "¡{{user}} abrió el cofre y encontró {{amount}}!",
+  "chest_won": "¡Encontraste {{amount}}!",
+  "boss_hint": "Atacad juntos al jefe: el fondo de {{pool}} se reparte según el daño",
+  "attack": "Atacar",
+  "boss_defeated": "¡El jefe ha sido derrotado! Se pagaron las recompensas.",
+  "boss_escaped": "El jefe escapó… se pagó un pequeño premio de consolación.",
+  "hit": "Hiciste {{damage}} de daño.",
+  "hit_crit": "¡Golpe crítico! ¡{{damage}} de daño!",
+  "prediction_body": "¿El precio estará más alto o más bajo cuando termine la ronda {{when}}?",
+  "higher": "Más alto ({{count}})",
+  "lower": "Más bajo ({{count}})",
+  "voted": "Voto guardado. ¡Suerte!",
+  "prediction_up": "Cerró más alto, en {{price}}.",
+  "prediction_down": "Cerró más bajo, en {{price}}.",
+  "prediction_flat": "Sin cambios ({{price}}): nadie gana.",
+  "prediction_winners": "{{count}} jugadores acertaron.",
+  "auction_start": "Puja inicial: {{amount}}",
+  "auction_highest": "Puja más alta: {{amount}} de {{user}}",
+  "auction_hint": "Cada puja debe superar la anterior en un 5 %. Las pujas de última hora alargan la subasta. El dinero va al tesoro.",
+  "auction_won": "¡{{user}} se llevó el lote por {{amount}}!",
+  "bid": "Pujar",
+  "bid_label": "Tu puja",
+  "bid_placed": "¡Tu puja de {{amount}} es la más alta!",
+  "bid_extended": "Tu puja de {{amount}} va en cabeza y la subasta se alargó.",
+  "wrong": "Respuesta incorrecta. ¡Más suerte la próxima vez!",
+  "correct_rank": "¡Correcto! Quedaste #{{rank}} y ganaste {{amount}}.",
+  "correct_late": "Correcto, pero ya se habían repartido todos los premios.",
+  "over": "Este evento ha terminado.",
+  "ends": "Termina {{when}}"
+}

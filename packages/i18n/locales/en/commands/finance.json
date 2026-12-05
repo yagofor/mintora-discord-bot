@@ -1,0 +1,44 @@
+{
+  "loan": {
+    "name": "loan",
+    "description": "Borrow money from the bank"
+  },
+  "insurance": {
+    "name": "insurance",
+    "description": "Protect yourself against theft and disasters"
+  },
+  "deposits": {
+    "name": "deposits",
+    "description": "Term deposits with higher fixed interest"
+  },
+  "crime": {
+    "name": "crime",
+    "description": "Risky crimes — big rewards or jail"
+  },
+  "rob": {
+    "name": "rob",
+    "description": "Try to rob another player's wallet",
+    "options": {
+      "user": {
+        "name": "user",
+        "description": "Your target"
+      }
+    }
+  },
+  "heist": {
+    "name": "heist",
+    "description": "Plan a co-op heist with your crew",
+    "options": {
+      "role": {
+        "name": "role",
+        "description": "Your role in the crew",
+        "choices": {
+          "hacker": "Hacker",
+          "driver": "Driver",
+          "muscle": "Muscle",
+          "lookout": "Lookout"
+        }
+      }
+    }
+  }
+}

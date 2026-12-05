@@ -1,0 +1,1 @@
+ALTER TABLE "user_achievements" ADD COLUMN "claimed_tier" integer DEFAULT 0 NOT NULL;

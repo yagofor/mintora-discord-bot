@@ -1,0 +1,30 @@
+{
+  "balance": {
+    "name": "solde",
+    "description": "Portefeuille, banque et patrimoine",
+    "options": { "user": { "name": "joueur", "description": "Afficher le solde de quelqu'un d'autre" } }
+  },
+  "daily": { "name": "quotidien", "description": "Récupère ta récompense quotidienne et fais grandir ta série" },
+  "rewards": { "name": "récompenses", "description": "Récompenses quotidiennes, hebdomadaires et mensuelles" },
+  "pay": {
+    "name": "payer",
+    "description": "Envoie de l'argent à un autre joueur (taxe de virement incluse)",
+    "options": {
+      "user": { "name": "joueur", "description": "Destinataire" },
+      "amount": { "name": "montant", "description": "Montant, ex. 5000, 2,5k, moitié" },
+      "note": { "name": "note", "description": "Note facultative pour le destinataire" }
+    }
+  },
+  "bank": { "name": "banque", "description": "Ton compte bancaire, ta capacité et tes intérêts" },
+  "deposit": {
+    "name": "déposer",
+    "description": "Transfère de l'argent du portefeuille vers la banque",
+    "options": { "amount": { "name": "montant", "description": "Montant, ex. 5000, tout, 50%" } }
+  },
+  "withdraw": {
+    "name": "retirer",
+    "description": "Transfère de l'argent de la banque vers le portefeuille",
+    "options": { "amount": { "name": "montant", "description": "Montant, ex. 5000, tout, 50%" } }
+  },
+  "tax": { "name": "impôts", "description": "Taux d'imposition et ta tranche" }
+}

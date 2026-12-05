@@ -1,0 +1,189 @@
+{
+  "balance": {
+    "title": "Kontostand von {{name}}",
+    "subtitle": "Level {{level}} · 🔥 {{streak}}-Tage-Serie",
+    "wallet": "Geldbörse",
+    "bank": "Bank",
+    "networth": "Nettovermögen",
+    "real_value": "Kaufkraft",
+    "real_value_hint": "{{amount}} zu Startpreisen",
+    "deposit_all": "Alles einzahlen",
+    "deposit": "Einzahlen…",
+    "withdraw": "Abheben…",
+    "wallet_risk": "Geld in der Geldbörse kann gestohlen werden — auf der Bank ist es sicher.",
+    "breakdown": "Portfolio {{portfolio}} · Immobilien {{property}} · Unternehmen {{business}} · Schulden {{debt}}"
+  },
+  "daily": {
+    "title": "Tagesbelohnung abgeholt!",
+    "streak": "🔥 Serie: **{{streak}} Tage** · Bonus +{{bonus}}",
+    "streak_broken": "💔 Deine {{previous}}-Tage-Serie ist gerissen. Heute beginnt eine neue!",
+    "freeze_used": "🧊 {{count}} Serienschutz hat deine Serie gerettet.",
+    "received": "**+{{amount}}** in deine Geldbörse gelegt",
+    "milestone": "🎉 **Meilenstein: {{streak}} Tage!** Belohnung ×{{multiplier}} und {{crate}}",
+    "next_milestone": "Nächster Meilenstein: {{target}} Tage",
+    "next": "⏳ Nächste Abholung {{next}} · hol sie vor {{expires}} ab, um die Serie zu halten",
+    "rewards": "Belohnungen"
+  },
+  "rewards": {
+    "title": "Belohnungen",
+    "subtitle": "Komm jeden Tag wieder — Serien machen deine Belohnungen größer",
+    "daily": "Täglich",
+    "weekly": "Wöchentlich",
+    "monthly": "Monatlich",
+    "ready": "✅ Bereit zum Abholen",
+    "locked": "🔒 Level {{level}}",
+    "claim_daily": "Täglich abholen",
+    "claim_weekly": "Wöchentlich abholen",
+    "claim_monthly": "Monatlich abholen",
+    "streak": "🔥 Serie **{{streak}}** Tage · nächster Bonus +{{bonus}} · 🧊 {{freezes}} Serienschutz",
+    "claimed": "**+{{amount}}** abgeholt! Nächste {{next}}."
+  },
+  "pay": {
+    "confirm_title": "Überweisung bestätigen",
+    "to": "Empfänger",
+    "amount": "Betrag",
+    "tax": "Überweisungssteuer ({{rate}})",
+    "total": "Du zahlst",
+    "note": "Notiz",
+    "limit": "Tageslimit",
+    "limit_value": "{{used}} von {{limit}} genutzt",
+    "new_account_hint": "Neue Spieler zahlen in den ersten {{days}} Tagen eine höhere Überweisungssteuer (gegen Zweitaccount-Farming).",
+    "send": "Senden",
+    "sent_title": "Geld gesendet",
+    "sent": "Du hast **{{amount}}** an {{user}} gesendet (Steuer {{tax}}).",
+    "received_dm_title": "Du hast Geld erhalten",
+    "received_dm": "**{{sender}}** hat dir **{{amount}}** gesendet.",
+    "received_dm_note": "Notiz: {{note}}",
+    "menu_title": "Geld an {{user}} senden"
+  },
+  "bank": {
+    "title": "Bank",
+    "subtitle": "Sicher vor Dieben · jeden Tag Zinsen",
+    "wallet": "Geldbörse",
+    "balance": "Bankguthaben",
+    "capacity": "Kapazität",
+    "rate": "Einlagenzins",
+    "rate_value": "{{rate}} % pro Tag",
+    "interest": "Geschätzte Zinsen",
+    "interest_value": "≈ {{amount}} / Tag",
+    "term": "Festgeld",
+    "term_value": "{{count}} aktiv · {{amount}}",
+    "policy": "Leitzins der Zentralbank: {{rate}} % / Tag",
+    "capacity_hint": "Die Kapazität wächst mit deinem Level, Bankkarten und Immobilien.",
+    "full": "Deine Bank ist voll ({{capacity}}). Steig im Level auf oder kauf eine Bankkarte, um sie zu vergrößern.",
+    "deposited": "**{{amount}}** eingezahlt.",
+    "deposited_capped": "**{{amount}}** eingezahlt — deine Bank ist jetzt voll.",
+    "withdrawn": "**{{amount}}** abgehoben.",
+    "modal_deposit": "Einzahlen",
+    "modal_withdraw": "Abheben",
+    "modal_amount": "Betrag",
+    "modal_placeholder": "1500, 2,5k, alles, 50%…",
+    "term_full": "Festgelder teilen sich deine Bankkapazität ({{capacity}}). Du kannst noch bis zu {{room}} anlegen.",
+    "real_rate": "Realrendite {{rate}} % / Tag nach Inflation"
+  },
+  "tax": {
+    "title": "Finanzamt",
+    "subtitle": "Jede Steuer fließt in die Staatskasse — und {{burn}} davon wird vernichtet",
+    "transfer": "Überweisungssteuer",
+    "transfer_value": "{{rate}} · {{newRate}} für Konten, die jünger als {{days}} Tage sind",
+    "income": "Einkommensteuer (nach Nettovermögen)",
+    "vat": "Mehrwertsteuer (in Shoppreisen enthalten)",
+    "capital": "Kapitalertragsteuer",
+    "market": "Marktgebühr",
+    "wealth": "Wöchentliche Vermögensteuer",
+    "wealth_value": "{{rate}} über {{threshold}} (nur die reichsten Spieler)",
+    "property": "Wöchentliche Grundsteuer",
+    "your_bracket": "Dein Einkommensteuersatz: **{{rate}}**",
+    "paid": "Insgesamt von dir gezahlte Steuern: {{amount}}"
+  },
+  "report": {
+    "title": "Zentralbank von {{bot}}",
+    "subtitle": "{{icon}} {{phase}} · aktualisiert {{updated}}",
+    "supply": "Geldmenge",
+    "treasury": "Staatskasse",
+    "reserve": "Reserve {{pct}} · Belohnungen ×{{health}}",
+    "circulating": "Im Umlauf",
+    "cpi": "Preisindex (VPI)",
+    "rate": "Leitzins",
+    "rate_value": "{{policy}} %/Tag · Einlagen {{deposit}} % · Kredite ab {{loan}} %",
+    "confidence": "Vertrauen",
+    "gdp": "Produktion (24 h)",
+    "velocity": "Umlaufgeschwindigkeit",
+    "gini": "Ungleichheit (Gini)",
+    "active": "heute aktiv",
+    "tab_overview": "Übersicht",
+    "tab_history": "Druckprotokoll",
+    "history_title": "Das Buch der Münzanstalt",
+    "history_subtitle": "Jede je gedruckte oder vernichtete Münze — komplett öffentlich",
+    "history_hint": "Geld drucken erhöht die Preise für alle. Geld vernichten bewirkt das Gegenteil.",
+    "kinds": {
+      "genesis": "Genesis",
+      "mint": "Gedruckt",
+      "burn": "Vernichtet",
+      "auto_burn": "Steuervernichtung",
+      "expansion": "Bevölkerungswachstum",
+      "stimulus": "Krisenhilfe",
+      "gold_backed": "Goldgedeckte Ausgabe"
+    },
+    "phase_hint": {
+      "boom": "☀️ Boom: Löhne und Börsen bekommen Rückenwind — genieß es, solange es anhält.",
+      "expansion": "🌤️ Aufschwung: eine gesunde Wirtschaft mit etwas höheren Löhnen.",
+      "stable": "☁️ Stabil: nichts Ungewöhnliches. Ein guter Moment, um Investitionen zu planen.",
+      "recession": "🌧️ Rezession: Löhne schrumpfen und die Märkte wackeln. Bargeld und Gold fühlen sich sicherer an.",
+      "crisis": "⛈️ Krise: Die Staatskasse kämpft. Belohnungen sind gekürzt, bis sie sich erholt."
+    },
+    "stale": "Veraltete Daten: Die Zentralbank wurde zuletzt {{updated}} aktualisiert. Das Team sollte den Worker prüfen."
+  },
+  "concepts": {
+    "supply": {
+      "emoji": "🖨️",
+      "title": "Geldmenge",
+      "body": "Die gesamte Menge an {{currency}}, die existiert. Sie ist **fest**: Münzen wandern zwischen Spielern und der Staatskasse, werden aber nie umsonst erschaffen. Sie wächst nur, wenn die Zentralbank Geld druckt (mit Kosten) oder die Bevölkerung wächst."
+    },
+    "treasury": {
+      "emoji": "🏛️",
+      "title": "Staatskasse & Gesundheit",
+      "body": "Die Staatskasse zahlt jeden Lohn und jede Belohnung. Ihre **Gesundheit** ist ihr Anteil an der Geldmenge. Eine gesunde Staatskasse bedeutet großzügige Belohnungen; horten die Spieler und die Kasse schrumpft, sinken die Belohnungen, bis Steuern und Ausgaben sie wieder füllen."
+    },
+    "cpi": {
+      "emoji": "🛒",
+      "title": "Preisindex (VPI)",
+      "body": "Der VPI zeigt, wie teuer alles im Vergleich zum ersten Tag (100) ist. Shoppreise, Reparaturen und Essen folgen ihm. Erreicht er 120, kostet alles 20 % mehr — und Geld auf der Bank kauft 20 % weniger."
+    },
+    "rate": {
+      "emoji": "📊",
+      "title": "Zinssatz",
+      "body": "Die Zentralbank legt einen täglichen Leitzins fest. Bei hoher Inflation erhöht sie ihn, damit Sparen mehr bringt und Kredite teurer werden — das kühlt die Wirtschaft ab. In Rezessionen senkt sie die Zinsen."
+    },
+    "confidence": {
+      "emoji": "🤝",
+      "title": "Vertrauen",
+      "body": "Wie sehr die Spieler der Währung vertrauen. Gelddrucken und hohe Inflation senken es; Geldvernichtung und Stabilität stärken es. Wenig Vertrauen drückt Aktien nach unten und Gold nach oben."
+    },
+    "phase": {
+      "emoji": "🌦️",
+      "title": "Wirtschaftswetter",
+      "body": "Der Konjunkturzyklus: Boom, Aufschwung, Stabil, Rezession oder Krise. Er wird aus realer Produktion, Inflation, Gesundheit der Staatskasse und Vertrauen berechnet und verändert Löhne, Aktien und Events."
+    },
+    "gdp": {
+      "emoji": "🏭",
+      "title": "Produktion & Umlaufgeschwindigkeit",
+      "body": "Die Produktion zählt produktive Aktionen (Schichten, hergestellte Waren, geerntete Rohstoffe). Die Umlaufgeschwindigkeit zeigt, wie schnell Geld den Besitzer wechselt. In einer lebhaften Wirtschaft sind beide Werte hoch."
+    },
+    "gini": {
+      "emoji": "⚖️",
+      "title": "Ungleichheit (Gini)",
+      "body": "0 bedeutet, alle besitzen gleich viel, 1 bedeutet, ein Spieler besitzt alles. Vermögensteuern für die reichsten Spieler halten die Wirtschaft für Neulinge spielbar."
+    },
+    "printing": {
+      "emoji": "💸",
+      "title": "Warum Gelddrucken etwas kostet",
+      "body": "Taucht neues Geld auf, jagen mehr Münzen dieselben Waren: Die Preise springen sofort, Löhne ziehen nur langsam nach, Ersparnisse verlieren an Wert, das Vertrauen sinkt, die Zentralbank erhöht die Zinsen und Gold steigt. Jeder Druck ist im Druckprotokoll öffentlich."
+    }
+  },
+  "wealth_tax": {
+    "title": "Wöchentliche Vermögensteuer",
+    "body": "Du hast **{{amount}}** Vermögensteuer gezahlt ({{rate}} deines Nettovermögens über {{threshold}}).",
+    "hint": "Nur die reichsten Spieler zahlen sie. Sie hält das Geld im Umlauf und die Staatskasse gesund."
+  }
+}

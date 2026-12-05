@@ -1,0 +1,207 @@
+{
+  "casino": {
+    "name": "kumarhane",
+    "description": "Doğrulanabilir adil sonuçlu kumarhane oyunları",
+    "sub": {
+      "lobby": {
+        "name": "lobi",
+        "description": "Tüm oyunlar, oranlar ve jackpot"
+      },
+      "coinflip": {
+        "name": "yazıtura",
+        "description": "Yazı mı tura mı — ×1.96 öder",
+        "options": {
+          "bet": {
+            "name": "bahis",
+            "description": "Bahsin (ör. 500, 1.5k, yarım, hepsi)"
+          },
+          "side": {
+            "name": "taraf",
+            "description": "Yazı ya da tura",
+            "choices": {
+              "heads": "Yazı",
+              "tails": "Tura"
+            }
+          }
+        }
+      },
+      "dice": {
+        "name": "zar",
+        "description": "Seçtiğin şansın altında (ya da üstünde) at",
+        "options": {
+          "bet": {
+            "name": "bahis",
+            "description": "Bahsin (ör. 500, 1.5k, yarım, hepsi)"
+          },
+          "chance": {
+            "name": "şans",
+            "description": "Yüzde kazanma şansı (2–95, varsayılan 50)"
+          },
+          "direction": {
+            "name": "yön",
+            "description": "Altı ya da üstü",
+            "choices": {
+              "under": "Altı",
+              "over": "Üstü"
+            }
+          }
+        }
+      },
+      "slots": {
+        "name": "slot",
+        "description": "Slot makinesini çevir (ilerleyen jackpot)",
+        "options": {
+          "bet": {
+            "name": "bahis",
+            "description": "Bahsin (ör. 500, 1.5k, yarım, hepsi)"
+          }
+        }
+      },
+      "roulette": {
+        "name": "rulet",
+        "description": "Avrupa ruleti",
+        "options": {
+          "bet": {
+            "name": "bahis",
+            "description": "Bahsin (ör. 500, 1.5k, yarım, hepsi)"
+          },
+          "on": {
+            "name": "tür",
+            "description": "Neye oynuyorsun",
+            "choices": {
+              "red": "Kırmızı ×2",
+              "black": "Siyah ×2",
+              "odd": "Tek ×2",
+              "even": "Çift ×2",
+              "low": "1–18 ×2",
+              "high": "19–36 ×2",
+              "dozen1": "1. düzine ×3",
+              "dozen2": "2. düzine ×3",
+              "dozen3": "3. düzine ×3",
+              "number": "Tek sayı ×36"
+            }
+          },
+          "number": {
+            "name": "sayı",
+            "description": "Tek sayı bahsi için sayı (0–36)"
+          }
+        }
+      },
+      "wheel": {
+        "name": "çark",
+        "description": "Şans çarkını çevir",
+        "options": {
+          "bet": {
+            "name": "bahis",
+            "description": "Bahsin (ör. 500, 1.5k, yarım, hepsi)"
+          }
+        }
+      },
+      "blackjack": {
+        "name": "blackjack",
+        "description": "Bir el blackjack oyna",
+        "options": {
+          "bet": {
+            "name": "bahis",
+            "description": "Bahsin (ör. 500, 1.5k, yarım, hepsi)"
+          }
+        }
+      },
+      "mines": {
+        "name": "mayın",
+        "description": "Elmasları bul, mayınlardan kaç",
+        "options": {
+          "bet": {
+            "name": "bahis",
+            "description": "Bahsin (ör. 500, 1.5k, yarım, hepsi)"
+          },
+          "mines": {
+            "name": "mayın",
+            "description": "Mayın sayısı (1–20, varsayılan 3)"
+          }
+        }
+      },
+      "highlow": {
+        "name": "büyükküçük",
+        "description": "Büyük mü küçük mü tahmin et",
+        "options": {
+          "bet": {
+            "name": "bahis",
+            "description": "Bahsin (ör. 500, 1.5k, yarım, hepsi)"
+          }
+        }
+      },
+      "crash": {
+        "name": "crash",
+        "description": "Roket çakılmadan önce parayı çek",
+        "options": {
+          "bet": {
+            "name": "bahis",
+            "description": "Bahsin (ör. 500, 1.5k, yarım, hepsi)"
+          },
+          "auto": {
+            "name": "otomatik",
+            "description": "Otomatik çekme çarpanı (ör. 2)"
+          }
+        }
+      },
+      "race": {
+        "name": "yarış",
+        "description": "Bu kanalda at yarışı başlat"
+      },
+      "duel": {
+        "name": "düello",
+        "description": "Bir oyuncuyu düelloya davet et",
+        "options": {
+          "user": {
+            "name": "kullanıcı",
+            "description": "Rakibin"
+          },
+          "bet": {
+            "name": "bahis",
+            "description": "Bahsin (ör. 500, 1.5k, yarım, hepsi)"
+          },
+          "game": {
+            "name": "oyun",
+            "description": "Düello oyunu (varsayılan yazı tura)",
+            "choices": {
+              "coinflip": "Yazı tura",
+              "dice": "Zar"
+            }
+          }
+        }
+      },
+      "limits": {
+        "name": "limitler",
+        "description": "Kayıp limitleri ve kumarhane molası"
+      },
+      "stats": {
+        "name": "istatistik",
+        "description": "Kumarhane istatistiklerin"
+      }
+    }
+  },
+  "lottery": {
+    "name": "piyango",
+    "description": "Haftalık piyango"
+  },
+  "scratch": {
+    "name": "kazı-kazan",
+    "description": "Kazı kazan kartları",
+    "options": {
+      "card": {
+        "name": "kart",
+        "description": "Kart türü (varsayılan bronz)",
+        "choices": {
+          "bronze": "Bronz",
+          "silver": "Gümüş",
+          "gold": "Altın"
+        }
+      }
+    }
+  },
+  "fair": {
+    "name": "adalet",
+    "description": "Doğrulanabilir adillik tohumları ve doğrulama"
+  }
+}

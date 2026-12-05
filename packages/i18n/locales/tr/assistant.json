@@ -1,0 +1,58 @@
+{
+  "title": "Mintora Asistanı",
+  "subtitle": "“{{question}}” için cevap",
+  "thinking": "Bakıyorum…",
+  "not_found": "Bununla ilgili bir şey bulamadım. Bir komut, eşya, meslek veya konu adıyla tekrar dene — ya da {{help}} menüsüne göz at.",
+  "empty": "Merhaba! Beni etiketleyip soru sorabilirsin, örneğin: **@{{bot}} buğday nasıl satılır?** veya **@{{bot}} enflasyon nedir?**",
+  "did_you_mean": "İlgili diğer cevaplar…",
+  "footer": "Oyunla ilgili her soruda beni etiketle · cevaplar canlı oyun verisinden gelir",
+  "cooldown": "Lütfen birkaç saniyede bir soru sor.",
+  "labels": {
+    "command": "Komut",
+    "subcommands": "Alt komutlar",
+    "rarity": "Nadirlik",
+    "shop_price": "Mağaza fiyatı",
+    "market_price": "Pazar alış fiyatı",
+    "level": "Gereken seviye",
+    "energy": "Vardiya başı enerji",
+    "pay": "Taban maaş",
+    "type": "Tür",
+    "cost": "Fiyat",
+    "revenue": "Gelir",
+    "cap": "Depo",
+    "limit": "Dünyadaki adet",
+    "rent": "Kira",
+    "perk": "Bonus",
+    "egg": "Yumurta",
+    "price": "Hisse fiyatı",
+    "sector": "Sektör",
+    "dividend": "Temettü verimi",
+    "how_to_get": "Nasıl elde edilir",
+    "used_in": "Şunların üretiminde kullanılır",
+    "open": "Aç"
+  },
+  "sources": {
+    "shop": "{{cmd}} üzerinden satın al",
+    "craft": "{{cmd}} ile üret: {{inputs}}",
+    "gather": "Üretim meslekleriyle ({{work}}) veya maceralarda ({{explore}}) topla",
+    "market": "Oyuncular sattıkça şehir pazarından ({{cmd}}) satın al",
+    "crate": "Sandıklardan ve ödüllerden çıkar"
+  },
+  "job_types": {
+    "service": "Maaşlı",
+    "production": "Kaynak üretir"
+  },
+  "per_hour": "{{amount}} / saat",
+  "per_day": "{{amount}} / gün",
+  "hours": "{{count}} sa",
+  "economy": {
+    "title": "Ekonominin şu anki durumu",
+    "phase": "Ekonomi havası",
+    "cpi": "Fiyat endeksi (TÜFE)",
+    "inflation": "Haftalık enflasyon",
+    "rate": "Politika faizi",
+    "reserve": "Hazine rezervi",
+    "supply": "Para arzı",
+    "more": "Tam rapor: {{cmd}}"
+  }
+}

@@ -1,0 +1,514 @@
+{
+  "stone": {
+    "name": "Stone",
+    "desc": "Common rock. Used for glass."
+  },
+  "coal": {
+    "name": "Coal",
+    "desc": "Fuel for smelting ores."
+  },
+  "copper_ore": {
+    "name": "Copper Ore",
+    "desc": "Turns into copper wire."
+  },
+  "iron_ore": {
+    "name": "Iron Ore",
+    "desc": "Smelt it into iron ingots."
+  },
+  "silver_ore": {
+    "name": "Silver Ore",
+    "desc": "A shiny, valuable ore."
+  },
+  "gold_ore": {
+    "name": "Gold Ore",
+    "desc": "Refines into gold bars — the world has only so much."
+  },
+  "raw_gem": {
+    "name": "Raw Gem",
+    "desc": "Cut it to reveal its value."
+  },
+  "ancient_relic": {
+    "name": "Ancient Relic",
+    "desc": "A priceless find from deep below."
+  },
+  "wheat": {
+    "name": "Wheat",
+    "desc": "Ground into flour."
+  },
+  "potato": {
+    "name": "Potato",
+    "desc": "Great for fries."
+  },
+  "carrot": {
+    "name": "Carrot",
+    "desc": "Crunchy and healthy."
+  },
+  "corn": {
+    "name": "Corn",
+    "desc": "Sweet golden kernels."
+  },
+  "tomato": {
+    "name": "Tomato",
+    "desc": "Essential for pizza and salad."
+  },
+  "strawberry": {
+    "name": "Strawberry",
+    "desc": "Sweet berries for cakes."
+  },
+  "coffee_bean": {
+    "name": "Coffee Bean",
+    "desc": "Roast it for the best coffee."
+  },
+  "golden_apple": {
+    "name": "Golden Apple",
+    "desc": "A legendary harvest."
+  },
+  "junk": {
+    "name": "Old Boot",
+    "desc": "Someone lost this. Worth almost nothing."
+  },
+  "sardine": {
+    "name": "Sardine",
+    "desc": "Small but tasty."
+  },
+  "trout": {
+    "name": "Trout",
+    "desc": "A river favourite."
+  },
+  "salmon": {
+    "name": "Salmon",
+    "desc": "Perfect for sushi."
+  },
+  "tuna": {
+    "name": "Tuna",
+    "desc": "A strong deep-sea fish."
+  },
+  "octopus": {
+    "name": "Octopus",
+    "desc": "Eight arms, high price."
+  },
+  "pearl": {
+    "name": "Pearl",
+    "desc": "Found inside a rare oyster."
+  },
+  "golden_fish": {
+    "name": "Golden Fish",
+    "desc": "Legends say it grants wishes."
+  },
+  "log": {
+    "name": "Log",
+    "desc": "Basic wood."
+  },
+  "pine_log": {
+    "name": "Pine Log",
+    "desc": "Light and fragrant."
+  },
+  "oak_log": {
+    "name": "Oak Log",
+    "desc": "Strong hardwood."
+  },
+  "birch_log": {
+    "name": "Birch Log",
+    "desc": "Pale and elegant."
+  },
+  "resin": {
+    "name": "Resin",
+    "desc": "Sticky tree sap."
+  },
+  "ebony_log": {
+    "name": "Ebony Log",
+    "desc": "Rare black wood."
+  },
+  "ancient_wood": {
+    "name": "Ancient Wood",
+    "desc": "From a thousand-year-old tree."
+  },
+  "plank": {
+    "name": "Plank",
+    "desc": "Processed wood for building."
+  },
+  "glass": {
+    "name": "Glass",
+    "desc": "Melted stone, crystal clear."
+  },
+  "iron_ingot": {
+    "name": "Iron Ingot",
+    "desc": "Smelted iron."
+  },
+  "steel": {
+    "name": "Steel",
+    "desc": "Iron and coal combined — industry loves it."
+  },
+  "copper_wire": {
+    "name": "Copper Wire",
+    "desc": "Needed for electronics."
+  },
+  "silver_ingot": {
+    "name": "Silver Ingot",
+    "desc": "Pure silver."
+  },
+  "gold_bar": {
+    "name": "Gold Bar",
+    "desc": "Can be refined into tradeable gold grams."
+  },
+  "cut_gem": {
+    "name": "Cut Gem",
+    "desc": "A brilliant, polished stone."
+  },
+  "flour": {
+    "name": "Flour",
+    "desc": "For bread, pizza and cakes."
+  },
+  "roasted_coffee": {
+    "name": "Roasted Coffee",
+    "desc": "Cafés pay well for it."
+  },
+  "circuit": {
+    "name": "Circuit Board",
+    "desc": "High-tech component."
+  },
+  "furniture": {
+    "name": "Furniture",
+    "desc": "Handmade and valuable."
+  },
+  "jewelry": {
+    "name": "Jewelry",
+    "desc": "A masterpiece of gems and silver."
+  },
+  "apple": {
+    "name": "Apple",
+    "desc": "A quick snack. +8 energy."
+  },
+  "bread": {
+    "name": "Bread",
+    "desc": "Fresh from the oven. +14 energy."
+  },
+  "fries": {
+    "name": "Fries",
+    "desc": "Crispy. +16 energy."
+  },
+  "salad": {
+    "name": "Salad",
+    "desc": "Healthy and fresh. +22 energy."
+  },
+  "coffee_cup": {
+    "name": "Coffee",
+    "desc": "+18 energy and a small XP boost."
+  },
+  "fish_sandwich": {
+    "name": "Fish Sandwich",
+    "desc": "+32 energy."
+  },
+  "pizza": {
+    "name": "Pizza",
+    "desc": "+40 energy."
+  },
+  "sushi": {
+    "name": "Sushi",
+    "desc": "+55 energy."
+  },
+  "strawberry_cake": {
+    "name": "Strawberry Cake",
+    "desc": "+50 energy."
+  },
+  "energy_drink": {
+    "name": "Energy Drink",
+    "desc": "+60 energy, can exceed your max."
+  },
+  "golden_feast": {
+    "name": "Golden Feast",
+    "desc": "+100 energy, can exceed your max."
+  },
+  "certificate_trading": {
+    "name": "Trading Certificate",
+    "desc": "Unlocks the Trader job."
+  },
+  "diploma_cs": {
+    "name": "Computer Science Diploma",
+    "desc": "Unlocks the Developer job."
+  },
+  "diploma_law": {
+    "name": "Law Degree",
+    "desc": "Unlocks the Lawyer job."
+  },
+  "diploma_medicine": {
+    "name": "Medical Degree",
+    "desc": "Unlocks the Doctor job."
+  },
+  "xp_boost": {
+    "name": "XP Boost",
+    "desc": "Double XP for 1 hour."
+  },
+  "work_boost": {
+    "name": "Work Boost",
+    "desc": "+50% work pay for 1 hour."
+  },
+  "luck_potion": {
+    "name": "Luck Potion",
+    "desc": "Better rare finds and crime odds for 30 minutes."
+  },
+  "energy_potion": {
+    "name": "Energy Potion",
+    "desc": "+50 energy, can exceed your max."
+  },
+  "streak_freeze": {
+    "name": "Streak Freeze",
+    "desc": "Protects your daily streak for one missed day."
+  },
+  "lawyer_card": {
+    "name": "Lawyer Card",
+    "desc": "Get out of jail instantly."
+  },
+  "padlock": {
+    "name": "Padlock",
+    "desc": "Blocks one robbery attempt."
+  },
+  "bodyguard": {
+    "name": "Bodyguard",
+    "desc": "Nobody can rob you for 24 hours."
+  },
+  "bank_card_silver": {
+    "name": "Silver Bank Card",
+    "desc": "More bank capacity."
+  },
+  "bank_card_gold": {
+    "name": "Gold Bank Card",
+    "desc": "Much more bank capacity."
+  },
+  "bank_card_platinum": {
+    "name": "Platinum Bank Card",
+    "desc": "Huge bank capacity."
+  },
+  "bank_card_black": {
+    "name": "Black Card",
+    "desc": "For the ultra rich."
+  },
+  "energy_core": {
+    "name": "Energy Core",
+    "desc": "+20 max energy permanently (up to 5)."
+  },
+  "quest_slot": {
+    "name": "Quest Slot",
+    "desc": "+1 daily quest permanently (up to 2)."
+  },
+  "business_license": {
+    "name": "Business License",
+    "desc": "+1 business slot (up to 3)."
+  },
+  "auto_manager": {
+    "name": "Auto Manager",
+    "desc": "Collects your businesses automatically for 7 days."
+  },
+  "bg_midnight": {
+    "name": "Midnight Background",
+    "desc": "Profile background."
+  },
+  "bg_ocean": {
+    "name": "Ocean Background",
+    "desc": "Profile background."
+  },
+  "bg_forest": {
+    "name": "Forest Background",
+    "desc": "Profile background."
+  },
+  "bg_sunset": {
+    "name": "Sunset Background",
+    "desc": "Profile background."
+  },
+  "bg_sakura": {
+    "name": "Sakura Background",
+    "desc": "Profile background."
+  },
+  "bg_neon": {
+    "name": "Neon Background",
+    "desc": "Profile background."
+  },
+  "bg_gold": {
+    "name": "Golden Background",
+    "desc": "Profile background."
+  },
+  "bg_galaxy": {
+    "name": "Galaxy Background",
+    "desc": "Profile background."
+  },
+  "title_hustler": {
+    "name": "Title: Hustler",
+    "desc": "Profile title."
+  },
+  "title_investor": {
+    "name": "Title: Investor",
+    "desc": "Profile title."
+  },
+  "title_gambler": {
+    "name": "Title: High Roller",
+    "desc": "Profile title."
+  },
+  "title_tycoon": {
+    "name": "Title: Tycoon",
+    "desc": "Profile title."
+  },
+  "title_mogul": {
+    "name": "Title: Mogul",
+    "desc": "Profile title."
+  },
+  "bicycle": {
+    "name": "Bicycle",
+    "desc": "+10% courier pay. Loses value over time."
+  },
+  "scooter": {
+    "name": "Scooter",
+    "desc": "+20% courier pay. Loses value over time."
+  },
+  "sedan": {
+    "name": "Sedan",
+    "desc": "Faster deliveries and trades. Loses value over time."
+  },
+  "sports_car": {
+    "name": "Sports Car",
+    "desc": "A status symbol that boosts jobs."
+  },
+  "supercar": {
+    "name": "Supercar",
+    "desc": "The fastest way to flex."
+  },
+  "yacht": {
+    "name": "Yacht",
+    "desc": "Fishers earn more. Pure luxury."
+  },
+  "crate_common": {
+    "name": "Common Crate",
+    "desc": "Random goodies."
+  },
+  "crate_rare": {
+    "name": "Rare Crate",
+    "desc": "Better random rewards."
+  },
+  "crate_epic": {
+    "name": "Epic Crate",
+    "desc": "Great rewards inside."
+  },
+  "crate_legendary": {
+    "name": "Legendary Crate",
+    "desc": "The best rewards."
+  },
+  "crate_seasonal": {
+    "name": "Seasonal Crate",
+    "desc": "Exclusive season rewards."
+  },
+  "egg_common": {
+    "name": "Pet Egg",
+    "desc": "Hatches into a common pet."
+  },
+  "egg_rare": {
+    "name": "Rare Pet Egg",
+    "desc": "Hatches into a rare pet."
+  },
+  "egg_legendary": {
+    "name": "Dragon Egg",
+    "desc": "Something legendary is inside."
+  },
+  "pet_food": {
+    "name": "Pet Food",
+    "desc": "Feeds your pet."
+  },
+  "pet_treat": {
+    "name": "Pet Treat",
+    "desc": "Makes your pet happy and gives XP."
+  },
+  "trophy_genesis": {
+    "name": "Genesis Trophy",
+    "desc": "Only 500 will ever exist."
+  },
+  "crown_founder": {
+    "name": "Founder's Crown",
+    "desc": "Only 100 will ever exist."
+  },
+  "statue_mint": {
+    "name": "Mint Statue",
+    "desc": "Only 1,000 will ever exist."
+  },
+  "season_relic": {
+    "name": "Season Relic",
+    "desc": "Proof you conquered a season."
+  },
+  "pickaxe_t1": {
+    "name": "Wooden Pickaxe",
+    "desc": "Required for mining. Tier 1."
+  },
+  "pickaxe_t2": {
+    "name": "Stone Pickaxe",
+    "desc": "Required for mining. Tier 2."
+  },
+  "pickaxe_t3": {
+    "name": "Iron Pickaxe",
+    "desc": "Required for mining. Tier 3."
+  },
+  "pickaxe_t4": {
+    "name": "Diamond Pickaxe",
+    "desc": "Required for mining. Tier 4."
+  },
+  "pickaxe_t5": {
+    "name": "Mythic Pickaxe",
+    "desc": "Required for mining. Tier 5."
+  },
+  "rod_t1": {
+    "name": "Wooden Fishing Rod",
+    "desc": "Required for fishing. Tier 1."
+  },
+  "rod_t2": {
+    "name": "Stone Fishing Rod",
+    "desc": "Required for fishing. Tier 2."
+  },
+  "rod_t3": {
+    "name": "Iron Fishing Rod",
+    "desc": "Required for fishing. Tier 3."
+  },
+  "rod_t4": {
+    "name": "Diamond Fishing Rod",
+    "desc": "Required for fishing. Tier 4."
+  },
+  "rod_t5": {
+    "name": "Mythic Fishing Rod",
+    "desc": "Required for fishing. Tier 5."
+  },
+  "axe_t1": {
+    "name": "Wooden Axe",
+    "desc": "Required for lumberjacking. Tier 1."
+  },
+  "axe_t2": {
+    "name": "Stone Axe",
+    "desc": "Required for lumberjacking. Tier 2."
+  },
+  "axe_t3": {
+    "name": "Iron Axe",
+    "desc": "Required for lumberjacking. Tier 3."
+  },
+  "axe_t4": {
+    "name": "Diamond Axe",
+    "desc": "Required for lumberjacking. Tier 4."
+  },
+  "axe_t5": {
+    "name": "Mythic Axe",
+    "desc": "Required for lumberjacking. Tier 5."
+  },
+  "hoe_t1": {
+    "name": "Wooden Hoe",
+    "desc": "Required for farming. Tier 1."
+  },
+  "hoe_t2": {
+    "name": "Stone Hoe",
+    "desc": "Required for farming. Tier 2."
+  },
+  "hoe_t3": {
+    "name": "Iron Hoe",
+    "desc": "Required for farming. Tier 3."
+  },
+  "hoe_t4": {
+    "name": "Diamond Hoe",
+    "desc": "Required for farming. Tier 4."
+  },
+  "hoe_t5": {
+    "name": "Mythic Hoe",
+    "desc": "Required for farming. Tier 5."
+  }
+}

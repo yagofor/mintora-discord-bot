@@ -1,0 +1,65 @@
+{
+  "title": "Aide de {{bot}}",
+  "subtitle": "Une économie vivante où chaque {{currency}} n'existe qu'une seule fois",
+  "intro": "Dans Mintora, l'argent n'est **jamais créé à partir de rien**. Chaque {{currency}} que tu gagnes vient du Trésor de la banque centrale ou d'autres joueurs — et y retourne via les impôts, les boutiques et les frais. Quand le Trésor est riche, les récompenses sont généreuses ; quand il s'épuise, les temps deviennent durs. Si l'équipe imprime de l'argent, les prix montent pour tout le monde. 📈",
+  "quickstart": "Démarrage rapide",
+  "tip": "Astuce : les montants acceptent des raccourcis comme `2.5k`, `1m`, `all`, `half` ou `25%`.",
+  "choose": "Choisis un sujet…",
+  "topics": {
+    "start": {
+      "title": "Bien démarrer",
+      "short": "Les cinq premières choses à faire",
+      "body": "Lance `/start` pour une visite guidée récompensée. Récupère `/daily` chaque jour pour construire ta série, fais des services avec `/work`, garde ton épargne à la `/bank` et dépense intelligemment dans la `/shop`."
+    },
+    "money": {
+      "title": "Le système monétaire",
+      "short": "Masse limitée, inflation, banque centrale",
+      "body": "🏛️ **Trésor :** paie les salaires et les récompenses. Sa santé (réserve ÷ masse) ajuste chaque récompense.\n🖨️ **Masse monétaire :** le total des {{currency}} existants. Elle ne grandit que si l'équipe imprime de l'argent ou si la population augmente.\n🛒 **Prix (IPC) :** les prix des boutiques suivent l'indice des prix. Imprimer de l'argent le fait monter — ton épargne perd du pouvoir d'achat.\n📊 **Taux directeur :** la banque centrale le relève quand l'inflation est forte et le baisse en récession.\n🌦️ **Météo économique :** boom, expansion, stable, récession ou crise — elle modifie salaires, actions et événements."
+    },
+    "work": {
+      "title": "Travail et carrière",
+      "short": "Métiers, mini-jeux et énergie",
+      "body": "Chaque métier a son propre mini-jeu rapide : mieux tu joues, plus tu gagnes (0,6×–1,6×). Les métiers de production (mineur, fermier, pêcheur, bûcheron) produisent des ressources au lieu d'un salaire. Les services coûtent de l'énergie, qui se recharge avec le temps ou en mangeant. Gravis six échelons, achète des diplômes et débloque de meilleurs métiers."
+    },
+    "market": {
+      "title": "Marché et artisanat",
+      "short": "Prix selon l'offre et la demande",
+      "body": "Le marché de la ville achète les ressources à des prix fixés par l'offre et la demande réelles : si tout le monde vend du blé, le blé devient bon marché. Transforme les ressources en produits pour de meilleures marges et livre des produits aux contrats mondiaux de la ville pour des récompenses partagées et des bonus pour tous les serveurs."
+    },
+    "bank": {
+      "title": "Banque et virements",
+      "short": "Épargne, intérêts, prêts",
+      "body": "Ton portefeuille peut être volé — la banque, non. La banque verse des intérêts quotidiens liés au taux de la banque centrale, jusqu'à ta capacité. Les prêts dépendent de ton score de crédit. Les virements entre joueurs paient une petite taxe qui retourne au Trésor."
+    },
+    "invest": {
+      "title": "Investir",
+      "short": "Actions et or",
+      "body": "Les actions bougent avec l'actualité, le cycle économique et l'activité réelle des joueurs dans leur secteur. L'or a une quantité fixe et monte généralement quand on imprime de l'argent — une protection classique contre l'inflation."
+    },
+    "casino": {
+      "title": "Casino",
+      "short": "Jeux équitables et vérifiables",
+      "body": "Chaque résultat est généré à partir d'une graine serveur hachée, de ta graine client et d'un nonce : tu peux vérifier chaque partie avec `/fair`. L'avantage de la maison alimente le Trésor. Fixe des limites de pertes personnelles quand tu veux."
+    },
+    "progress": {
+      "title": "Progression et récompenses",
+      "short": "Niveaux, quêtes, saisons, classements",
+      "body": "Ton niveau est global — il te suit sur tous les serveurs. Monter de niveau donne des pièces, des caisses et des titres et débloque des fonctions. Termine les quêtes quotidiennes, chasse les succès, progresse dans le passe de saison et grimpe dans les classements (serveur et mondial)."
+    },
+    "shop": {
+      "title": "Boutique et biens",
+      "short": "Objets, entreprises, immobilier",
+      "body": "Achète des outils, de la nourriture, des bonus, des améliorations et des cosmétiques. Objectifs à long terme : des entreprises qui rapportent en ton absence, de l'immobilier limité qui verse un loyer, des animaux aux bonus passifs et des objets de collection numérotés. Échange avec les autres à la salle des ventes."
+    },
+    "crime": {
+      "title": "Crime",
+      "short": "Gros risques, gros gains",
+      "body": "Les crimes peuvent rapporter gros — ou t'envoyer en prison avec une amende. Les vols ne fonctionnent qu'entre joueurs ayant désactivé le mode passif. Cadenas, gardes du corps et assurances protègent ton portefeuille."
+    },
+    "settings": {
+      "title": "Profil et paramètres",
+      "short": "Langue, confidentialité, options du serveur",
+      "body": "Choisis ta langue (ou celle de Discord), règle les notifications, cache-toi des classements et active ou désactive le mode passif. Les administrateurs peuvent définir une langue par défaut et désactiver des fonctions sur leur serveur."
+    }
+  }
+}

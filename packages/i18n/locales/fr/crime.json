@@ -1,0 +1,90 @@
+{
+  "title": "Pègre",
+  "subtitle": "Gros risques, gros gains",
+  "jailed_until": "🚔 Tu es en prison jusqu'à {{until}}",
+  "hint": "Les crimes ratés coûtent une amende et peuvent t'envoyer en prison. Les potions de chance améliorent tes chances.",
+  "chance": "{{pct}} de chances",
+  "choose": "Choisis un crime…",
+  "bail": "Payer la caution ({{price}})",
+  "bail_paid": "Tu as payé {{amount}} de caution et tu es libre.",
+  "fined": "Amende : {{amount}}",
+  "jailed": "En prison jusqu'à {{until}}",
+  "success_title": "Fuite réussie !",
+  "fail_title": "Pris la main dans le sac !",
+  "again": "Retour à la pègre",
+  "crimes": {
+    "pickpocket": {
+      "name": "Pickpocket",
+      "desc": "Peu de risques, petits gains",
+      "success": "Tu as subtilisé un portefeuille sans te faire voir.",
+      "fail": "La victime t'a attrapé le bras et a appelé la police."
+    },
+    "shoplift": {
+      "name": "Vol à l'étalage",
+      "desc": "Prends des marchandises dans un magasin",
+      "success": "Tu es sorti avec un sac plein.",
+      "fail": "L'alarme s'est déclenchée à la sortie."
+    },
+    "hack": {
+      "name": "Pirater une entreprise",
+      "desc": "Voler de la crypto sur un serveur",
+      "success": "Tu as vidé un portefeuille crypto oublié.",
+      "fail": "Le pare-feu a remonté jusqu'à toi."
+    },
+    "carjack": {
+      "name": "Voler une voiture",
+      "desc": "La revendre à une casse",
+      "success": "La casse a bien payé.",
+      "fail": "La voiture avait un traceur GPS."
+    },
+    "bank_job": {
+      "name": "Braquage de banque",
+      "desc": "Le gros coup",
+      "success": "Tu as forcé le coffre-fort !",
+      "fail": "La porte du coffre n'a pas bougé — le GIGN est arrivé."
+    }
+  },
+  "rob": {
+    "success_title": "Vol réussi",
+    "fail_title": "Vol raté",
+    "success": "Tu as volé **{{amount}}** à {{target}} !",
+    "fail": "{{target}} t'a attrapé. Tu lui as versé {{fine}} de dédommagement.",
+    "padlock": "Le cadenas de {{target}} t'a arrêté. Tu as versé {{fine}} de dédommagement.",
+    "insured": "L'assurance a remboursé {{amount}} à la victime.",
+    "you_passive": "Tu es en mode passif. Désactive-le dans /settings pour voler.",
+    "target_passive": "Ce joueur est protégé par le mode passif.",
+    "protected": "Ce joueur a un garde du corps.",
+    "recently": "Ce joueur a été volé récemment. Réessaie {{until}}.",
+    "poor_target": "Il a moins de {{min}} dans son portefeuille.",
+    "need_cash": "Il te faut au moins {{min}} dans ton portefeuille en garantie."
+  },
+  "heist": {
+    "title": "Casse du coffre de la banque centrale",
+    "subtitle": "Le salon ferme {{starts}}",
+    "intro": "Forme une équipe de 3 à 6 personnes aux rôles différents — chaque rôle distinct augmente les chances.",
+    "chance": "Chances de réussite {{pct}}",
+    "hint": "Chaque membre a besoin de 15 d'énergie. En cas d'échec : amende et 15 minutes de prison pour tous.",
+    "start": "Lancer le casse",
+    "won": "Casse réussi !",
+    "lost": "Le casse a échoué",
+    "loot": "Butin : **{{loot}}** · chaque membre reçoit **{{share}}**",
+    "caught": "Tout le monde a été pris, condamné à une amende et emprisonné.",
+    "full": "L'équipe est complète.",
+    "already": "Tu fais déjà partie de cette équipe.",
+    "need_crew": "Il faut au moins {{min}} membres.",
+    "roles": {
+      "hacker": "Hacker",
+      "driver": "Chauffeur",
+      "muscle": "Gros bras",
+      "lookout": "Guetteur"
+    }
+  },
+  "notify": {
+    "robbed_title": "Tu as été volé !",
+    "robbed": "{{robber}} a volé **{{amount}}** dans ton portefeuille.",
+    "defended_title": "Tentative de vol déjouée",
+    "defended": "{{robber}} a essayé de te voler et a échoué — tu as reçu {{fine}} de dédommagement.",
+    "padlock": "Ton cadenas a arrêté {{robber}} — tu as reçu {{fine}} de dédommagement.",
+    "tip": "Garde ton argent à la banque, achète des cadenas, un garde du corps ou une assurance vol."
+  }
+}

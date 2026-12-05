@@ -1,0 +1,28 @@
+{
+  "help": {
+    "name": "hilfe",
+    "description": "Erfahre, wie Mintora funktioniert, und stöbere durch alle Befehle",
+    "options": {
+      "topic": {
+        "name": "thema",
+        "description": "Direkt zu einem Thema springen",
+        "choices": {
+          "start": "Erste Schritte",
+          "money": "Das Geldsystem",
+          "work": "Arbeit & Karriere",
+          "market": "Markt & Herstellung",
+          "bank": "Bank & Überweisungen",
+          "invest": "Investieren",
+          "casino": "Casino",
+          "progress": "Fortschritt & Belohnungen",
+          "shop": "Laden & Besitz",
+          "crime": "Verbrechen",
+          "settings": "Profil & Einstellungen"
+        }
+      }
+    }
+  },
+  "settings": { "name": "einstellungen", "description": "Sprache, Benachrichtigungen, Privatsphäre und PvP" },
+  "server": { "name": "server", "description": "Servereinstellungen für Administratoren" },
+  "start": { "name": "start", "description": "Interaktives Tutorial mit Startbelohnung" }
+}

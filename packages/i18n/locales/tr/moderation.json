@@ -1,0 +1,52 @@
+{
+  "ban_dm": {
+    "title": "{{bot}} kullanımından yasaklandın",
+    "description": "Artık {{bot}} komutlarını kullanamazsın. Verilerin saklanır ve yasak kalkarsa yeniden kullanılabilir olur.",
+    "reason": "Sebep",
+    "duration": "Süre",
+    "until": "{{date}} ({{relative}})",
+    "permanent": "Kalıcı",
+    "case": "Vaka",
+    "appeal_hint": "Bunun bir hata olduğunu düşünüyorsan bir kez itiraz edebilirsin. Yetkililer inceleyecek.",
+    "appeal": "İtiraz et",
+    "no_appeal": "Bu yasağa itiraz edilemez."
+  },
+  "unban_dm": {
+    "title": "{{bot}} yasağın kaldırıldı",
+    "description": "Tekrar hoş geldin! Tüm komutları yeniden kullanabilirsin.",
+    "reason": "Not"
+  },
+  "ban_expired_dm": {
+    "title": "{{bot}} yasağının süresi doldu",
+    "description": "Botu yeniden kullanabilirsin. Lütfen kurallara uy. 💚"
+  },
+  "appeal_result_dm": {
+    "accepted_title": "İtirazın kabul edildi",
+    "accepted": "Yasağın kaldırıldı. Tekrar hoş geldin!",
+    "rejected_title": "İtirazın reddedildi",
+    "rejected": "Yetkililer itirazını inceledi ve yasağın devam etmesine karar verdi.",
+    "response": "Yetkili yanıtı"
+  },
+  "banned_card": {
+    "title": "Yasaklısın",
+    "description": "Yasaklıyken {{bot}} kullanamazsın.",
+    "appeal_hint": "İtiraz butonu için DM'lerini kontrol et veya destek sunucusuna katıl."
+  },
+  "appeal_modal": {
+    "title": "#{{id}} numaralı yasağa itiraz",
+    "label": "Yasak neden kaldırılmalı?",
+    "placeholder": "Ne olduğunu dürüstçe anlat…"
+  },
+  "appeal_sent": "İtirazın yetkililere iletildi. Karar DM olarak gelecek.",
+  "staff": {
+    "ban_title": "Kullanıcı yasaklandı",
+    "unban_title": "Yasak kaldırıldı",
+    "appeal_title": "Yeni yasak itirazı",
+    "user": "Kullanıcı",
+    "moderator": "Moderatör",
+    "dm": "DM iletildi",
+    "accept": "Kabul et",
+    "reject": "Reddet",
+    "decided": "{{decision}} · {{moderator}}"
+  }
+}

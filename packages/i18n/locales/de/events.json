@@ -1,0 +1,230 @@
+{
+  "types": {
+    "trivia": "Quiz",
+    "math": "Kopfrechnen",
+    "chest": "Schatztruhe",
+    "boss": "Bosskampf",
+    "prediction": "Marktprognose",
+    "auction": "Live-Auktion",
+    "wordhunt": "Wortjagd",
+    "effect": "Globaler Bonus"
+  },
+  "trivia": {
+    "cpi": {
+      "q": "Was misst der Verbraucherpreisindex?",
+      "a0": "Aktienkurse",
+      "a1": "Das allgemeine Preisniveau",
+      "a2": "Zinssätze",
+      "a3": "Arbeitslosigkeit"
+    },
+    "inflation": {
+      "q": "Viel Geld zu drucken führt meist zu…",
+      "a0": "Inflation",
+      "a1": "Deflation",
+      "a2": "Niedrigeren Preisen",
+      "a3": "Einer stärkeren Währung"
+    },
+    "interest": {
+      "q": "Erhöht die Zentralbank die Zinsen, wird Kreditaufnahme…",
+      "a0": "Kostenlos",
+      "a1": "Billiger",
+      "a2": "Teurer",
+      "a3": "Verboten"
+    },
+    "dividend": {
+      "q": "Was ist eine Dividende?",
+      "a0": "Ein Kredit",
+      "a1": "Eine Steuer",
+      "a2": "Ein Aktiensplit",
+      "a3": "Ein Anteil am Firmengewinn, der an Aktionäre ausgezahlt wird"
+    },
+    "burn": {
+      "q": "Was passiert in Mintora mit vernichtetem Geld?",
+      "a0": "Es geht an die Staatskasse",
+      "a1": "Es wird zerstört und verlässt die Geldmenge",
+      "a2": "Es wird ans Casino gezahlt",
+      "a3": "Es kommt nächste Woche zurück"
+    },
+    "treasury": {
+      "q": "Welches Konto zahlt in Mintora Löhne und tägliche Belohnungen?",
+      "a0": "Die Staatskasse",
+      "a1": "Das Casino",
+      "a2": "Die Treuhand",
+      "a3": "Die Lotterie"
+    },
+    "vat": {
+      "q": "Die Mehrwertsteuer ist eine Steuer auf…",
+      "a0": "Einkommen",
+      "a1": "Vermögen",
+      "a2": "Einkäufe",
+      "a3": "Geschenke"
+    },
+    "gold": {
+      "q": "Warum kaufen Menschen bei hoher Inflation Gold?",
+      "a0": "Es zahlt Dividenden",
+      "a1": "Es ist gesetzlich vorgeschrieben",
+      "a2": "Sein Preis ändert sich nie",
+      "a3": "Es behält meist seinen Wert"
+    },
+    "ipo": {
+      "q": "Was ist ein Börsengang (IPO)?",
+      "a0": "Ein Unternehmen verkauft erstmals Aktien an die Öffentlichkeit",
+      "a1": "Ein Bankkredit",
+      "a2": "Eine Steuererstattung",
+      "a3": "Eine Lotterieziehung"
+    },
+    "bear": {
+      "q": "Ein „Bärenmarkt“ bedeutet, dass die Kurse…",
+      "a0": "Steigen",
+      "a1": "Fallen",
+      "a2": "Eingefroren sind",
+      "a3": "Sich verdoppeln"
+    },
+    "gdp": {
+      "q": "Das BIP misst…",
+      "a0": "Staatsschulden",
+      "a1": "Geld auf Banken",
+      "a2": "Den Wert von allem, was eine Wirtschaft produziert",
+      "a3": "Goldreserven"
+    },
+    "gini": {
+      "q": "Der Gini-Koeffizient misst…",
+      "a0": "Ungleichheit",
+      "a1": "Inflation",
+      "a2": "Zinsen",
+      "a3": "Exporte"
+    },
+    "diversify": {
+      "q": "„Leg nicht alle Eier in einen Korb“ ist ein Rat zum…",
+      "a0": "Weniger sparen",
+      "a1": "Mehr leihen",
+      "a2": "Spielen",
+      "a3": "Streuen"
+    },
+    "collateral": {
+      "q": "Was ist eine Sicherheit bei einem Kredit?",
+      "a0": "Ein Bonus",
+      "a1": "Etwas, das verpfändet wird, um einen Kredit abzusichern",
+      "a2": "Eine Steuer",
+      "a3": "Eine Aktienart"
+    },
+    "circuit": {
+      "q": "Eine Handelsunterbrechung („Circuit Breaker“) an der Börse…",
+      "a0": "Schaltet den Strom ab",
+      "a1": "Druckt Geld",
+      "a2": "Pausiert den Handel nach einer großen Bewegung",
+      "a3": "Zahlt Dividenden"
+    },
+    "payout": {
+      "q": "Zahlt ein Spiel beim Münzwurf 1,96×, beträgt der Hausvorteil…",
+      "a0": "2 %",
+      "a1": "4 %",
+      "a2": "0 %",
+      "a3": "50 %"
+    },
+    "planets": {
+      "q": "Wie viele Planeten hat unser Sonnensystem?",
+      "a0": "7",
+      "a1": "9",
+      "a2": "8",
+      "a3": "10"
+    },
+    "ocean": {
+      "q": "Welcher Ozean ist der größte?",
+      "a0": "Atlantik",
+      "a1": "Pazifik",
+      "a2": "Indischer Ozean",
+      "a3": "Arktischer Ozean"
+    },
+    "element": {
+      "q": "Welches Element hat das Symbol „Au“?",
+      "a0": "Silber",
+      "a1": "Aluminium",
+      "a2": "Argon",
+      "a3": "Gold"
+    },
+    "continent": {
+      "q": "Welcher Kontinent ist der größte?",
+      "a0": "Asien",
+      "a1": "Afrika",
+      "a2": "Europa",
+      "a3": "Südamerika"
+    },
+    "speed": {
+      "q": "Was ist am schnellsten?",
+      "a0": "Schall",
+      "a1": "Licht",
+      "a2": "Ein Gepard",
+      "a3": "Eine Rakete"
+    },
+    "bones": {
+      "q": "Wie viele Knochen hat ein erwachsener Mensch ungefähr?",
+      "a0": "106",
+      "a1": "156",
+      "a2": "206",
+      "a3": "306"
+    },
+    "piano": {
+      "q": "Wie viele Tasten hat ein normales Klavier?",
+      "a0": "66",
+      "a1": "76",
+      "a2": "78",
+      "a3": "88"
+    },
+    "honey": {
+      "q": "Welches Insekt macht Honig?",
+      "a0": "Biene",
+      "a1": "Ameise",
+      "a2": "Schmetterling",
+      "a3": "Wespe"
+    }
+  },
+  "bosses": {
+    "tax_golem": "Steuergolem",
+    "inflation_dragon": "Inflationsdrache",
+    "market_kraken": "Marktkrake",
+    "debt_titan": "Schuldentitan"
+  },
+  "effects": {
+    "double_xp": "Doppelte XP für alle!",
+    "happy_hour": "Happy Hour: Schichten zahlen ×{{multiplier}}!",
+    "gold_rush": "Goldrausch: Bergbau bringt ×{{multiplier}}!"
+  },
+  "effect_until": "Endet {{when}}.",
+  "prizes": "Preise: {{prizes}}",
+  "nobody": "Diesmal gibt es keine Gewinner.",
+  "math_hint": "Die ersten drei richtigen Antworten gewinnen. Jeder hat einen Versuch!",
+  "word_hint": "Entschlüssle das Wort ({{letters}} Buchstaben). Jeder hat einen Versuch!",
+  "answer": "Antwort",
+  "chest_body": "Eine Schatztruhe ist aufgetaucht! Wer sie zuerst öffnet, behält die Beute.",
+  "chest_open": "Truhe öffnen",
+  "chest_opened": "{{user}} hat die Truhe geöffnet und {{amount}} gefunden!",
+  "chest_won": "Du hast {{amount}} gefunden!",
+  "boss_hint": "Greift den Boss gemeinsam an — der Belohnungstopf von {{pool}} wird nach Schaden verteilt",
+  "attack": "Angreifen",
+  "boss_defeated": "Der Boss wurde besiegt! Die Belohnungen sind ausgezahlt.",
+  "boss_escaped": "Der Boss ist entkommen … ein kleiner Trostpreis wurde ausgezahlt.",
+  "hit": "Du hast {{damage}} Schaden verursacht.",
+  "hit_crit": "Kritischer Treffer! {{damage}} Schaden!",
+  "prediction_body": "Wird der Kurs zum Rundenende {{when}} höher oder niedriger sein?",
+  "higher": "Höher ({{count}})",
+  "lower": "Niedriger ({{count}})",
+  "voted": "Tipp gespeichert — viel Glück!",
+  "prediction_up": "Der Kurs schloss höher bei {{price}}.",
+  "prediction_down": "Der Kurs schloss niedriger bei {{price}}.",
+  "prediction_flat": "Keine Veränderung ({{price}}) — niemand gewinnt.",
+  "prediction_winners": "{{count}} Spieler lagen richtig.",
+  "auction_start": "Startgebot: {{amount}}",
+  "auction_highest": "Höchstgebot: {{amount}} von {{user}}",
+  "auction_hint": "Jedes Gebot muss das letzte um 5 % übertreffen. Späte Gebote verlängern die Auktion. Das Geld geht an die Staatskasse.",
+  "auction_won": "{{user}} hat das Los für {{amount}} ersteigert!",
+  "bid": "Gebot abgeben",
+  "bid_label": "Dein Gebot",
+  "bid_placed": "Dein Gebot von {{amount}} ist das höchste!",
+  "bid_extended": "Dein Gebot von {{amount}} führt — die Auktion wurde verlängert.",
+  "wrong": "Falsche Antwort — beim nächsten Mal klappt's!",
+  "correct_rank": "Richtig! Du bist Platz #{{rank}} und gewinnst {{amount}}.",
+  "correct_late": "Richtig — aber alle Preise waren schon vergeben.",
+  "over": "Dieses Event ist vorbei.",
+  "ends": "Endet {{when}}"
+}

@@ -1,0 +1,52 @@
+{
+  "ban_dm": {
+    "title": "Tu as été banni de {{bot}}",
+    "description": "Tu ne peux plus utiliser les commandes de {{bot}}. Tes données sont conservées et seront de nouveau disponibles si le bannissement est levé.",
+    "reason": "Raison",
+    "duration": "Durée",
+    "until": "{{date}} ({{relative}})",
+    "permanent": "Permanent",
+    "case": "Dossier",
+    "appeal_hint": "Si tu penses qu'il s'agit d'une erreur, tu peux faire un recours une fois. L'équipe l'examinera.",
+    "appeal": "Faire un recours",
+    "no_appeal": "Ce bannissement ne peut pas faire l'objet d'un recours."
+  },
+  "unban_dm": {
+    "title": "Ton bannissement de {{bot}} a été levé",
+    "description": "Bon retour ! Tu peux de nouveau utiliser toutes les commandes.",
+    "reason": "Note"
+  },
+  "ban_expired_dm": {
+    "title": "Ton bannissement de {{bot}} a expiré",
+    "description": "Tu peux de nouveau utiliser le bot. Merci de respecter les règles. 💚"
+  },
+  "appeal_result_dm": {
+    "accepted_title": "Ton recours a été accepté",
+    "accepted": "Ton bannissement a été levé. Bon retour !",
+    "rejected_title": "Ton recours a été refusé",
+    "rejected": "L'équipe a examiné ton recours et a décidé de maintenir le bannissement.",
+    "response": "Réponse de l'équipe"
+  },
+  "banned_card": {
+    "title": "Tu es banni",
+    "description": "Tu ne peux pas utiliser {{bot}} pendant un bannissement.",
+    "appeal_hint": "Cherche le bouton de recours dans tes MP ou rejoins le serveur d'aide."
+  },
+  "appeal_modal": {
+    "title": "Recours contre le bannissement #{{id}}",
+    "label": "Pourquoi le bannissement devrait-il être levé ?",
+    "placeholder": "Explique honnêtement ce qui s'est passé…"
+  },
+  "appeal_sent": "Ton recours a été envoyé à l'équipe. Tu recevras la décision en MP.",
+  "staff": {
+    "ban_title": "Utilisateur banni",
+    "unban_title": "Utilisateur débanni",
+    "appeal_title": "Nouveau recours",
+    "user": "Utilisateur",
+    "moderator": "Modérateur",
+    "dm": "MP remis",
+    "accept": "Accepter",
+    "reject": "Refuser",
+    "decided": "{{decision}} par {{moderator}}"
+  }
+}

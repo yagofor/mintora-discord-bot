@@ -1,0 +1,89 @@
+{
+  "sectors": {
+    "finance": "Finans",
+    "mining": "Madencilik",
+    "farming": "Tarım",
+    "fishing": "Balıkçılık",
+    "forestry": "Ormancılık",
+    "food": "Gıda",
+    "tech": "Teknoloji",
+    "energy": "Enerji",
+    "realestate": "Gayrimenkul",
+    "entertainment": "Eğlence",
+    "logistics": "Lojistik",
+    "gaming": "Oyun",
+    "commodity": "Emtia"
+  },
+  "market": {
+    "title": "Borsa",
+    "subtitle": "Fiyatlar haberlere, ekonomik döngüye ve gerçek oyuncu aktivitesine tepki verir",
+    "choose": "Bir hisse aç…",
+    "hint": "Oyuncular çok maden kazınca madencilik hisseleri, çok yemek yiyince gıda hisseleri yükselir — borsa gerçek ekonomiyi yansıtır."
+  },
+  "view": {
+    "chart_24h": "Son 24 saat",
+    "chart_7d": "Son 7 gün",
+    "price": "Fiyat",
+    "market_cap": "Piyasa değeri",
+    "float": "Mevcut",
+    "dividend": "Temettü verimi",
+    "sector": "Sektör",
+    "position": "Pozisyonun",
+    "shares_unit": "hisse",
+    "halted": "İşlemler {{until}} kadar durduruldu (devre kesici)",
+    "fees": "%0,5 komisyon · %0,2 makas · %10 sermaye kazancı vergisi"
+  },
+  "portfolio": {
+    "title": "Portföy",
+    "subtitle": "Değer {{value}} · {{pnl}}",
+    "empty": "Henüz hissen yok.",
+    "recent": "Son işlemler"
+  },
+  "orders": {
+    "title": "Emirler",
+    "none": "Açık emir yok.",
+    "hint": "Limit ve stop emirleri fiyata ulaşıldığında otomatik gerçekleşir (seviye 30).",
+    "cancel": "Bir emri iptal et…",
+    "placed": "#{{id}} numaralı emir verildi.",
+    "types": {
+      "limit": "limit",
+      "stop": "stop"
+    }
+  },
+  "ipo": {
+    "title": "Halka arz",
+    "banner": "Halka arz açık: {{names}}",
+    "none": "Şu anda halka arz yok.",
+    "hint": "Talep fazla gelirse hisseler orantılı dağıtılır, kalan iade edilir.",
+    "subscribe": "{{ticker}} talep et",
+    "subscribed": "{{ticker}} halka arzına {{amount}} talep verdin."
+  },
+  "trade": {
+    "title": "İşlem gerçekleşti",
+    "quantity": "Adet",
+    "bought": "{{shares}} {{ticker}} **{{total}}** karşılığında alındı (komisyon {{fee}}).",
+    "sold": "{{shares}} {{ticker}} **{{net}}** karşılığında satıldı (vergi {{tax}}, kâr {{profit}})."
+  },
+  "gold": {
+    "reserves": "Altın rezervleri",
+    "underground": "⛏️ Yeraltında hâlâ **{{grams}} g** var · şimdiye kadar {{mined}} g çıkarıldı",
+    "hint": "Altın sınırlıdır. Para basıldığında veya güven düştüğünde altın yükselme eğilimindedir.",
+    "refine": "{{bars}} külçeyi işle → {{grams}} g",
+    "refined": "{{grams}} g altına dönüştürüldü."
+  },
+  "notify": {
+    "ipo_title": "Halka arz dağıtımı",
+    "ipo": "{{name}} ({{ticker}}) için **{{shares}}** hisse aldın. İade: {{refund}}."
+  },
+  "errors": {
+    "unknown": "Bilinmeyen hisse kodu.",
+    "not_listed": "Bu şirket henüz borsada değil.",
+    "halted": "İşlemler {{until}} kadar durduruldu.",
+    "float": "Sadece {{available}} hisse mevcut.",
+    "position": "Oyuncu başı maksimum pozisyon: {{limit}} hisse.",
+    "not_enough": "Sende sadece {{have}} var.",
+    "liquidity": "Borsa şu anda ödeme yapamıyor. Daha küçük bir miktar dene.",
+    "no_ipo": "Bu şirket için açık halka arz yok.",
+    "trade_size": "Tek bir emir en fazla {{limit}} adet olabilir. Emri daha küçük parçalara böl."
+  }
+}

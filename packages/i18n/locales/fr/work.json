@@ -1,0 +1,529 @@
+{
+  "jobs": {
+    "courier": {
+      "name": "Coursier",
+      "short": "Livrer des colis en ville",
+      "desc": "Mémorise les itinéraires de livraison et file à travers la ville. Les véhicules augmentent ton salaire."
+    },
+    "barista": {
+      "name": "Barista",
+      "short": "Préparer les commandes au café",
+      "desc": "Assemble les commandes des clients vite et avec précision."
+    },
+    "miner": {
+      "name": "Mineur",
+      "short": "Extraire minerais, gemmes et or limité",
+      "desc": "Creuse la mine à la recherche de minerais — mais gare aux éboulements. L'or est limité dans le monde entier."
+    },
+    "farmer": {
+      "name": "Agriculteur",
+      "short": "Récolter les cultures",
+      "desc": "Cueille vite ce qui est mûr, laisse le vert et le pourri."
+    },
+    "fisher": {
+      "name": "Pêcheur",
+      "short": "Pêcher poissons et perles",
+      "desc": "Lance ta ligne et ferre exactement au bon moment."
+    },
+    "lumberjack": {
+      "name": "Bûcheron",
+      "short": "Couper du bois",
+      "desc": "Frappe le bon arbre en rythme pour récolter des bûches."
+    },
+    "trader": {
+      "name": "Négociant",
+      "short": "Repérer les bonnes affaires",
+      "desc": "Trouve le meilleur arbitrage entre les marchés. Les négociants ne paient que la moitié des frais de marché."
+    },
+    "developer": {
+      "name": "Développeur",
+      "short": "Corriger des bugs contre un bon salaire",
+      "desc": "Repère la ligne de code boguée avant la deadline."
+    },
+    "lawyer": {
+      "name": "Avocat",
+      "short": "Vérifier des contrats",
+      "desc": "Trouve le calcul faux caché dans un contrat."
+    },
+    "doctor": {
+      "name": "Médecin",
+      "short": "Diagnostiquer des patients",
+      "desc": "Lis les symptômes et choisis le bon diagnostic."
+    }
+  },
+  "ranks": {
+    "0": "Stagiaire",
+    "1": "Junior",
+    "2": "Confirmé",
+    "3": "Senior",
+    "4": "Chef d'équipe",
+    "5": "Directeur"
+  },
+  "types": {
+    "service": "Emploi salarié",
+    "production": "Métier de production",
+    "trade": "Métier du commerce"
+  },
+  "shift": {
+    "title": "Service de {{job}}",
+    "subtitle": "Ce service coûte {{energy}} d'énergie",
+    "start": "Commencer",
+    "score_hint": "Ton score fixe ton salaire : de 0,6× à 1,6×. Service rapide = 0,7× sans mini-jeu."
+  },
+  "games": {
+    "round": "Manche {{round}}/{{total}}",
+    "route": {
+      "name": "Mémoire d'itinéraire",
+      "rules": "Un itinéraire de livraison va s'afficher. Mémorise-le, puis saisis-le dans le même ordre.",
+      "memorize": "Mémorise cet itinéraire :",
+      "hint": "Appuie sur « Prêt » quand tu l'as — l'itinéraire sera masqué.",
+      "ready": "Je suis prêt",
+      "enter": "Saisis l'itinéraire ({{done}}/{{total}})"
+    },
+    "order": {
+      "name": "Coup de feu",
+      "rules": "Mets exactement les articles commandés sur le plateau et sers. La vitesse compte !",
+      "customer": "Commande du client :",
+      "tray": "Plateau",
+      "clear": "Vider",
+      "serve": "Servir"
+    },
+    "bughunt": {
+      "name": "Chasse aux bugs",
+      "rules": "Trois extraits de code, chacun avec une ligne boguée. Trouve-les vite.",
+      "question": "🐞 Quelle ligne contient le bug ?"
+    },
+    "diagnosis": {
+      "name": "Diagnostic",
+      "rules": "Trois patients. Lis leurs symptômes et choisis le bon diagnostic.",
+      "question": "🩺 Le patient se plaint de :"
+    },
+    "audit": {
+      "name": "Audit de contrat",
+      "rules": "Chaque contrat cache un calcul faux. Trouve-le.",
+      "question": "📄 Quelle ligne est fausse ?"
+    },
+    "arbitrage": {
+      "name": "Arbitrage",
+      "rules": "Achète sur le marché A, revends sur le marché B. Choisis l'opération la plus rentable.",
+      "question": "📦 Quelle opération rapporte le plus ?",
+      "offer": "achat {{buy}} · vente {{sell}}"
+    },
+    "minegrid": {
+      "name": "Grille minière",
+      "rules": "Creuse des cases pour trouver des minerais. Chaque case use une pioche. Un éboulement 💥 met fin au service et te fait perdre la moitié de ton butin — encaisse à temps !",
+      "intro": "⛏️ Pioches restantes : **{{picks}}** · évite 💥",
+      "haul": "Butin",
+      "cashout": "Encaisser"
+    },
+    "harvest": {
+      "name": "Récolte",
+      "rules": "Cueille uniquement ce qui est mûr, le plus vite possible. Le vert n'est pas prêt, le marron est pourri.",
+      "intro": "Cueille chaque {{crop}} — évite 🟩 et 🟫 !",
+      "progress": "Cueillis {{picked}} · erreurs {{wrong}}",
+      "done": "Terminer"
+    },
+    "fishing": {
+      "name": "Pêche",
+      "rules": "Lance ta ligne, attends la touche et ferre le plus vite possible. Trop tôt, et le poisson s'échappe !",
+      "cast_intro": "L'eau est calme… lance ta ligne.",
+      "cast": "Lancer",
+      "waiting": "En attente d'une touche… ne ferre pas trop tôt !",
+      "bite": "ÇA MORD ! Ferre MAINTENANT !",
+      "reel": "Ferrer"
+    },
+    "rhythm": {
+      "name": "Rythme de coupe",
+      "rules": "Six arbres s'allument l'un après l'autre. Frappe vite celui qui porte la 🪓.",
+      "intro": "🪓 Frappe la hache ! Manche {{round}}/{{total}}"
+    }
+  },
+  "symptoms": {
+    "fever": "Fièvre",
+    "cough": "Toux",
+    "fatigue": "Fatigue",
+    "sneezing": "Éternuements",
+    "runny_nose": "Nez qui coule",
+    "sore_throat": "Mal de gorge",
+    "nausea": "Nausées",
+    "stomach_ache": "Mal de ventre",
+    "headache": "Mal de tête",
+    "light_sensitivity": "Sensibilité à la lumière",
+    "itchy_eyes": "Yeux qui grattent",
+    "rash": "Éruption cutanée",
+    "swelling": "Gonflement",
+    "pain": "Douleur",
+    "bruise": "Bleu",
+    "red_skin": "Peau rouge",
+    "heat": "Sensation de brûlure",
+    "irritability": "Irritabilité",
+    "itching": "Démangeaisons",
+    "dizziness": "Vertiges",
+    "dry_mouth": "Bouche sèche"
+  },
+  "diseases": {
+    "flu": "Grippe",
+    "cold": "Rhume",
+    "food_poisoning": "Intoxication alimentaire",
+    "migraine": "Migraine",
+    "allergy": "Allergie",
+    "fracture": "Fracture",
+    "sunburn": "Coup de soleil",
+    "insomnia": "Insomnie",
+    "chickenpox": "Varicelle",
+    "dehydration": "Déshydratation"
+  },
+  "audit": {
+    "rent": "Loyer",
+    "salary": "Salaire",
+    "tax": "Taxe",
+    "deposit": "Caution",
+    "fee": "Frais de service",
+    "bonus": "Prime",
+    "insurance": "Assurance",
+    "materials": "Matériaux"
+  },
+  "result": {
+    "title": "Service de {{job}} terminé",
+    "quick_title": "Service rapide de {{job}}",
+    "score": "Score",
+    "gross": "Brut",
+    "tax": "Taxe",
+    "net": "Net",
+    "capped": "Le Trésor est à sec — ce paiement a été plafonné.",
+    "haul": "Butin",
+    "haul_value": "≈ {{value}} aux prix du marché d'aujourd'hui",
+    "durability": "Durabilité de l'outil : {{left}}",
+    "tool_broken": "Ton outil s'est cassé ! Achètes-en ou fabriques-en un nouveau.",
+    "promoted": "Promotion ! Tu es maintenant {{rank}}",
+    "job_xp": "+{{xp}} d'XP de métier",
+    "again": "Retravailler",
+    "quick": "Service rapide",
+    "sell": "Vendre le butin"
+  },
+  "nojob": {
+    "title": "Tu n'as pas encore de métier",
+    "body": "Choisis une carrière avec {{job}} — chaque métier a son propre mini-jeu.",
+    "button": "Voir les métiers"
+  },
+  "job": {
+    "title": "Carrières",
+    "subtitle": "Choisis un métier, grimpe six rangs, gagne plus",
+    "choose": "Voir un métier…",
+    "locked_short": "Débloqué au niveau {{level}}",
+    "unemployed": "Tu es actuellement sans emploi.",
+    "max_rank": "Rang maximal atteint",
+    "shifts": "{{count}} services effectués",
+    "hint": "Commence à travailler avec {{work}}. Changer de métier impose 6 heures d'attente ; ta progression dans chaque métier est conservée.",
+    "quit": "Démissionner",
+    "produces": "Produit {{items}} (à vendre ou à transformer)",
+    "salary": "Salaire par service : {{min}} – {{max}}",
+    "rank_line": "Ton rang : {{rank}} · {{shifts}} services",
+    "requirements": "Conditions",
+    "starter_tool": "un outil de départ gratuit est inclus",
+    "apply": "Postuler",
+    "current": "Métier actuel",
+    "hired_title": "Tu es embauché !",
+    "hired": "Tu travailles maintenant comme **{{job}}**. Commence ton premier service avec {{work}}.",
+    "got_tool": "🎁 Outil de départ : {{tool}}"
+  },
+  "energy": {
+    "title": "Énergie",
+    "next": "Prochain point {{when}}",
+    "full": "pleine {{when}}",
+    "is_full": "Ton énergie est au maximum.",
+    "food": "Nourriture dans ton sac",
+    "no_food": "Pas de nourriture dans ton sac. Achètes-en dans {{shop}} ou cuisine-la avec {{craft}}."
+  },
+  "market": {
+    "title": "Marché de la ville",
+    "subtitle": "Les prix suivent l'offre et la demande réelles",
+    "hint": "Vendre beaucoup d'un coup fait baisser le prix. Les prix se rétablissent au fil des heures.",
+    "categories": {
+      "resource": "Ressources",
+      "material": "Matériaux",
+      "food": "Nourriture"
+    },
+    "choose": "Choisir un objet…",
+    "stock": "stock de la ville {{stock}}",
+    "sell_all": "Tout vendre : {{category}}",
+    "sell_price": "Prix de vente",
+    "buy_price": "Prix d'achat",
+    "no_stock_short": "rupture",
+    "owned": "Tu possèdes",
+    "city_stock": "Entrepôt de la ville",
+    "sell_all_value": "Tout vendre rapporte",
+    "demand": "Demande",
+    "slippage_hint": "Plus tu vends d'un coup, plus le prix moyen baisse.",
+    "sold": "{{item}} vendu pour **{{amount}}** (frais {{fee}})",
+    "bought": "{{item}} acheté pour **{{amount}}**",
+    "not_tradeable": "Le marché de la ville ne fait pas commerce de cet objet.",
+    "worthless": "Le marché n'en donne rien pour le moment.",
+    "no_stock": "L'entrepôt de la ville n'en a que {{stock}}.",
+    "mine": "Mes objets",
+    "page": "Page {{page}}/{{pages}}",
+    "mine_value": "Tes objets vendables valent **{{amount}}**",
+    "top_up": "Plus forte hausse",
+    "top_down": "Plus forte baisse",
+    "empty_mine": "Tu n’as encore rien que le marché achète. Récolte des ressources avec {{work}} et {{explore}}.",
+    "stock_short": "Stock {{stock}}",
+    "sell_everything": "Tout vendre",
+    "board_hint": "Choisis un objet à acheter ou vendre. Les prix suivent l’offre et la demande chaque heure.",
+    "no_sellable": "Tu n’as aucun objet que le marché achète",
+    "refresh": "Actualiser"
+  },
+  "craft": {
+    "title": "Atelier",
+    "subtitle": "Transforme des ressources en biens précieux",
+    "categories": {
+      "material": "Matériaux",
+      "food": "Nourriture",
+      "tool": "Outils"
+    },
+    "choose": "Choisir une recette…",
+    "inputs": "Ingrédients",
+    "crafted": "{{item}} fabriqué (frais {{fee}})",
+    "unknown": "Recette inconnue."
+  },
+  "contracts": {
+    "title": "Contrats de la ville",
+    "subtitle": "Tout le monde livre, tout le monde partage la récompense",
+    "pool": "cagnotte {{pool}}",
+    "yours": "tu as livré {{qty}}",
+    "deliver": "Livrer {{item}}",
+    "delivered": "{{item}} livré.",
+    "fulfilled": "Contrat rempli ! Les récompenses sont versées et un bonus pour tout le serveur est actif pendant 24 h.",
+    "none": "Aucun contrat actif pour le moment. De nouveaux arrivent toutes les quelques heures.",
+    "closed": "Ce contrat est clos.",
+    "footer": "Les contrats remplis débloquent un bonus de 24 h pour tout le monde",
+    "buffs": {
+      "work_bonus": "+10 % de salaire",
+      "double_xp": "+50 % d'XP",
+      "market_boom": "+15 % de demande au marché"
+    },
+    "payout_title": "Contrat rempli !",
+    "payout_expired_title": "Contrat expiré",
+    "payout": "Tu as reçu **{{amount}}** pour avoir livré {{qty}}× {{item}}."
+  },
+  "explore": {
+    "again": "Explorer encore",
+    "abandoned_mine": {
+      "title": "Mine abandonnée",
+      "desc": "Tu trouves l'entrée d'une vieille mine. Un air froid s'échappe de l'obscurité.",
+      "choices": {
+        "enter": "Entrer",
+        "leave": "Repartir"
+      },
+      "outcomes": {
+        "ore": "Tu as trouvé un filon de minerai de fer !",
+        "gem": "Une gemme scintillante était coincée dans la paroi !",
+        "collapse": "Des pierres sont tombées — tu t'en es sorti de justesse, épuisé.",
+        "coins": "La bourse d'un vieux mineur traînait dans la poussière.",
+        "safe": "Tu décides de ne pas prendre de risque."
+      }
+    },
+    "street_musician": {
+      "title": "Musicien de rue",
+      "desc": "Un violoniste joue une magnifique mélodie sur la place.",
+      "choices": {
+        "tip": "Donner un pourboire",
+        "dance": "Danser",
+        "ignore": "Passer ton chemin"
+      },
+      "outcomes": {
+        "blessing": "La musique te remplit d'énergie.",
+        "friend": "Le musicien te remercie avec un café.",
+        "crowd": "Une foule se forme et vous lance des pièces à tous les deux !",
+        "trip": "Tu trébuches sur tes propres pieds. Aïe.",
+        "nothing": "Tu fredonnes la mélodie le reste de la journée."
+      }
+    },
+    "lost_wallet": {
+      "title": "Portefeuille perdu",
+      "desc": "Un portefeuille traîne sur le trottoir. Il contient une pièce d'identité.",
+      "choices": {
+        "return": "Le rendre",
+        "keep": "Garder l'argent"
+      },
+      "outcomes": {
+        "reward": "La propriétaire te donne une belle récompense !",
+        "thanks": "Le propriétaire est ému aux larmes. Bon karma !",
+        "cash": "Personne n'a rien vu…",
+        "caught": "Une policière t'a vu. Tu paies une amende."
+      }
+    },
+    "fishing_pier": {
+      "title": "Vieux ponton",
+      "desc": "La mer est limpide. Quelque chose brille au fond.",
+      "choices": {
+        "dive": "Plonger",
+        "rest": "Se reposer sur le ponton"
+      },
+      "outcomes": {
+        "pearl": "Une perle ! Quelle trouvaille.",
+        "fish": "Tu attrapes un saumon à mains nues.",
+        "cold": "L'eau est glaciale. Tu ressors en grelottant.",
+        "relax": "La brise marine te redonne de l'énergie."
+      }
+    },
+    "mysterious_merchant": {
+      "title": "Marchand mystérieux",
+      "desc": "Un marchand encapuchonné te propose une « offre spéciale ».",
+      "choices": {
+        "buy": "Acheter quelque chose",
+        "haggle": "Marchander",
+        "walk": "L'ignorer"
+      },
+      "outcomes": {
+        "potion": "Tu as obtenu une potion d'énergie.",
+        "crate": "Il t'a vendu une caisse scellée !",
+        "scam": "La fiole ne contenait que de l'eau colorée…",
+        "deal": "Il te donne quelques pommes pour se débarrasser de toi.",
+        "angry": "Il s'en va, vexé.",
+        "nothing": "Mieux vaut prévenir que guérir."
+      }
+    },
+    "forest_path": {
+      "title": "Chemin forestier",
+      "desc": "Deux chemins : l'un s'enfonce dans la forêt, l'autre longe la lisière.",
+      "choices": {
+        "deep": "S'enfoncer dans la forêt",
+        "edge": "Longer la lisière"
+      },
+      "outcomes": {
+        "wood": "Tu as trouvé de rares ébéniers.",
+        "lost": "Tu t'es perdu pendant des heures.",
+        "ancient": "Un arbre ancestral t'a laissé une branche de son bois.",
+        "berries": "Des fraises des bois partout !",
+        "logs": "Tu ramasses quelques bûches tombées."
+      }
+    },
+    "startup_pitch": {
+      "title": "Pitch de start-up",
+      "desc": "Deux fondateurs te supplient d'investir dans leur appli « Uber pour chats ».",
+      "choices": {
+        "invest": "Investir",
+        "advise": "Conseiller contre rémunération"
+      },
+      "outcomes": {
+        "unicorn": "C'est devenu une licorne ! Ta part rapporte gros.",
+        "flop": "L'appli a fait un flop. Ton argent est perdu.",
+        "breakeven": "Ils t'ont rendu ton argent. Rien gagné, rien perdu.",
+        "fee": "Ils te paient pour tes conseils."
+      }
+    },
+    "old_farm": {
+      "title": "Vieille ferme",
+      "desc": "Un vieux fermier peine avec la récolte.",
+      "choices": {
+        "help": "Donner un coup de main",
+        "steal": "Chiper quelques légumes"
+      },
+      "outcomes": {
+        "harvest": "Il partage la récolte avec toi.",
+        "golden": "Il t'offre une pomme dorée de son arbre secret !",
+        "tired": "Travail éreintant — tu es épuisé.",
+        "veggies": "Tu t'enfuis avec des tomates.",
+        "dog": "Le chien de la ferme t'attrape. Tu paies les dégâts."
+      }
+    },
+    "casino_flyer": {
+      "title": "Prospectus de casino",
+      "desc": "Un prospectus promet des « gains garantis » dans un casino de ruelle.",
+      "choices": {
+        "go": "Tenter ta chance",
+        "throw": "Le jeter"
+      },
+      "outcomes": {
+        "win": "La chance te sourit !",
+        "lose": "La maison gagne toujours.",
+        "nothing": "Un choix avisé."
+      }
+    },
+    "treasure_map": {
+      "title": "Carte au trésor",
+      "desc": "Une vieille carte tombe d'un livre de bibliothèque.",
+      "choices": {
+        "follow": "Suivre la carte",
+        "sell": "La vendre à un collectionneur"
+      },
+      "outcomes": {
+        "chest": "La croix marque l'endroit — un coffre rempli de pièces !",
+        "crate": "Tu déterres une caisse rare !",
+        "fake": "La carte était une blague. Des heures à creuser pour rien.",
+        "sold": "Le collectionneur paie un juste prix."
+      }
+    },
+    "power_outage": {
+      "title": "Panne de courant",
+      "desc": "Toute la rue est plongée dans le noir. Les voisins paniquent.",
+      "choices": {
+        "fix": "Essayer de réparer",
+        "wait": "Allumer une bougie et attendre"
+      },
+      "outcomes": {
+        "paid": "Tu as réparé ! Les voisins te paient.",
+        "shock": "Bzzt ! Ça a fait mal.",
+        "candle": "Une soirée douillette à la lueur des bougies."
+      }
+    },
+    "charity_run": {
+      "title": "Course caritative",
+      "desc": "Un marathon caritatif est sur le point de commencer.",
+      "choices": {
+        "run": "Courir le marathon",
+        "donate": "Plutôt faire un don"
+      },
+      "outcomes": {
+        "medal": "Tu as fini ! Voici une boisson énergisante pour la route.",
+        "cramp": "Une crampe t'arrête à mi-parcours.",
+        "karma": "Ton don t'apporte du bon karma."
+      }
+    }
+  },
+  "inventory": {
+    "title": "Inventaire",
+    "subtitle": "{{count}} objets · valeur de revente ≈ {{value}}",
+    "empty": "Ton sac est vide.",
+    "filter": "Filtrer par catégorie…",
+    "choose": "Choisir un objet…",
+    "categories": {
+      "resource": "Ressources",
+      "material": "Matériaux",
+      "food": "Nourriture",
+      "tool": "Outils",
+      "diploma": "Diplômes",
+      "consumable": "Consommables",
+      "security": "Sécurité",
+      "upgrade": "Améliorations",
+      "cosmetic": "Cosmétiques",
+      "vehicle": "Véhicules",
+      "crate": "Caisses",
+      "pet_egg": "Œufs de compagnon",
+      "pet_food": "Nourriture pour compagnon",
+      "collectible": "Objets de collection"
+    }
+  },
+  "use": {
+    "energy": "+{{gained}} d'énergie (maintenant {{energy}}).",
+    "boost": "{{effect}} ×{{multiplier}} actif jusqu'à {{until}}.",
+    "boosts": {
+      "xp": "Boost d'XP",
+      "work": "Boost de travail",
+      "luck": "Chance"
+    },
+    "freeze": "Gels de série : {{total}}.",
+    "released": "Ton avocat t'a sorti de prison !",
+    "protected": "Un garde du corps te protège jusqu'à {{until}}.",
+    "energy_max": "Ton énergie max est maintenant de {{max}}.",
+    "not_usable": "Cet objet ne peut pas être utilisé directement.",
+    "not_jailed": "Tu n'es pas en prison."
+  },
+  "errors": {
+    "unknown_job": "Métier inconnu.",
+    "already_employed": "Tu exerces déjà ce métier.",
+    "diploma_required": "Ce métier exige un diplôme de la boutique.",
+    "no_job": "Tu n'as pas de métier. Utilise d'abord /job.",
+    "no_tool": "Il te faut un outil pour ce métier. Achète-le en boutique ou fabrique-le."
+  }
+}

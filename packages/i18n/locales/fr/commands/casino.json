@@ -1,0 +1,207 @@
+{
+  "casino": {
+    "name": "casino",
+    "description": "Jeux de casino aux résultats équitables et vérifiables",
+    "sub": {
+      "lobby": {
+        "name": "accueil",
+        "description": "Tous les jeux, les cotes et le jackpot"
+      },
+      "coinflip": {
+        "name": "pile-ou-face",
+        "description": "Pile ou face — paie ×1,96",
+        "options": {
+          "bet": {
+            "name": "mise",
+            "description": "Ta mise (ex. 500, 1,5k, moitié, tout)"
+          },
+          "side": {
+            "name": "côté",
+            "description": "Pile ou face",
+            "choices": {
+              "heads": "Face",
+              "tails": "Pile"
+            }
+          }
+        }
+      },
+      "dice": {
+        "name": "dés",
+        "description": "Fais moins (ou plus) que ta chance choisie",
+        "options": {
+          "bet": {
+            "name": "mise",
+            "description": "Ta mise (ex. 500, 1,5k, moitié, tout)"
+          },
+          "chance": {
+            "name": "chance",
+            "description": "Chance de gagner en % (2–95, 50 par défaut)"
+          },
+          "direction": {
+            "name": "sens",
+            "description": "Moins ou plus",
+            "choices": {
+              "under": "Moins",
+              "over": "Plus"
+            }
+          }
+        }
+      },
+      "slots": {
+        "name": "machine-à-sous",
+        "description": "Fais tourner la machine à sous (jackpot progressif)",
+        "options": {
+          "bet": {
+            "name": "mise",
+            "description": "Ta mise (ex. 500, 1,5k, moitié, tout)"
+          }
+        }
+      },
+      "roulette": {
+        "name": "roulette",
+        "description": "Roulette européenne",
+        "options": {
+          "bet": {
+            "name": "mise",
+            "description": "Ta mise (ex. 500, 1,5k, moitié, tout)"
+          },
+          "on": {
+            "name": "sur",
+            "description": "Sur quoi tu mises",
+            "choices": {
+              "red": "Rouge ×2",
+              "black": "Noir ×2",
+              "odd": "Impair ×2",
+              "even": "Pair ×2",
+              "low": "1–18 ×2",
+              "high": "19–36 ×2",
+              "dozen1": "1re douzaine ×3",
+              "dozen2": "2e douzaine ×3",
+              "dozen3": "3e douzaine ×3",
+              "number": "Numéro plein ×36"
+            }
+          },
+          "number": {
+            "name": "numéro",
+            "description": "Numéro pour un plein (0–36)"
+          }
+        }
+      },
+      "wheel": {
+        "name": "roue",
+        "description": "Fais tourner la roue de la fortune",
+        "options": {
+          "bet": {
+            "name": "mise",
+            "description": "Ta mise (ex. 500, 1,5k, moitié, tout)"
+          }
+        }
+      },
+      "blackjack": {
+        "name": "blackjack",
+        "description": "Joue une main de blackjack",
+        "options": {
+          "bet": {
+            "name": "mise",
+            "description": "Ta mise (ex. 500, 1,5k, moitié, tout)"
+          }
+        }
+      },
+      "mines": {
+        "name": "mines",
+        "description": "Trouve des diamants, évite les mines",
+        "options": {
+          "bet": {
+            "name": "mise",
+            "description": "Ta mise (ex. 500, 1,5k, moitié, tout)"
+          },
+          "mines": {
+            "name": "mines",
+            "description": "Nombre de mines (1–20, 3 par défaut)"
+          }
+        }
+      },
+      "highlow": {
+        "name": "plus-ou-moins",
+        "description": "Devine plus haut ou plus bas",
+        "options": {
+          "bet": {
+            "name": "mise",
+            "description": "Ta mise (ex. 500, 1,5k, moitié, tout)"
+          }
+        }
+      },
+      "crash": {
+        "name": "crash",
+        "description": "Encaisse avant que la fusée ne s'écrase",
+        "options": {
+          "bet": {
+            "name": "mise",
+            "description": "Ta mise (ex. 500, 1,5k, moitié, tout)"
+          },
+          "auto": {
+            "name": "auto",
+            "description": "Multiplicateur d'encaissement automatique (ex. 2)"
+          }
+        }
+      },
+      "race": {
+        "name": "course",
+        "description": "Lance une course hippique dans ce salon"
+      },
+      "duel": {
+        "name": "duel",
+        "description": "Défie un joueur en duel",
+        "options": {
+          "user": {
+            "name": "adversaire",
+            "description": "Ton adversaire"
+          },
+          "bet": {
+            "name": "mise",
+            "description": "Ta mise (ex. 500, 1,5k, moitié, tout)"
+          },
+          "game": {
+            "name": "jeu",
+            "description": "Jeu du duel (pile ou face par défaut)",
+            "choices": {
+              "coinflip": "Pile ou face",
+              "dice": "Dés"
+            }
+          }
+        }
+      },
+      "limits": {
+        "name": "limites",
+        "description": "Limites de pertes et pauses du casino"
+      },
+      "stats": {
+        "name": "stats",
+        "description": "Tes statistiques de casino"
+      }
+    }
+  },
+  "lottery": {
+    "name": "loterie",
+    "description": "Loterie hebdomadaire"
+  },
+  "scratch": {
+    "name": "grattage",
+    "description": "Tickets à gratter",
+    "options": {
+      "card": {
+        "name": "ticket",
+        "description": "Type de ticket (bronze par défaut)",
+        "choices": {
+          "bronze": "Bronze",
+          "silver": "Argent",
+          "gold": "Or"
+        }
+      }
+    }
+  },
+  "fair": {
+    "name": "équité",
+    "description": "Graines et vérification de l'équité"
+  }
+}

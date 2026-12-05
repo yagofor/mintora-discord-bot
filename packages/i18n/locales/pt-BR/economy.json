@@ -1,0 +1,189 @@
+{
+  "balance": {
+    "title": "Saldo de {{name}}",
+    "subtitle": "Nível {{level}} · 🔥 sequência de {{streak}} dias",
+    "wallet": "Carteira",
+    "bank": "Banco",
+    "networth": "Patrimônio",
+    "real_value": "Poder de compra",
+    "real_value_hint": "{{amount}} em preços iniciais",
+    "deposit_all": "Depositar tudo",
+    "deposit": "Depositar…",
+    "withdraw": "Sacar…",
+    "wallet_risk": "O dinheiro na carteira pode ser roubado — no banco ele fica seguro.",
+    "breakdown": "Ações {{portfolio}} · Imóveis {{property}} · Negócios {{business}} · Dívidas {{debt}}"
+  },
+  "daily": {
+    "title": "Recompensa diária resgatada!",
+    "streak": "🔥 Sequência: **{{streak}} dias** · bônus +{{bonus}}",
+    "streak_broken": "💔 Sua sequência de {{previous}} dias acabou. Uma nova começa hoje!",
+    "freeze_used": "🧊 {{count}} congelador(es) de sequência salvaram sua sequência.",
+    "received": "**+{{amount}}** adicionados à sua carteira",
+    "milestone": "🎉 **Marco de {{streak}} dias!** Recompensa ×{{multiplier}} e {{crate}}",
+    "next_milestone": "Próximo marco: {{target}} dias",
+    "next": "⏳ Próximo resgate {{next}} · mantenha a sequência resgatando antes de {{expires}}",
+    "rewards": "Central de recompensas"
+  },
+  "rewards": {
+    "title": "Recompensas",
+    "subtitle": "Volte todo dia — as sequências aumentam suas recompensas",
+    "daily": "Diária",
+    "weekly": "Semanal",
+    "monthly": "Mensal",
+    "ready": "✅ Pronta para resgatar",
+    "locked": "🔒 Nível {{level}}",
+    "claim_daily": "Resgatar diária",
+    "claim_weekly": "Resgatar semanal",
+    "claim_monthly": "Resgatar mensal",
+    "streak": "🔥 Sequência de **{{streak}}** dias · próximo bônus +{{bonus}} · 🧊 {{freezes}} congeladores",
+    "claimed": "**+{{amount}}** resgatados! Próxima {{next}}."
+  },
+  "pay": {
+    "confirm_title": "Confirmar transferência",
+    "to": "Destinatário",
+    "amount": "Quantia",
+    "tax": "Taxa de transferência ({{rate}})",
+    "total": "Você paga",
+    "note": "Observação",
+    "limit": "Limite diário",
+    "limit_value": "{{used}} de {{limit}} usados",
+    "new_account_hint": "Jogadores novos pagam uma taxa de transferência maior nos primeiros {{days}} dias (contra farm com contas secundárias).",
+    "send": "Enviar",
+    "sent_title": "Dinheiro enviado",
+    "sent": "Você enviou **{{amount}}** para {{user}} (taxa {{tax}}).",
+    "received_dm_title": "Você recebeu dinheiro",
+    "received_dm": "**{{sender}}** enviou **{{amount}}** para você.",
+    "received_dm_note": "Observação: {{note}}",
+    "menu_title": "Enviar dinheiro para {{user}}"
+  },
+  "bank": {
+    "title": "Banco",
+    "subtitle": "Seguro contra ladrões · juros todo dia",
+    "wallet": "Carteira",
+    "balance": "Saldo no banco",
+    "capacity": "Capacidade",
+    "rate": "Taxa de depósito",
+    "rate_value": "{{rate}}% ao dia",
+    "interest": "Juros estimados",
+    "interest_value": "≈ {{amount}} / dia",
+    "term": "Depósitos a prazo",
+    "term_value": "{{count}} ativos · {{amount}}",
+    "policy": "Taxa básica do banco central: {{rate}}% / dia",
+    "capacity_hint": "A capacidade cresce com seu nível, cartões bancários e imóveis.",
+    "full": "Seu banco está cheio ({{capacity}}). Suba de nível ou compre um cartão bancário para aumentá-lo.",
+    "deposited": "Você depositou **{{amount}}**.",
+    "deposited_capped": "Você depositou **{{amount}}** — seu banco agora está cheio.",
+    "withdrawn": "Você sacou **{{amount}}**.",
+    "modal_deposit": "Depositar",
+    "modal_withdraw": "Sacar",
+    "modal_amount": "Quantia",
+    "modal_placeholder": "1500, 2,5k, tudo, 50%…",
+    "term_full": "Depósitos a prazo dividem a capacidade do seu banco ({{capacity}}). Você pode aplicar até {{room}} a mais.",
+    "real_rate": "retorno real de {{rate}}% / dia após a inflação"
+  },
+  "tax": {
+    "title": "Receita",
+    "subtitle": "Todo imposto volta ao Tesouro — e {{burn}} dele é destruído",
+    "transfer": "Taxa de transferência",
+    "transfer_value": "{{rate}} · {{newRate}} para contas com menos de {{days}} dias",
+    "income": "Imposto de renda (pelo patrimônio)",
+    "vat": "Imposto sobre consumo (incluso nos preços da loja)",
+    "capital": "Imposto sobre ganho de capital",
+    "market": "Taxa de mercado",
+    "wealth": "Imposto semanal sobre fortunas",
+    "wealth_value": "{{rate}} acima de {{threshold}} (só os jogadores mais ricos)",
+    "property": "Imposto semanal sobre imóveis",
+    "your_bracket": "Sua alíquota de imposto de renda: **{{rate}}**",
+    "paid": "Total de impostos que você pagou: {{amount}}"
+  },
+  "report": {
+    "title": "Banco Central de {{bot}}",
+    "subtitle": "{{icon}} {{phase}} · atualizado {{updated}}",
+    "supply": "Oferta de moeda",
+    "treasury": "Tesouro",
+    "reserve": "reserva {{pct}} · recompensas ×{{health}}",
+    "circulating": "Em circulação",
+    "cpi": "Índice de preços (IPC)",
+    "rate": "Taxa básica",
+    "rate_value": "{{policy}}%/dia · depósitos {{deposit}}% · empréstimos a partir de {{loan}}%",
+    "confidence": "Confiança",
+    "gdp": "Produção (24 h)",
+    "velocity": "velocidade",
+    "gini": "Desigualdade (Gini)",
+    "active": "ativos hoje",
+    "tab_overview": "Visão geral",
+    "tab_history": "Registro de emissões",
+    "history_title": "O livro da Casa da Moeda",
+    "history_subtitle": "Cada moeda já impressa ou destruída — tudo público",
+    "history_hint": "Imprimir dinheiro aumenta os preços para todos. Queimar dinheiro faz o contrário.",
+    "kinds": {
+      "genesis": "Gênese",
+      "mint": "Impresso",
+      "burn": "Queimado",
+      "auto_burn": "Queima de impostos",
+      "expansion": "Expansão populacional",
+      "stimulus": "Estímulo de crise",
+      "gold_backed": "Emissão lastreada em ouro"
+    },
+    "phase_hint": {
+      "boom": "☀️ Boom: salários e bolsa em alta — aproveite enquanto dura.",
+      "expansion": "🌤️ Expansão: uma economia saudável com salários um pouco maiores.",
+      "stable": "☁️ Estável: nada fora do comum. Um bom momento para planejar investimentos.",
+      "recession": "🌧️ Recessão: os salários encolhem e os mercados balançam. Dinheiro vivo e ouro parecem mais seguros.",
+      "crisis": "⛈️ Crise: o Tesouro está com dificuldades. As recompensas ficam menores até ele se recuperar."
+    },
+    "stale": "Dados desatualizados: o banco central foi atualizado pela última vez {{updated}}. A equipe deve verificar o worker."
+  },
+  "concepts": {
+    "supply": {
+      "emoji": "🖨️",
+      "title": "Oferta de moeda",
+      "body": "A quantidade total de {{currency}} que existe. Ela é **fixa**: as moedas circulam entre os jogadores e o Tesouro, mas nunca são criadas de graça. Só cresce quando o banco central imprime dinheiro (com um custo) ou quando a população aumenta."
+    },
+    "treasury": {
+      "emoji": "🏛️",
+      "title": "Tesouro e saúde",
+      "body": "O Tesouro paga todo salário e toda recompensa. A **saúde** dele é a fatia que ele detém da oferta de moeda. Um Tesouro saudável significa recompensas generosas; quando os jogadores acumulam e o Tesouro encolhe, as recompensas caem até que impostos e gastos o reabasteçam."
+    },
+    "cpi": {
+      "emoji": "🛒",
+      "title": "Índice de preços (IPC)",
+      "body": "O IPC mostra quanto as coisas custam em comparação com o primeiro dia (100). Os preços da loja, os reparos e a comida acompanham o índice. Se ele chegar a 120, tudo custa 20% a mais — e o dinheiro no banco compra 20% a menos."
+    },
+    "rate": {
+      "emoji": "📊",
+      "title": "Taxa de juros",
+      "body": "O banco central define uma taxa básica diária. Quando a inflação está alta, ele sobe a taxa para que poupar renda mais e pegar emprestado custe mais — esfriando a economia. Em recessões, ele baixa os juros."
+    },
+    "confidence": {
+      "emoji": "🤝",
+      "title": "Confiança",
+      "body": "O quanto os jogadores confiam na moeda. Imprimir dinheiro e inflação alta reduzem a confiança; queimar dinheiro e estabilidade aumentam. Pouca confiança derruba as ações e faz o ouro subir."
+    },
+    "phase": {
+      "emoji": "🌦️",
+      "title": "Clima econômico",
+      "body": "O ciclo econômico: boom, expansão, estável, recessão ou crise. Ele é calculado a partir da produção real, da inflação, da saúde do Tesouro e da confiança, e altera salários, ações e eventos."
+    },
+    "gdp": {
+      "emoji": "🏭",
+      "title": "Produção e velocidade",
+      "body": "A produção conta as ações produtivas (turnos, bens fabricados, recursos coletados). A velocidade mostra com que rapidez o dinheiro troca de mãos. Economias movimentadas têm valores altos nas duas."
+    },
+    "gini": {
+      "emoji": "⚖️",
+      "title": "Desigualdade (Gini)",
+      "body": "0 significa que todos têm o mesmo; 1, que um só jogador tem tudo. O imposto sobre fortunas dos mais ricos mantém a economia jogável para quem está chegando."
+    },
+    "printing": {
+      "emoji": "💸",
+      "title": "Por que imprimir dinheiro custa caro",
+      "body": "Quando surge dinheiro novo, há mais moedas disputando os mesmos bens: os preços saltam na hora, os salários acompanham devagar, a poupança perde valor, a confiança cai, o banco central sobe os juros e o ouro valoriza. Toda emissão fica pública no registro de emissões."
+    }
+  },
+  "wealth_tax": {
+    "title": "Imposto semanal sobre fortunas",
+    "body": "Você pagou **{{amount}}** de imposto sobre fortunas ({{rate}} do seu patrimônio acima de {{threshold}}).",
+    "hint": "Só os jogadores mais ricos pagam. Ele mantém o dinheiro circulando e o Tesouro saudável."
+  }
+}

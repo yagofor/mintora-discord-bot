@@ -1,0 +1,19 @@
+{
+  "title": "Bienvenue sur {{bot}} !",
+  "subtitle": "Termine ces étapes pour gagner un bonus de départ",
+  "intro": "Tu viens de rejoindre une économie mondiale avec une **masse monétaire limitée** de {{currency}}. Gagne, épargne, investis et échange — mais souviens-toi : ce que tu possèdes est de l'argent réel et rare, que d'autres joueurs convoitent.",
+  "steps": {
+    "daily": "Récupère ta récompense quotidienne",
+    "work": "Fais ton premier service",
+    "bank": "Dépose de l'argent à la banque",
+    "economy": "Lis le rapport de la banque centrale",
+    "shop": "Achète quelque chose dans la boutique"
+  },
+  "reward_hint": "Termine toutes les étapes pour recevoir des pièces, une caisse et une potion d'énergie.",
+  "claim": "Récupérer la récompense",
+  "claimed": "Récompense du tutoriel récupérée — amuse-toi bien !",
+  "done_title": "Tutoriel terminé !",
+  "done": "Tu as reçu **{{amount}}**, une 📦 caisse et une 🧪 potion d'énergie.",
+  "already_claimed": "Tu as déjà récupéré la récompense du tutoriel.",
+  "not_finished": "Termine d'abord toutes les étapes."
+}

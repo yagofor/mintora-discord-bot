@@ -1,0 +1,248 @@
+{
+  "games": {
+    "coinflip": "Pile ou face",
+    "dice": "Dés",
+    "slots": "Machine à sous",
+    "roulette": "Roulette",
+    "wheel": "Roue de la fortune",
+    "scratch": "Ticket à gratter",
+    "blackjack": "Blackjack",
+    "mines": "Mines",
+    "highlow": "Plus haut ou plus bas",
+    "crash": "Crash",
+    "race": "Course hippique",
+    "duel": "Duel",
+    "lottery": "Loterie"
+  },
+  "jackpot": "Jackpot",
+  "bankroll": "Fonds de la maison",
+  "max_win": "Gain max",
+  "again": "Rejouer · {{bet}}",
+  "cashout": "Encaisser {{amount}}",
+  "expired_note": "Cette partie a expiré et a été réglée automatiquement.",
+  "result": {
+    "won": "Tu as gagné {{amount}} !",
+    "lost": "Tu as perdu {{amount}}",
+    "push": "Égalité — mise rendue",
+    "bet": "Mise",
+    "payout": "Gain"
+  },
+  "lobby": {
+    "title": "Casino {{bot}}",
+    "subtitle": "Jeux équitables et vérifiables · chaque taux de redistribution est public",
+    "up_to": "jusqu'à {{max}}",
+    "hint": "Joue avec /casino <jeu> <mise>. Les mises acceptent 1,5k, moitié, tout ou 10%. Fixe tes limites personnelles quand tu veux.",
+    "desc": {
+      "coinflip": "Pile ou face, quitte ou double.",
+      "dice": "Choisis ta chance de gagner (2–95 %) — moins de chance, plus de gain.",
+      "slots": "Trois rouleaux, huit symboles. 💎💎💎 remporte aussi le jackpot progressif.",
+      "roulette": "Roulette européenne à un seul zéro.",
+      "wheel": "Fais tourner la roue pour un multiplicateur entre 0× et 10×.",
+      "blackjack": "Bats le croupier en t'approchant de 21. Le blackjack paie 3:2, double sur deux cartes.",
+      "mines": "Trouve des diamants sur une grille 5×5 et encaisse avant de tomber sur une mine.",
+      "highlow": "Devine si la carte suivante est plus haute ou plus basse. L'égalité perd.",
+      "crash": "Le multiplicateur grimpe jusqu'au crash — encaisse à temps.",
+      "race": "Parie sur six chevaux à cote fixe ; tout le salon peut participer.",
+      "duel": "Défie un joueur : le gagnant remporte la cagnotte (3 % de commission).",
+      "lottery": "Un seul gagnant remporte la cagnotte de la semaine — /lottery."
+    }
+  },
+  "coinflip": {
+    "heads": "Face",
+    "tails": "Pile",
+    "picked": "Tu as choisi **{{side}}**."
+  },
+  "dice": {
+    "target_under": "Il fallait **moins de {{value}}** · chance {{chance}} · paie {{multiplier}}",
+    "target_over": "Il fallait **plus de {{value}}** · chance {{chance}} · paie {{multiplier}}"
+  },
+  "slots": {
+    "jackpot_won": "JACKPOT ! Tu as gagné {{amount}}"
+  },
+  "roulette": {
+    "your_bet": "Ta mise : **{{bet}}**",
+    "number_required": "Choisis un numéro (0–36) pour un plein.",
+    "bets": {
+      "red": "Rouge",
+      "black": "Noir",
+      "odd": "Impair",
+      "even": "Pair",
+      "low": "1–18",
+      "high": "19–36",
+      "dozen1": "1re douzaine",
+      "dozen2": "2e douzaine",
+      "dozen3": "3e douzaine",
+      "number": "Numéro plein"
+    }
+  },
+  "scratch": {
+    "title": "Ticket à gratter {{tier}}",
+    "subtitle": "Touche les cases pour gratter — trois symboles identiques gagnent !",
+    "won": "🎉 Tu as gagné {{amount}} !",
+    "lost": "Pas de chance cette fois.",
+    "another": "Un autre · {{price}}",
+    "tiers": {
+      "bronze": "Bronze",
+      "silver": "Argent",
+      "gold": "Or"
+    }
+  },
+  "blackjack": {
+    "subtitle": "Mise {{bet}}",
+    "dealer": "Croupier",
+    "you": "Toi",
+    "soft": "souple",
+    "hit": "Carte",
+    "stand": "Rester",
+    "double": "Doubler (+{{bet}})",
+    "rules": "Le croupier reste sur 17 souple · Le blackjack paie 3:2 · Les mains abandonnées restent automatiquement",
+    "outcomes": {
+      "blackjack": "Blackjack ! 🃏",
+      "win": "Tu gagnes !",
+      "lose": "Le croupier gagne",
+      "push": "Égalité",
+      "bust": "Sauté !"
+    }
+  },
+  "mines": {
+    "subtitle": "{{mines}} mines · mise {{bet}}",
+    "status": "Actuel {{current}} · prochain diamant {{next}} · encore {{safe}} cases sûres",
+    "boom": "💥 Tu es tombé sur une mine !",
+    "cashed": "Tu as encaissé à **{{multiplier}}**."
+  },
+  "highlow": {
+    "subtitle": "Mise {{bet}} · multiplicateur {{multiplier}}",
+    "rules": "L'as est la plus basse, le roi la plus haute. Les cartes égales perdent.",
+    "higher": "Plus haut {{multiplier}} · {{chance}}",
+    "lower": "Plus bas {{multiplier}} · {{chance}}",
+    "wrong": "Mauvaise réponse !",
+    "cashed": "Tu as encaissé à **{{multiplier}}**."
+  },
+  "crash": {
+    "subtitle": "Mise {{bet}}",
+    "auto": "Encaissement auto à {{at}}",
+    "hint": "La courbe peut s'effondrer à tout moment — encaisse avant.",
+    "crashed": "La fusée s'est écrasée à **{{at}}**.",
+    "cashed": "Tu as sauté à **{{at}}** — crash à {{crash}}."
+  },
+  "race": {
+    "title": "Course hippique",
+    "subtitle": "Fin des paris {{when}}",
+    "running": "Et c'est parti !",
+    "finished": "Course terminée",
+    "form": "forme {{form}}",
+    "pool": "{{total}} misés · 👥 {{bettors}}",
+    "hint": "Touche un cheval pour parier. Cotes fixes : une meilleure forme gagne plus souvent mais paie moins",
+    "start": "Lancer maintenant",
+    "bet_title": "Parier sur le cheval n° {{horse}}",
+    "bet_placed": "Tu as misé {{amount}} sur le cheval n° {{horse}} à ×{{odds}}.",
+    "winner": "Gagnant : **{{horse}}** à {{odds}}",
+    "no_winners": "Personne n'a misé sur le gagnant cette fois.",
+    "seed": "Graine (pour vérifier le résultat) : `{{seed}}`",
+    "already_running": "Une course est déjà ouverte dans ce salon.",
+    "closed": "Les paris pour cette course sont fermés.",
+    "max_bets": "Tu peux placer au maximum {{max}} paris par course.",
+    "horse_full": "La maison n'accepte plus de paris sur ce cheval.",
+    "no_bets": "Personne n'a encore parié.",
+    "not_yet": "Les paris sont encore ouverts."
+  },
+  "duel": {
+    "title": "Défi en duel",
+    "expires": "Expire {{when}}",
+    "challenge": "{{a}} défie {{b}} en duel de **{{game}}** pour **{{amount}}** !",
+    "terms": "Le gagnant remporte {{prize}}",
+    "accept": "Accepter",
+    "decline": "Refuser",
+    "finished": "Duel terminé",
+    "rolls": "🎲 {{a}} a fait **{{ra}}** · {{b}} a fait **{{rb}}**",
+    "flip": "🪙 La pièce tombe sur **{{side}}** (face = {{a}})",
+    "prize": "Prix {{amount}} · commission de la maison {{rake}}",
+    "declined": "Duel refusé",
+    "cancelled": "Duel retiré",
+    "refunded": "{{user}} a récupéré sa mise de {{amount}}."
+  },
+  "limits": {
+    "title": "Jeu responsable",
+    "subtitle": "Tes limites, tes règles",
+    "bets": "Fourchette de mises",
+    "loss_today": "Perte nette du jour",
+    "no_limit": "aucune limite quotidienne",
+    "pending": "Changement en attente : {{value}} {{when}}",
+    "break": "Pause",
+    "no_break": "pas de pause en cours",
+    "break_until": "casino verrouillé jusqu'à {{when}}",
+    "hint": "Baisser une limite s'applique tout de suite ; l'augmenter ou la retirer prend 24 heures. Les pauses ne peuvent pas être raccourcies.",
+    "set": "Fixer une limite de pertes",
+    "remove": "Retirer la limite",
+    "modal_label": "Perte nette maximale par jour",
+    "break_choose": "Faire une pause du casino…",
+    "break_days": "{{days}} jour(s)",
+    "break_confirm_title": "Verrouiller le casino pendant {{days}} jour(s) ?",
+    "break_confirm": "Pendant une pause, tu ne peux jouer à aucun jeu du casino, ni aux tickets à gratter, ni à la loterie. Une pause ne peut être ni annulée ni raccourcie.",
+    "break_confirm_button": "Verrouiller {{days}} jour(s)",
+    "saved": "Ta limite de pertes quotidienne a été mise à jour.",
+    "removed": "Ta limite de pertes quotidienne a été retirée.",
+    "cooling_off": "L'augmentation ou le retrait d'une limite prend effet {{when}} (24 h de réflexion)."
+  },
+  "stats": {
+    "title": "Statistiques du casino",
+    "subtitle": "Tes {{days}} derniers jours",
+    "line": "{{wins}} victoires · retour {{rtp}}",
+    "empty": "Tu n'as pas encore joué.",
+    "total": "Total"
+  },
+  "lottery": {
+    "title": "Loterie hebdomadaire",
+    "draw": "Tirage {{date}} · {{when}}",
+    "ticket": "Ticket",
+    "sold": "{{count}} vendus",
+    "yours": "Tes tickets",
+    "chance": "{{pct}} de chance",
+    "split": "Chaque ticket : 70 % dans la cagnotte, 20 % au Trésor, 10 % détruits. Pas de gagnant → la cagnotte est reportée.",
+    "last": "Derniers tirages",
+    "no_draws": "Aucun tirage pour l'instant.",
+    "rolled_over": "aucun ticket — reporté",
+    "buy": "{{count}}× · {{price}}",
+    "custom": "Autre quantité",
+    "count_label": "Nombre de tickets",
+    "bought": "Tu as acheté {{count}} ticket(s) pour {{total}} — tu en as maintenant {{owned}}.",
+    "closed": "Ce tirage est clos. Réessaie dans un instant.",
+    "max": "Tu peux détenir au maximum {{max}} tickets par tirage (tu en as {{owned}}).",
+    "notify_title": "Tu as gagné la loterie !",
+    "notify": "Ton ticket a été tiré — **{{amount}}** ont été ajoutés à ton portefeuille.",
+    "notify_odds": "Tu détenais {{tickets}} tickets sur {{total}}."
+  },
+  "fair": {
+    "title": "Équité vérifiable",
+    "subtitle": "Vérifie qu'aucune manche n'a jamais été truquée",
+    "server_hash": "Graine du serveur (hash SHA-256)",
+    "server_seed": "Graine du serveur",
+    "client_seed": "Graine du client",
+    "nonce": "Prochain nonce",
+    "previous": "Paire précédente (révélée)",
+    "rounds": "{{count}} manches",
+    "no_previous": "Change ta paire de graines pour révéler la graine actuelle du serveur et vérifier ses manches.",
+    "formula": "Les nombres de chaque manche = HMAC-SHA256(graine du serveur, \"client:nonce:cursor\"), 4 octets par flottant.",
+    "rotate": "Nouvelle paire de graines",
+    "set_client": "Définir la graine du client",
+    "verify": "Vérifier une manche",
+    "game": "Jeu",
+    "rotated": "Nouvelle paire de graines active — la graine précédente du serveur est maintenant révélée.",
+    "invalid_client": "Utilise 1 à 32 lettres, chiffres, - ou _.",
+    "verified_title": "{{game}} · nonce {{nonce}}",
+    "hash_ok": "La graine du serveur correspond au hash qui t'a été montré.",
+    "hash_mismatch": "Cette graine du serveur ne correspond pas à ton hash précédent.",
+    "hash_of": "SHA-256 de cette graine : `{{hash}}`",
+    "mines_order": "Ordre des cases (0–24, les N premières sont des mines) : {{order}}"
+  },
+  "errors": {
+    "max_bet": "Ta mise maximale est de {{max}} (les limites VIP augmentent avec ton niveau).",
+    "excluded": "Tu es en pause du casino jusqu'à {{until}}.",
+    "loss_limit": "Cela dépasserait ta limite de pertes quotidienne de {{limit}} (il te reste {{left}} aujourd'hui).",
+    "bankroll": "La maison ne peut pas couvrir cette mise pour le moment — le maximum est {{max}}.",
+    "already_playing": "Tu as déjà une partie de ce type en cours.",
+    "cannot_double": "Tu ne peux doubler que sur tes deux premières cartes.",
+    "reveal_first": "Joue au moins un coup avant d'encaisser.",
+    "impossible_guess": "Ce pronostic ne peut jamais gagner."
+  }
+}

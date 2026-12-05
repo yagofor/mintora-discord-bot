@@ -1,0 +1,99 @@
+{
+  "work": {
+    "name": "çalış",
+    "description": "Mesleğinde vardiyaya gir (etkileşimli mini-oyun)"
+  },
+  "job": {
+    "name": "meslek",
+    "description": "Meslekleri incele, başvur ve kariyerini yönet"
+  },
+  "energy": {
+    "name": "enerji",
+    "description": "Enerjini kontrol et ve bir şeyler ye"
+  },
+  "market": {
+    "name": "pazar",
+    "description": "Şehir pazarı: kaynak sat, malzeme al",
+    "sub": {
+      "view": {
+        "name": "göster",
+        "description": "Fiyatlara göz at",
+        "options": {
+          "category": {
+            "name": "kategori",
+            "description": "Kategori",
+            "choices": {
+              "resource": "Kaynaklar",
+              "material": "Malzemeler",
+              "food": "Yiyecekler"
+            }
+          }
+        }
+      },
+      "sell": {
+        "name": "sat",
+        "description": "Şehre bir eşya sat",
+        "options": {
+          "item": {
+            "name": "eşya",
+            "description": "Satılacak eşya"
+          },
+          "quantity": {
+            "name": "adet",
+            "description": "Adet veya 'hepsi' (varsayılan: hepsi)"
+          }
+        }
+      },
+      "buy": {
+        "name": "al",
+        "description": "Şehir deposundan satın al",
+        "options": {
+          "item": {
+            "name": "eşya",
+            "description": "Alınacak eşya"
+          },
+          "quantity": {
+            "name": "adet",
+            "description": "Adet"
+          }
+        }
+      }
+    }
+  },
+  "craft": {
+    "name": "üret",
+    "description": "Kaynaklarından ürün üret"
+  },
+  "contracts": {
+    "name": "ihaleler",
+    "description": "Herkesin katkı verdiği şehir ihaleleri"
+  },
+  "explore": {
+    "name": "keşfet",
+    "description": "Seçimli kısa bir maceraya çık"
+  },
+  "inventory": {
+    "name": "envanter",
+    "description": "Eşyaların",
+    "options": {
+      "user": {
+        "name": "kullanıcı",
+        "description": "Başka birinin envanterine bak"
+      }
+    }
+  },
+  "use": {
+    "name": "kullan",
+    "description": "Bir eşyayı kullan, ye veya aç",
+    "options": {
+      "item": {
+        "name": "eşya",
+        "description": "Kullanılacak eşya"
+      },
+      "quantity": {
+        "name": "adet",
+        "description": "Kaç tane (varsayılan 1)"
+      }
+    }
+  }
+}

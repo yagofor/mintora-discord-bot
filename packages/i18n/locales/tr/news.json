@@ -1,0 +1,249 @@
+{
+  "title": "{{bot}} Haberleri",
+  "subtitle": "Şu anda ekonomiyi neler hareket ettiriyor",
+  "empty": "Ekonomide sakin bir gün.",
+  "mint": "Merkez bankası {{amount}} bastı (arz +%{{pct}}) — ekonomistler ~%{{inflation}} enflasyon bekliyor",
+  "burn": "Merkez bankası {{amount}} yok etti (arzın %{{pct}} kadarı) — fiyatlar gevşeyebilir",
+  "expansion": "Nüfus patlaması: merkez bankası para arzını enflasyonsuz olarak {{amount}} genişletti",
+  "phase": {
+    "boom": "☀️ Ekonomik patlama! Maaşlar ve piyasalar yükseliyor",
+    "expansion": "🌤️ Ekonomi büyüyor",
+    "stable": "☁️ Ekonomi dengelendi",
+    "recession": "🌧️ Resesyon uyarısı: aktivite düşüyor",
+    "crisis": "⛈️ Ekonomik kriz! Hazine ağır baskı altında"
+  },
+  "stock": {
+    "surge": "{{name}} hisseleri %{{pct}} yükseldi",
+    "crash": "{{name}} hisseleri %{{pct}} çakıldı",
+    "halt": "{{name}} işlemleri %{{pct}} hareketin ardından durduruldu (devre kesici)"
+  },
+  "sector": {
+    "good": {
+      "mining": "Yeni cevher damarları keşfedildi — maden üretiminin artması bekleniyor",
+      "farming": "Mükemmel hava rekor hasat vaat ediyor",
+      "fishing": "Balık sürüleri kıyıya geri döndü",
+      "forestry": "İnşaat patlaması kereste talebini artırdı",
+      "food": "Restoranlar rekor rezervasyon bildiriyor",
+      "tech": "Teknoloji sektöründen çığır açan çip duyurusu",
+      "energy": "Güçlü talep enerji fiyatlarını yükseltiyor",
+      "realestate": "Konut talebi zirvede",
+      "entertainment": "Turistler kumarhanelere akın ediyor",
+      "logistics": "Taşımacılık hacmi rekor kırdı",
+      "finance": "Bankalar güçlü kredi büyümesi açıkladı",
+      "gaming": "Gişe rekorları kıran oyun satış rekoru kırdı"
+    },
+    "bad": {
+      "mining": "Maden çökmesi üretimi durdurdu",
+      "farming": "Kuraklık bu sezonun ürünlerini tehdit ediyor",
+      "fishing": "Fırtınalar balıkçı filolarını limanda tutuyor",
+      "forestry": "Orman yangınları kereste rezervlerini yok etti",
+      "food": "Gıda güvenliği skandalı restoranları vurdu",
+      "tech": "Büyük veri sızıntısı teknoloji sektörünü sarstı",
+      "energy": "Santral arızası arzı aksattı",
+      "realestate": "Konut balonu endişeleri büyüyor",
+      "entertainment": "Yeni kumar düzenlemeleri açıklandı",
+      "logistics": "Liman grevi sevkiyatları geciktiriyor",
+      "finance": "Bankalarda batık krediler birikiyor",
+      "gaming": "Merakla beklenen oyun süresiz ertelendi"
+    }
+  },
+  "ipo": "Halka arz: {{name}} hisse başı {{price}} fiyatla talep topluyor",
+  "dividend": "{{name}} hissedarlarına {{amount}} temettü dağıttı",
+  "gold_rush": "Altına hücum! Madenciler sınırlı bir süre daha fazla altın buluyor",
+  "lottery": "Şanslı kazanan {{amount}} piyango ikramiyesini aldı",
+  "contract_done": "Şehir ihalesi tamamlandı — sunucu çapında bonus aktif",
+  "jackpot": "{{amount}} slot jackpotu patladı!",
+  "record_gdp": "Bugün rekor ekonomik üretim kaydedildi",
+  "season": "Sezon {{season}} sona erdi — şampiyonu tebrik ederiz!",
+  "footer": "Mintora Ekonomi Masası",
+  "no_reason": "sebep belirtilmedi",
+  "a_player": "bir oyuncu",
+  "read": "Haberi oku",
+  "read_placeholder": "Bir haber aç…",
+  "back": "Tüm haberler",
+  "sections": {
+    "figures": "Temel rakamlar",
+    "impact": "Piyasa etkisi",
+    "tip": "Senin için anlamı"
+  },
+  "importance": {
+    "1": "Kısa haber",
+    "2": "Önemli",
+    "3": "Manşet"
+  },
+  "categories": {
+    "monetary": "Merkez bankası",
+    "economy": "Ekonomi",
+    "markets": "Piyasalar",
+    "casino": "Kumarhane",
+    "city": "Şehir",
+    "community": "Topluluk",
+    "general": "Haber"
+  },
+  "figures": {
+    "supply": "Para arzı",
+    "reference": "Referans arz",
+    "cpi": "Fiyat endeksi",
+    "confidence": "Güven",
+    "rate": "Günlük politika faizi",
+    "reserve": "Hazine rezervi",
+    "inflation": "Enflasyon (7g)",
+    "income": "Gelir çarpanı",
+    "price": "Fiyat",
+    "halt": "İşlem durdurma",
+    "company": "Şirket",
+    "sector": "Sektör",
+    "per_share": "Hisse başına",
+    "holders": "Hissedar",
+    "yield": "Yıllık verim",
+    "offered": "Arz edilen lot",
+    "ends": "Talep toplama bitişi",
+    "game": "Oyun",
+    "prize": "Ödül",
+    "bet": "Bahis",
+    "pot": "Havuz",
+    "tickets": "Satılan bilet",
+    "winner_tickets": "Kazananın bileti",
+    "item": "İhale",
+    "participants": "Katılımcı",
+    "bonus": "Şehir bonusu",
+    "season": "Sezon"
+  },
+  "effects": {
+    "double_xp": "Çift XP",
+    "work_bonus": "Çalışma bonusu",
+    "happy_hour": "Kumarhane mutlu saati",
+    "gold_rush": "Altına hücum",
+    "market_boom": "Pazar patlaması",
+    "lucky_hour": "Şanslı saat"
+  },
+  "articles": {
+    "mint": {
+      "lead": "Merkez bankası **{{amount}}** bastı; bu, var olan tüm paranın %{{pct}} kadarı. Gerekçe: “{{reason}}”.",
+      "body": "İlk tepki fiyatlardan geldi: fiyat endeksi {{cpiBefore}} seviyesinden {{cpiAfter}} seviyesine sıçradı, ekonomistler {{cpiLongRun}} civarında dengelenmesini bekliyor (yaklaşık %{{inflation}} enflasyon). Paraya güven {{confidenceBefore}} seviyesinden {{confidenceAfter}} seviyesine indi; merkez bankası da politika faizini günlük {{rateBefore}} oranından {{rateAfter}} oranına çıkarıyor.",
+      "impact": "Yatırımcılar altına yönelirken hisseler havasının {{shock}} kadarını kaybediyor (altında beklenen hareket {{gold}}).",
+      "tip": "Cüzdanındaki para bugünden itibaren daha az şey alıyor. Para basımından sonra altın, hisse ve mülk değerini nakitten daha iyi korur."
+    },
+    "burn": {
+      "lead": "Merkez bankası hazineden **{{amount}}** yok etti; bu, para arzının %{{pct}} kadarı.",
+      "body": "Aynı mallara daha az para düşünce fiyat baskısı azalır. Paraya güven {{confidenceBefore}} seviyesinden {{confidenceAfter}} seviyesine çıktı; para arzı artık {{supplyAfter}}.",
+      "impact": "Nakit zamanla alım gücü kazanır; para kıtlaştıkça borçlular sıkışır.",
+      "tip": "Birikim için iyi bir an: arz daralırken mevduatlar reel değerini daha iyi korur."
+    },
+    "expansion": {
+      "lead": "Daha çok oyuncu, daha büyük ekonomi: merkez bankası para arzını **{{amount}}** (%{{pct}}) genişletti.",
+      "body": "Aktif oyuncu sayısı arttığı için referans arz {{referenceSupply}} seviyesine yükseldi. Yeni para, fiyatları artırmadan ödüllerin akmasını sağlıyor; fiyat endeksi {{cpi}} seviyesinde kalıyor.",
+      "tip": "Endişelenecek bir şey yok: bu genişleme nüfus artışını izliyor ve enflasyon yaratmıyor."
+    },
+    "phase_boom": {
+      "lead": "Ekonomi **patlama** dönemine girdi. Aktivite güçlü, güven {{confidence}} seviyesinde.",
+      "body": "Fiyatlar {{cpi}} seviyesinde, son bir haftada {{inflation}} enflasyon var ve son 24 saatte {{active}} oyuncu aktifti. Maaşlar ve işletme gelirleri artık ×{{multiplier}} çarpanla işliyor.",
+      "impact": "Patlama dönemlerinde piyasalar genelde yükselir; aşırı ısınmaya dikkat. Politika faizi günlük {{rate}}.",
+      "tip": "Şu an mesai ve işletmeler daha çok kazandırıyor. Döngü dönmeden kârını garantiye al."
+    },
+    "phase_expansion": {
+      "lead": "Ekonomi **büyüyor**: talep canlanıyor ve hazine sağlıklı (arzın {{reserve}} kadarı rezervde).",
+      "body": "Fiyat endeksi {{cpi}} (7 günde {{inflation}}), güven {{confidence}}. Gelirler artık ×{{multiplier}} çarpanla işliyor.",
+      "impact": "Hisseler ve yeni işletmeler için elverişli bir ortam.",
+      "tip": "Bir işletmeye yatırım yapmak ya da aletlerini yükseltmek için iyi bir zaman."
+    },
+    "phase_stable": {
+      "lead": "Ekonomi **dengelendi**: fiyatlar ve güven dengede.",
+      "body": "Fiyat endeksi {{cpi}}, haftalık enflasyon {{inflation}}; güven {{confidence}}, politika faizi günlük {{rate}}.",
+      "impact": "Sakin piyasalar: hareketler artık konjonktürden değil şirket haberlerinden geliyor.",
+      "tip": "Durağan dönemler istikrarlı planları ödüllendirir: mevduat ve çeşitlendirilmiş portföy."
+    },
+    "phase_recession": {
+      "lead": "**Resesyon uyarısı:** aktivite düşüyor ve güven {{confidence}} seviyesine geriledi.",
+      "body": "Fiyat endeksi {{cpi}} (7 günde {{inflation}}) ve son 24 saatte {{active}} oyuncu aktifti. Gelirler artık ×{{multiplier}} çarpanla işliyor.",
+      "impact": "Hisseler baskı altında; altın ve bankadaki para genelde daha iyi gider.",
+      "tip": "Ekonomi toparlanana kadar nakit tampon tut ve riskli kredilerden uzak dur."
+    },
+    "phase_crisis": {
+      "lead": "**Ekonomik kriz:** hazine ağır baskı altında, rezervde arzın yalnızca {{reserve}} kadarı var.",
+      "body": "Güven {{confidence}} seviyesine çöktü, fiyat endeksi {{cpi}}. Hazineden ödenen ödüller küçülüyor (×{{multiplier}}) ve ekip bir teşviki onaylayabilir.",
+      "impact": "Oynak piyasalar ve daha yüksek faiz bekleniyor (günlük {{rate}}).",
+      "tip": "Birikimini koru: altın, banka mevduatı ve sigorta krizi atlatmana yardım eder."
+    },
+    "halt": {
+      "lead": "**{{name}}** (`{{ticker}}`) fiyatı bir saat içinde {{move}} hareket edince işlemler durduruldu.",
+      "body": "Devre kesici, fiyat {{from}} seviyesinden {{to}} seviyesine gidince tüm emirleri {{haltMinutes}} dakikalığına durdurdu. Açık limit emirler defterde kalıyor.",
+      "impact": "Durdurmalar paniği yatıştırır ama işlemler başlayınca hareket genelde ya sürer ya da tersine döner.",
+      "tip": "İşlemler yeniden açılınca fiyatı kovalamak yerine limit emir kullan."
+    },
+    "sector_good": {
+      "lead": "{{sector}} sektörü için iyi haber; harekete **{{name}}** öncülük ediyor.",
+      "body": "Yatırımcılar daha iyi sonuçları fiyatlıyor: {{name}} (`{{ticker}}`) için hava yaklaşık {{impact}} iyileşiyor. Hisse {{price}} civarında işlem görüyor.",
+      "impact": "Diğer {{sector}} şirketleri genelde peşinden gelir.",
+      "tip": "{{sector}} ürünleri üreten oyuncular şehir pazarında da talebin arttığını görebilir."
+    },
+    "sector_bad": {
+      "lead": "{{sector}} sektöründeki sorunlar **{{name}}** üzerinde baskı yaratıyor.",
+      "body": "{{name}} (`{{ticker}}`) için hava yaklaşık {{impact}} kötüleşiyor; hisse {{price}} civarında işlem görüyor.",
+      "impact": "İlgili şirketlerde bir süre baskı beklenir.",
+      "tip": "Fırsat kollayanlar ortalığın durulmasını bekler; zarar durdur emirleri açık pozisyonları korur."
+    },
+    "dividend": {
+      "lead": "**{{name}}**, {{holders}} hissedarına {{amount}} temettü ödedi.",
+      "body": "Ödeme hisse başına {{perShare}}; {{price}} civarındaki fiyatla yıllık yaklaşık {{yield}} verim demek.",
+      "tip": "Hisseleri tuttuğun sürece temettü her hafta cüzdanına gelir."
+    },
+    "ipo": {
+      "lead": "**{{name}}** halka açılıyor: hisseler {{price}} fiyattan arz ediliyor.",
+      "body": "{{sector}} şirketinin {{shares}} lotu satışta. Talep toplama {{ends}} bitiyor; arz kapanınca hisseler oransal dağıtılıyor.",
+      "impact": "Yeni hisseler ilk işlem gününde hızlı hareket edebilir.",
+      "tip": "Arz kapanmadan /stocks ile talepte bulun; dağıtılmayan tutar iade edilir."
+    },
+    "jackpot": {
+      "lead": "Bir oyuncu {{game}} oyununda **{{amount}}** büyük ikramiyeyi vurdu!",
+      "body": "Kazandıran çevirme yalnızca {{bet}} tutarındaydı. İkramiye sıfırdan başlıyor ve her slot çevirmesiyle yeniden büyüyor.",
+      "tip": "Her slot çevirmesi bir sonraki ikramiyeyi besler; her tur da kanıtlanabilir şekilde adildir."
+    },
+    "lottery": {
+      "lead": "Haftalık piyango {{user}} oyuncusuna **{{amount}}** ödedi.",
+      "body": "#{{round}} numaralı çekilişte {{tickets}} bilet satıldı; kazananın bunlardan {{winnerTickets}} tanesi vardı. Yeni çekiliş çoktan başladı.",
+      "tip": "Daha çok bilet daha iyi şans demek; ama yalnızca kaybetmeyi göze alabileceğin kadar harca."
+    },
+    "contract": {
+      "lead": "Şehir, **{{item}}** ihalesini {{participants}} katılımcıyla tamamladı.",
+      "body": "Teşekkür olarak herkes önümüzdeki 24 saat boyunca {{buff}} ×{{multiplier}} bonusundan yararlanıyor. Katılımcılara paylarına göre ödeme yapıldı.",
+      "tip": "Her altı saatte yeni ihaleler açılır; /contracts ile göz at."
+    },
+    "season": {
+      "lead": "{{season}}. sezon bitti; tacı {{user}} kazandı!",
+      "body": "Sezonun en iyileri ödüllerini aldı ve yeni sezon taze bir kartla başladı.",
+      "tip": "Sezon XP'si yaptığın hemen her şeyden gelir. Tırmanışa erkenden başla!"
+    }
+  },
+  "quotes": {
+    "negative": {
+      "q1": "Bugün basılan her coin, yarının birikimlerinden alınan bir vergidir.",
+      "q2": "Piyasalar çok şeyi affeder ama belirsizliği asla.",
+      "q3": "Güven sarsılınca bunu ilk fiyatlar fark eder.",
+      "q4": "Kısa vadede acı var; ama uzun vadede yine temeller önemli.",
+      "q5": "Sabırlı yatırımcıyla tedirgin olanın ayrıldığı an budur."
+    },
+    "positive": {
+      "q1": "Sağlam temeller sonunda rakamlara yansıyor.",
+      "q2": "Güven, var olan en ucuz teşviktir.",
+      "q3": "Böyle bir ivme genelde daha fazla alıcı çeker.",
+      "q4": "Önceden plan yapan herkes için iyi bir hafta.",
+      "q5": "Güçlü talep, bir ekonominin verebileceği en iyi sinyaldir."
+    },
+    "neutral": {
+      "q1": "Panik için sebep yok, kutlama için de henüz erken.",
+      "q2": "Harekete geçmeden önce birkaç gün verileri izleyin.",
+      "q3": "Dengeli piyasalar hızı değil disiplini ödüllendirir.",
+      "q4": "İstikrarın değeri kaybolana kadar anlaşılmaz.",
+      "q5": "Bir sonraki hareketi manşetler değil oyuncular belirleyecek."
+    }
+  },
+  "analysts": {
+    "a1": "Mira Kovač · Mintora Research",
+    "a2": "Tomás Ruiz · Harborline Capital",
+    "a3": "Aylin Demirci · Bosphorus Analytics",
+    "a4": "Jonah Brecht · Northgate Markets",
+    "a5": "Sana Okafor · Treasury Watch",
+    "a6": "Leo Marchetti · Copperfield Economics"
+  }
+}

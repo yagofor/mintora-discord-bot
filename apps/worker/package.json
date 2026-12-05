@@ -1,0 +1,24 @@
+{
+  "name": "@mintora/worker",
+  "version": "1.0.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "run-job": "node src/index.js run",
+    "jobs": "node src/index.js list"
+  },
+  "dependencies": {
+    "@mintora/config": "workspace:*",
+    "@mintora/core": "workspace:*",
+    "@mintora/db": "workspace:*",
+    "@mintora/discord-ui": "workspace:*",
+    "@mintora/i18n": "workspace:*",
+    "croner": "11.0.0",
+    "discord.js": "14.28.1",
+    "drizzle-orm": "0.45.4",
+    "pg": "8.23.1"
+  }
+}

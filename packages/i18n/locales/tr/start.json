@@ -1,0 +1,19 @@
+{
+  "title": "{{bot}} dünyasına hoş geldin!",
+  "subtitle": "Başlangıç bonusu için bu adımları tamamla",
+  "intro": "{{currency}} para biriminin **arzı sınırlı** olduğu global bir ekonomiye katıldın. Kazan, biriktir, yatırım yap ve ticaret yap — ama unutma: elindeki para gerçek ve kıt; diğer oyuncular da onun için yarışıyor.",
+  "steps": {
+    "daily": "Günlük ödülünü al",
+    "work": "İlk vardiyanı tamamla",
+    "bank": "Bankaya para yatır",
+    "economy": "Merkez bankası raporunu oku",
+    "shop": "Mağazadan bir şey satın al"
+  },
+  "reward_hint": "Para, bir kasa ve enerji iksiri almak için tüm adımları bitir.",
+  "claim": "Ödülü al",
+  "claimed": "Eğitim ödülü alındı — iyi eğlenceler!",
+  "done_title": "Eğitim tamamlandı!",
+  "done": "**{{amount}}**, bir 📦 kasa ve bir 🧪 enerji iksiri kazandın.",
+  "already_claimed": "Eğitim ödülünü zaten aldın.",
+  "not_finished": "Önce tüm adımları bitir."
+}

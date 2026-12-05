@@ -1,0 +1,230 @@
+{
+  "types": {
+    "trivia": "Quiz",
+    "math": "Conta rápida",
+    "chest": "Baú do tesouro",
+    "boss": "Luta contra chefe",
+    "prediction": "Previsão de mercado",
+    "auction": "Leilão ao vivo",
+    "wordhunt": "Caça-palavras",
+    "effect": "Bônus global"
+  },
+  "trivia": {
+    "cpi": {
+      "q": "O que o IPC mede?",
+      "a0": "O preço das ações",
+      "a1": "O nível geral de preços",
+      "a2": "As taxas de juros",
+      "a3": "O desemprego"
+    },
+    "inflation": {
+      "q": "Imprimir muito dinheiro costuma causar…",
+      "a0": "Inflação",
+      "a1": "Deflação",
+      "a2": "Preços mais baixos",
+      "a3": "Uma moeda mais forte"
+    },
+    "interest": {
+      "q": "Quando o banco central sobe os juros, pegar empréstimo fica…",
+      "a0": "De graça",
+      "a1": "Mais barato",
+      "a2": "Mais caro",
+      "a3": "Proibido"
+    },
+    "dividend": {
+      "q": "O que é um dividendo?",
+      "a0": "Um empréstimo",
+      "a1": "Um imposto",
+      "a2": "Um desdobramento de ações",
+      "a3": "Uma parte do lucro da empresa paga aos acionistas"
+    },
+    "burn": {
+      "q": "No Mintora, o que acontece com o dinheiro queimado?",
+      "a0": "Vai para o tesouro",
+      "a1": "É destruído e sai da oferta",
+      "a2": "É pago ao cassino",
+      "a3": "Volta na semana seguinte"
+    },
+    "treasury": {
+      "q": "Qual conta paga salários e recompensas diárias no Mintora?",
+      "a0": "O tesouro",
+      "a1": "O cassino",
+      "a2": "A garantia",
+      "a3": "A loteria"
+    },
+    "vat": {
+      "q": "O imposto sobre valor agregado incide sobre…",
+      "a0": "A renda",
+      "a1": "O patrimônio",
+      "a2": "As compras",
+      "a3": "Os presentes"
+    },
+    "gold": {
+      "q": "Por que as pessoas compram ouro quando a inflação está alta?",
+      "a0": "Ele paga dividendos",
+      "a1": "A lei exige",
+      "a2": "O preço dele nunca muda",
+      "a3": "Ele costuma manter o valor"
+    },
+    "ipo": {
+      "q": "O que é um IPO?",
+      "a0": "Uma empresa vendendo ações ao público pela primeira vez",
+      "a1": "Um empréstimo bancário",
+      "a2": "Uma restituição de imposto",
+      "a3": "Um sorteio de loteria"
+    },
+    "bear": {
+      "q": "Um \"mercado de urso\" significa que os preços estão…",
+      "a0": "Subindo",
+      "a1": "Caindo",
+      "a2": "Congelados",
+      "a3": "Dobrando"
+    },
+    "gdp": {
+      "q": "O PIB mede…",
+      "a0": "A dívida pública",
+      "a1": "O dinheiro nos bancos",
+      "a2": "O valor de tudo o que uma economia produz",
+      "a3": "As reservas de ouro"
+    },
+    "gini": {
+      "q": "O coeficiente de Gini mede…",
+      "a0": "A desigualdade",
+      "a1": "A inflação",
+      "a2": "Os juros",
+      "a3": "As exportações"
+    },
+    "diversify": {
+      "q": "\"Não coloque todos os ovos na mesma cesta\" é um conselho para…",
+      "a0": "Poupar menos",
+      "a1": "Pegar mais empréstimos",
+      "a2": "Apostar",
+      "a3": "Diversificar"
+    },
+    "collateral": {
+      "q": "O que é uma garantia de empréstimo?",
+      "a0": "Um bônus",
+      "a1": "Algo dado como garantia para assegurar um empréstimo",
+      "a2": "Um imposto",
+      "a3": "Um tipo de ação"
+    },
+    "circuit": {
+      "q": "Um \"circuit breaker\" na bolsa…",
+      "a0": "Corta a energia",
+      "a1": "Imprime dinheiro",
+      "a2": "Pausa as negociações depois de um grande movimento",
+      "a3": "Paga dividendos"
+    },
+    "payout": {
+      "q": "Se um jogo paga 1,96× no cara ou coroa, a vantagem da casa é de…",
+      "a0": "2%",
+      "a1": "4%",
+      "a2": "0%",
+      "a3": "50%"
+    },
+    "planets": {
+      "q": "Quantos planetas há no nosso sistema solar?",
+      "a0": "7",
+      "a1": "9",
+      "a2": "8",
+      "a3": "10"
+    },
+    "ocean": {
+      "q": "Qual é o maior oceano?",
+      "a0": "Atlântico",
+      "a1": "Pacífico",
+      "a2": "Índico",
+      "a3": "Ártico"
+    },
+    "element": {
+      "q": "Qual elemento tem o símbolo \"Au\"?",
+      "a0": "Prata",
+      "a1": "Alumínio",
+      "a2": "Argônio",
+      "a3": "Ouro"
+    },
+    "continent": {
+      "q": "Qual é o maior continente?",
+      "a0": "Ásia",
+      "a1": "África",
+      "a2": "Europa",
+      "a3": "América do Sul"
+    },
+    "speed": {
+      "q": "O que viaja mais rápido?",
+      "a0": "O som",
+      "a1": "A luz",
+      "a2": "Um guepardo",
+      "a3": "Um foguete"
+    },
+    "bones": {
+      "q": "Quantos ossos tem, aproximadamente, um ser humano adulto?",
+      "a0": "106",
+      "a1": "156",
+      "a2": "206",
+      "a3": "306"
+    },
+    "piano": {
+      "q": "Quantas teclas tem um piano padrão?",
+      "a0": "66",
+      "a1": "76",
+      "a2": "78",
+      "a3": "88"
+    },
+    "honey": {
+      "q": "Qual inseto produz mel?",
+      "a0": "Abelha",
+      "a1": "Formiga",
+      "a2": "Borboleta",
+      "a3": "Vespa"
+    }
+  },
+  "bosses": {
+    "tax_golem": "Golem dos Impostos",
+    "inflation_dragon": "Dragão da Inflação",
+    "market_kraken": "Kraken do Mercado",
+    "debt_titan": "Titã da Dívida"
+  },
+  "effects": {
+    "double_xp": "XP em dobro para todos!",
+    "happy_hour": "Happy hour: os turnos pagam ×{{multiplier}}!",
+    "gold_rush": "Corrida do ouro: a mineração rende ×{{multiplier}}!"
+  },
+  "effect_until": "Termina {{when}}.",
+  "prizes": "Prêmios: {{prizes}}",
+  "nobody": "Desta vez ninguém ganhou.",
+  "math_hint": "As três primeiras respostas certas ganham. Uma tentativa por pessoa!",
+  "word_hint": "Desembaralhe a palavra ({{letters}} letras). Uma tentativa por pessoa!",
+  "answer": "Resposta",
+  "chest_body": "Um baú do tesouro apareceu! Quem abrir primeiro fica com o saque.",
+  "chest_open": "Abrir o baú",
+  "chest_opened": "{{user}} abriu o baú e encontrou {{amount}}!",
+  "chest_won": "Você encontrou {{amount}}!",
+  "boss_hint": "Ataquem o chefe juntos — o prêmio de {{pool}} é dividido pelo dano causado",
+  "attack": "Atacar",
+  "boss_defeated": "O chefe foi derrotado! As recompensas foram pagas.",
+  "boss_escaped": "O chefe fugiu… um pequeno prêmio de consolação foi pago.",
+  "hit": "Você causou {{damage}} de dano.",
+  "hit_crit": "Acerto crítico! {{damage}} de dano!",
+  "prediction_body": "O preço estará mais alto ou mais baixo quando a rodada terminar {{when}}?",
+  "higher": "Mais alto ({{count}})",
+  "lower": "Mais baixo ({{count}})",
+  "voted": "Voto registrado — boa sorte!",
+  "prediction_up": "Fechou em alta, a {{price}}.",
+  "prediction_down": "Fechou em baixa, a {{price}}.",
+  "prediction_flat": "Sem mudança ({{price}}) — ninguém ganha.",
+  "prediction_winners": "{{count}} jogadores acertaram.",
+  "auction_start": "Lance inicial: {{amount}}",
+  "auction_highest": "Maior lance: {{amount}} de {{user}}",
+  "auction_hint": "Cada lance precisa superar o anterior em 5%. Lances no fim prorrogam o leilão. O dinheiro vai para o tesouro.",
+  "auction_won": "{{user}} arrematou o lote por {{amount}}!",
+  "bid": "Dar lance",
+  "bid_label": "Seu lance",
+  "bid_placed": "Seu lance de {{amount}} é o maior!",
+  "bid_extended": "Seu lance de {{amount}} está na frente — o leilão foi prorrogado.",
+  "wrong": "Resposta errada — mais sorte na próxima!",
+  "correct_rank": "Certo! Você ficou em #{{rank}} e ganhou {{amount}}.",
+  "correct_late": "Certo — mas todos os prêmios já tinham sido distribuídos.",
+  "over": "Este evento terminou.",
+  "ends": "Termina {{when}}"
+}

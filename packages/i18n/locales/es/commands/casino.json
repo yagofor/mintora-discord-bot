@@ -1,0 +1,207 @@
+{
+  "casino": {
+    "name": "casino",
+    "description": "Juegos de casino con resultados demostrablemente justos",
+    "sub": {
+      "lobby": {
+        "name": "sala",
+        "description": "Todos los juegos, las probabilidades y el bote"
+      },
+      "coinflip": {
+        "name": "cara-o-cruz",
+        "description": "Cara o cruz: paga ×1,96",
+        "options": {
+          "bet": {
+            "name": "apuesta",
+            "description": "Tu apuesta (p. ej. 500, 1,5k, mitad, todo)"
+          },
+          "side": {
+            "name": "lado",
+            "description": "Cara o cruz",
+            "choices": {
+              "heads": "Cara",
+              "tails": "Cruz"
+            }
+          }
+        }
+      },
+      "dice": {
+        "name": "dados",
+        "description": "Saca menos (o más) que la probabilidad elegida",
+        "options": {
+          "bet": {
+            "name": "apuesta",
+            "description": "Tu apuesta (p. ej. 500, 1,5k, mitad, todo)"
+          },
+          "chance": {
+            "name": "probabilidad",
+            "description": "Probabilidad de ganar en % (2–95, por defecto 50)"
+          },
+          "direction": {
+            "name": "dirección",
+            "description": "Menos o más",
+            "choices": {
+              "under": "Menos",
+              "over": "Más"
+            }
+          }
+        }
+      },
+      "slots": {
+        "name": "tragaperras",
+        "description": "Gira la tragaperras (bote progresivo)",
+        "options": {
+          "bet": {
+            "name": "apuesta",
+            "description": "Tu apuesta (p. ej. 500, 1,5k, mitad, todo)"
+          }
+        }
+      },
+      "roulette": {
+        "name": "ruleta",
+        "description": "Ruleta europea",
+        "options": {
+          "bet": {
+            "name": "apuesta",
+            "description": "Tu apuesta (p. ej. 500, 1,5k, mitad, todo)"
+          },
+          "on": {
+            "name": "a",
+            "description": "A qué apuestas",
+            "choices": {
+              "red": "Rojo ×2",
+              "black": "Negro ×2",
+              "odd": "Impar ×2",
+              "even": "Par ×2",
+              "low": "1–18 ×2",
+              "high": "19–36 ×2",
+              "dozen1": "1.ª docena ×3",
+              "dozen2": "2.ª docena ×3",
+              "dozen3": "3.ª docena ×3",
+              "number": "Número pleno ×36"
+            }
+          },
+          "number": {
+            "name": "número",
+            "description": "Número para una apuesta a pleno (0–36)"
+          }
+        }
+      },
+      "wheel": {
+        "name": "rueda",
+        "description": "Gira la rueda de la fortuna",
+        "options": {
+          "bet": {
+            "name": "apuesta",
+            "description": "Tu apuesta (p. ej. 500, 1,5k, mitad, todo)"
+          }
+        }
+      },
+      "blackjack": {
+        "name": "blackjack",
+        "description": "Juega una mano de blackjack",
+        "options": {
+          "bet": {
+            "name": "apuesta",
+            "description": "Tu apuesta (p. ej. 500, 1,5k, mitad, todo)"
+          }
+        }
+      },
+      "mines": {
+        "name": "minas",
+        "description": "Encuentra diamantes y evita las minas",
+        "options": {
+          "bet": {
+            "name": "apuesta",
+            "description": "Tu apuesta (p. ej. 500, 1,5k, mitad, todo)"
+          },
+          "mines": {
+            "name": "minas",
+            "description": "Número de minas (1–20, por defecto 3)"
+          }
+        }
+      },
+      "highlow": {
+        "name": "mayor-menor",
+        "description": "Adivina si es mayor o menor",
+        "options": {
+          "bet": {
+            "name": "apuesta",
+            "description": "Tu apuesta (p. ej. 500, 1,5k, mitad, todo)"
+          }
+        }
+      },
+      "crash": {
+        "name": "crash",
+        "description": "Cobra antes de que el cohete se estrelle",
+        "options": {
+          "bet": {
+            "name": "apuesta",
+            "description": "Tu apuesta (p. ej. 500, 1,5k, mitad, todo)"
+          },
+          "auto": {
+            "name": "auto",
+            "description": "Multiplicador de cobro automático (p. ej. 2)"
+          }
+        }
+      },
+      "race": {
+        "name": "carrera",
+        "description": "Abre una carrera de caballos en este canal"
+      },
+      "duel": {
+        "name": "duelo",
+        "description": "Reta a un jugador a un duelo",
+        "options": {
+          "user": {
+            "name": "rival",
+            "description": "Tu rival"
+          },
+          "bet": {
+            "name": "apuesta",
+            "description": "Tu apuesta (p. ej. 500, 1,5k, mitad, todo)"
+          },
+          "game": {
+            "name": "juego",
+            "description": "Juego del duelo (por defecto cara o cruz)",
+            "choices": {
+              "coinflip": "Cara o cruz",
+              "dice": "Dados"
+            }
+          }
+        }
+      },
+      "limits": {
+        "name": "límites",
+        "description": "Límites de pérdidas y pausas del casino"
+      },
+      "stats": {
+        "name": "estadísticas",
+        "description": "Tus estadísticas del casino"
+      }
+    }
+  },
+  "lottery": {
+    "name": "lotería",
+    "description": "Lotería semanal"
+  },
+  "scratch": {
+    "name": "rasca",
+    "description": "Rasca y gana",
+    "options": {
+      "card": {
+        "name": "tarjeta",
+        "description": "Tipo de tarjeta (por defecto bronce)",
+        "choices": {
+          "bronze": "Bronce",
+          "silver": "Plata",
+          "gold": "Oro"
+        }
+      }
+    }
+  },
+  "fair": {
+    "name": "justo",
+    "description": "Semillas y verificación de juego justo"
+  }
+}

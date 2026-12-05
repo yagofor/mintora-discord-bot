@@ -1,0 +1,76 @@
+{
+  "ban": {
+    "done_title": "Usuario baneado",
+    "done": "{{user}} fue baneado (caso **#{{id}}**, termina {{until}}).\nMD entregado: {{dm}}",
+    "dm_failed": "el usuario tiene los MD cerrados; verá el motivo cuando use un comando"
+  },
+  "unban": {
+    "done_title": "Baneo levantado",
+    "done": "{{user}} puede volver a usar el bot. Se le avisó por MD."
+  },
+  "freeze": {
+    "title": "Bienes",
+    "frozen": "Los bienes de {{user}} ahora están congelados.",
+    "unfrozen": "Los bienes de {{user}} ya no están congelados."
+  },
+  "info": {
+    "joined": "se unió",
+    "wallet": "Cartera",
+    "bank": "Banco",
+    "networth": "Patrimonio",
+    "last_active": "Última actividad",
+    "account_age": "Antigüedad de la cuenta",
+    "staff": "Equipo",
+    "ban": "Baneo activo",
+    "history": "Historial de baneos",
+    "frozen": "Congelado"
+  },
+  "mint": {
+    "confirm_title": "¿Imprimir {{amount}}?",
+    "confirm_subtitle": "+{{pct}} de la oferta monetaria",
+    "warning": "⚠️ Imprimir dinero nunca sale gratis. Estos son los costes previstos para todos los jugadores:",
+    "supply": "Oferta después",
+    "cpi": "Índice de precios (ahora → al instante → a largo plazo)",
+    "inflation": "Inflación esperada",
+    "savings": "Poder adquisitivo del ahorro",
+    "confidence": "Confianza en la moneda",
+    "rate": "Tipo de interés oficial",
+    "day": "día",
+    "gold": "Precio del oro",
+    "button": "Imprimir dinero",
+    "done_title": "Dinero impreso",
+    "done": "Se añadieron {{amount}} al tesoro. Los precios saltaron a **{{cpi}}** y se espera una inflación de aproximadamente **{{inflation}}**. La noticia ya se publicó."
+  },
+  "burn": {
+    "confirm_title": "¿Destruir {{amount}}?",
+    "confirm_body": "El dinero quemado desaparece para siempre. Menos monedas en circulación bajan poco a poco los precios y suben la confianza.",
+    "button": "Quemar",
+    "done_title": "Dinero destruido",
+    "done": "Se retiraron {{amount}} de la oferta para siempre."
+  },
+  "status": {
+    "title": "Estado del banco central",
+    "ledger": "Libro mayor",
+    "balanced": "✅ cuadrado",
+    "unbalanced": "🚨 descuadre de {{diff}}",
+    "supply": "Oferta total",
+    "cpi": "IPC",
+    "rate": "Tipo oficial",
+    "confidence": "Confianza",
+    "phase": "Fase"
+  },
+  "guild": {
+    "title": "Lista negra de servidores",
+    "blacklisted": "El servidor `{{id}}` entró en la lista negra y el bot lo abandonó.",
+    "unblacklisted": "El servidor `{{id}}` salió de la lista negra."
+  },
+  "maintenance": {
+    "on": "El modo mantenimiento está **activado**. Solo el equipo puede usar el bot.",
+    "off": "El modo mantenimiento está **desactivado**."
+  },
+  "staff": {
+    "title": "Equipo",
+    "set": "{{user}} ahora es **{{role}}**.",
+    "removed": "{{user}} ya no forma parte del equipo."
+  }
+}

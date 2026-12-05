@@ -1,0 +1,89 @@
+{
+  "sectors": {
+    "finance": "Finanzen",
+    "mining": "Bergbau",
+    "farming": "Landwirtschaft",
+    "fishing": "Fischerei",
+    "forestry": "Forstwirtschaft",
+    "food": "Lebensmittel",
+    "tech": "Technologie",
+    "energy": "Energie",
+    "realestate": "Immobilien",
+    "entertainment": "Unterhaltung",
+    "logistics": "Logistik",
+    "gaming": "Gaming",
+    "commodity": "Rohstoffe"
+  },
+  "market": {
+    "title": "Börse",
+    "subtitle": "Kurse reagieren auf Nachrichten, die Konjunktur und echte Spieleraktivität",
+    "choose": "Aktie öffnen…",
+    "hint": "Bergbauaktien steigen, wenn Spieler viel abbauen, Lebensmittelaktien, wenn sie essen — der Markt spiegelt die echte Wirtschaft."
+  },
+  "view": {
+    "chart_24h": "Letzte 24 Stunden",
+    "chart_7d": "Letzte 7 Tage",
+    "price": "Kurs",
+    "market_cap": "Marktwert",
+    "float": "Verfügbar",
+    "dividend": "Dividendenrendite",
+    "sector": "Sektor",
+    "position": "Deine Position",
+    "shares_unit": "Aktien",
+    "halted": "Handel bis {{until}} ausgesetzt (Handelsunterbrechung)",
+    "fees": "0,5 % Gebühr · 0,2 % Spread · 10 % Kapitalertragsteuer"
+  },
+  "portfolio": {
+    "title": "Depot",
+    "subtitle": "Wert {{value}} · {{pnl}}",
+    "empty": "Du besitzt noch keine Aktien.",
+    "recent": "Letzte Trades"
+  },
+  "orders": {
+    "title": "Orders",
+    "none": "Keine offenen Orders.",
+    "hint": "Limit- und Stop-Orders werden automatisch ausgeführt, sobald der Kurs erreicht ist (Level 30).",
+    "cancel": "Order stornieren…",
+    "placed": "Order #{{id}} platziert.",
+    "types": {
+      "limit": "Limit",
+      "stop": "Stop"
+    }
+  },
+  "ipo": {
+    "title": "Börsengang",
+    "banner": "Börsengang offen: {{names}}",
+    "none": "Gerade gibt es keinen Börsengang.",
+    "hint": "Ist ein Börsengang überzeichnet, werden die Aktien anteilig zugeteilt und der Rest erstattet.",
+    "subscribe": "{{ticker}} zeichnen",
+    "subscribed": "Du hast {{amount}} für den Börsengang von {{ticker}} gezeichnet."
+  },
+  "trade": {
+    "title": "Trade ausgeführt",
+    "quantity": "Menge",
+    "bought": "{{shares}} {{ticker}} für **{{total}}** gekauft (Gebühr {{fee}}).",
+    "sold": "{{shares}} {{ticker}} für **{{net}}** verkauft (Steuer {{tax}}, Gewinn {{profit}})."
+  },
+  "gold": {
+    "reserves": "Goldreserven",
+    "underground": "⛏️ **{{grams}} g** noch unter der Erde · bisher {{mined}} g gefördert",
+    "hint": "Gold ist endlich. Wird Geld gedruckt oder sinkt das Vertrauen, steigt Gold meist.",
+    "refine": "{{bars}} Barren raffinieren → {{grams}} g",
+    "refined": "Zu {{grams}} g Gold raffiniert."
+  },
+  "notify": {
+    "ipo_title": "Zuteilung beim Börsengang",
+    "ipo": "Du hast **{{shares}}** Aktien von {{name}} ({{ticker}}) erhalten. Erstattet: {{refund}}."
+  },
+  "errors": {
+    "unknown": "Unbekanntes Kürzel.",
+    "not_listed": "Dieses Unternehmen ist noch nicht börsennotiert.",
+    "halted": "Der Handel ist bis {{until}} ausgesetzt.",
+    "float": "Nur {{available}} Aktien sind verfügbar.",
+    "position": "Maximale Position pro Spieler: {{limit}} Aktien.",
+    "not_enough": "Du hast nur {{have}}.",
+    "liquidity": "Die Börse kann gerade nicht auszahlen. Versuche einen kleineren Betrag.",
+    "no_ipo": "Für dieses Unternehmen gibt es keinen offenen Börsengang.",
+    "trade_size": "Eine einzelne Order darf höchstens {{limit}} Anteile umfassen. Teile sie in kleinere Orders auf."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "level": {
+    "name": "seviye",
+    "description": "Global seviyen ve ödül yol haritası",
+    "options": {
+      "user": {
+        "name": "kullanıcı",
+        "description": "Başka bir oyuncuyu göster"
+      }
+    }
+  },
+  "quests": {
+    "name": "görevler",
+    "description": "Günlük ve haftalık görevler"
+  },
+  "achievements": {
+    "name": "başarımlar",
+    "description": "Başarımlar ve rozetler",
+    "options": {
+      "category": {
+        "name": "kategori",
+        "description": "Açılacak kategori",
+        "choices": {
+          "career": "Kariyer",
+          "finance": "Finans",
+          "casino": "Kumarhane",
+          "crime": "Suç",
+          "progress": "İlerleme"
+        }
+      }
+    }
+  },
+  "season": {
+    "name": "sezon",
+    "description": "Sezon kartı"
+  },
+  "leaderboard": {
+    "name": "sıralama",
+    "description": "Sunucu ve global sıralamalar",
+    "options": {
+      "board": {
+        "name": "tür",
+        "description": "Hangi sıralama",
+        "choices": {
+          "networth": "Net servet",
+          "wallet": "Cüzdan",
+          "level": "Seviye",
+          "weekly": "Bu hafta kazanılan",
+          "streak": "Günlük seri",
+          "season": "Sezon XP",
+          "achievements": "Başarımlar",
+          "casino": "Kumarhane kârı",
+          "portfolio": "Hisse portföyü"
+        }
+      },
+      "scope": {
+        "name": "kapsam",
+        "description": "Bu sunucu ya da herkes",
+        "choices": {
+          "server": "Sunucu",
+          "global": "Global"
+        }
+      }
+    }
+  }
+}

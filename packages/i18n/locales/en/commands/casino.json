@@ -1,0 +1,207 @@
+{
+  "casino": {
+    "name": "casino",
+    "description": "Casino games with provably fair results",
+    "sub": {
+      "lobby": {
+        "name": "lobby",
+        "description": "All games, odds and the jackpot"
+      },
+      "coinflip": {
+        "name": "coinflip",
+        "description": "Heads or tails — pays ×1.96",
+        "options": {
+          "bet": {
+            "name": "bet",
+            "description": "Your stake (e.g. 500, 1.5k, half, all)"
+          },
+          "side": {
+            "name": "side",
+            "description": "Heads or tails",
+            "choices": {
+              "heads": "Heads",
+              "tails": "Tails"
+            }
+          }
+        }
+      },
+      "dice": {
+        "name": "dice",
+        "description": "Roll under (or over) your chosen chance",
+        "options": {
+          "bet": {
+            "name": "bet",
+            "description": "Your stake (e.g. 500, 1.5k, half, all)"
+          },
+          "chance": {
+            "name": "chance",
+            "description": "Win chance in % (2–95, default 50)"
+          },
+          "direction": {
+            "name": "direction",
+            "description": "Roll under or over",
+            "choices": {
+              "under": "Under",
+              "over": "Over"
+            }
+          }
+        }
+      },
+      "slots": {
+        "name": "slots",
+        "description": "Spin the slot machine (progressive jackpot)",
+        "options": {
+          "bet": {
+            "name": "bet",
+            "description": "Your stake (e.g. 500, 1.5k, half, all)"
+          }
+        }
+      },
+      "roulette": {
+        "name": "roulette",
+        "description": "European roulette",
+        "options": {
+          "bet": {
+            "name": "bet",
+            "description": "Your stake (e.g. 500, 1.5k, half, all)"
+          },
+          "on": {
+            "name": "on",
+            "description": "What to bet on",
+            "choices": {
+              "red": "Red ×2",
+              "black": "Black ×2",
+              "odd": "Odd ×2",
+              "even": "Even ×2",
+              "low": "1–18 ×2",
+              "high": "19–36 ×2",
+              "dozen1": "1st dozen ×3",
+              "dozen2": "2nd dozen ×3",
+              "dozen3": "3rd dozen ×3",
+              "number": "Single number ×36"
+            }
+          },
+          "number": {
+            "name": "number",
+            "description": "Number for a single-number bet (0–36)"
+          }
+        }
+      },
+      "wheel": {
+        "name": "wheel",
+        "description": "Spin the wheel of fortune",
+        "options": {
+          "bet": {
+            "name": "bet",
+            "description": "Your stake (e.g. 500, 1.5k, half, all)"
+          }
+        }
+      },
+      "blackjack": {
+        "name": "blackjack",
+        "description": "Play a hand of blackjack",
+        "options": {
+          "bet": {
+            "name": "bet",
+            "description": "Your stake (e.g. 500, 1.5k, half, all)"
+          }
+        }
+      },
+      "mines": {
+        "name": "mines",
+        "description": "Find diamonds, avoid the mines",
+        "options": {
+          "bet": {
+            "name": "bet",
+            "description": "Your stake (e.g. 500, 1.5k, half, all)"
+          },
+          "mines": {
+            "name": "mines",
+            "description": "Number of mines (1–20, default 3)"
+          }
+        }
+      },
+      "highlow": {
+        "name": "highlow",
+        "description": "Guess higher or lower",
+        "options": {
+          "bet": {
+            "name": "bet",
+            "description": "Your stake (e.g. 500, 1.5k, half, all)"
+          }
+        }
+      },
+      "crash": {
+        "name": "crash",
+        "description": "Cash out before the rocket crashes",
+        "options": {
+          "bet": {
+            "name": "bet",
+            "description": "Your stake (e.g. 500, 1.5k, half, all)"
+          },
+          "auto": {
+            "name": "auto",
+            "description": "Automatic cash out multiplier (e.g. 2)"
+          }
+        }
+      },
+      "race": {
+        "name": "race",
+        "description": "Open a horse race in this channel"
+      },
+      "duel": {
+        "name": "duel",
+        "description": "Challenge a player to a duel",
+        "options": {
+          "user": {
+            "name": "user",
+            "description": "Your opponent"
+          },
+          "bet": {
+            "name": "bet",
+            "description": "Your stake (e.g. 500, 1.5k, half, all)"
+          },
+          "game": {
+            "name": "game",
+            "description": "Duel game (default coin flip)",
+            "choices": {
+              "coinflip": "Coin flip",
+              "dice": "Dice"
+            }
+          }
+        }
+      },
+      "limits": {
+        "name": "limits",
+        "description": "Loss limits and casino breaks"
+      },
+      "stats": {
+        "name": "stats",
+        "description": "Your casino statistics"
+      }
+    }
+  },
+  "lottery": {
+    "name": "lottery",
+    "description": "Weekly lottery"
+  },
+  "scratch": {
+    "name": "scratch",
+    "description": "Scratch cards",
+    "options": {
+      "card": {
+        "name": "card",
+        "description": "Card type (default bronze)",
+        "choices": {
+          "bronze": "Bronze",
+          "silver": "Silver",
+          "gold": "Gold"
+        }
+      }
+    }
+  },
+  "fair": {
+    "name": "fair",
+    "description": "Provably fair seeds and verification"
+  }
+}

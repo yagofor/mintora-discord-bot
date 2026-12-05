@@ -1,0 +1,362 @@
+{
+  "titles": {
+    "apprentice": "Aprendiz",
+    "entrepreneur": "Empreendedor",
+    "magnate": "Magnata",
+    "legend": "Lenda",
+    "immortal": "Imortal",
+    "hustler": "Batalhador",
+    "investor": "Investidor",
+    "gambler": "Apostador VIP",
+    "tycoon": "Empresário",
+    "mogul": "Potentado",
+    "season_champion": "Campeão da temporada",
+    "season_finalist": "Finalista da temporada",
+    "season_veteran": "Veterano da temporada",
+    "season_legend": "Lenda da temporada"
+  },
+  "prestige": {
+    "not_ready": "O prestígio é liberado no nível {{level}}.",
+    "max": "Você chegou ao prestígio máximo."
+  },
+  "level": {
+    "title": "Seu nível",
+    "title_of": "Nível de {{user}}",
+    "max_reached": "Nível máximo alcançado — hora do prestígio!",
+    "total_xp": "XP total",
+    "prestige": "Prestígio",
+    "next_unlocks": "Vem aí",
+    "next_crate": "Uma caixa espera por você no nível {{level}}.",
+    "roadmap": "Mapa de recompensas",
+    "roadmap_subtitle": "O que cada nível libera",
+    "roadmap_hint": "Todo nível paga moedas, a cada 5 níveis vem uma caixa e os marcos dão títulos.",
+    "prestige_button": "Prestígio",
+    "prestige_title": "Prestígio {{next}}?",
+    "prestige_body": "Você volta ao nível 1, mas mantém seu dinheiro, itens e desbloqueios, e ganha um bônus permanente de **+{{bonus}}** em XP e trabalho. Isso não pode ser desfeito.",
+    "prestige_confirm": "Fazer prestígio agora"
+  },
+  "quests": {
+    "title": "Missões",
+    "subtitle": "Complete missões para ganhar moedas, XP e XP da temporada",
+    "daily": "Missões diárias",
+    "weekly": "Missão semanal",
+    "resets": "novas {{when}}",
+    "older": "{{count}} missão(ões) concluída(s) de períodos anteriores aguardam resgate.",
+    "claim_all": "Resgatar recompensas",
+    "claim_count": "Resgatar {{count}} recompensa(s)",
+    "reroll_placeholder": "Trocar uma missão (1 grátis por período)…",
+    "reroll_hint": "Uma troca grátis por dia e por semana",
+    "claimed_title": "{{count}} recompensa(s) de missão resgatada(s)!",
+    "nothing_to_claim": "Você não tem missões concluídas para resgatar.",
+    "not_found": "Essa missão não está mais ativa.",
+    "already_done": "Essa missão já foi concluída.",
+    "reroll_used": "Você já usou a troca grátis deste período.",
+    "no_alternative": "Não há outra missão disponível agora.",
+    "names": {
+      "shifts": "Trabalhe {{target}} turnos",
+      "perfect_shifts": "Termine {{target}} turno(s) com nota perfeita",
+      "earn_work": "Ganhe {{target}} trabalhando",
+      "earn": "Ganhe {{target}} trabalhando",
+      "explore": "Viva {{target}} aventura(s)",
+      "sell": "Venda {{target}} itens no mercado",
+      "market": "Ganhe {{target}} no mercado",
+      "craft": "Fabrique {{target}} itens",
+      "contracts": "Entregue {{target}} mercadorias em contratos da cidade",
+      "casino": "Jogue {{target}} rodadas no cassino",
+      "trade": "Faça {{target}} operação(ões) na bolsa",
+      "eat": "Faça {{target}} refeição(ões)",
+      "crime": "Cometa {{target}} crime(s) com sucesso",
+      "save": "Deposite {{target}} no banco",
+      "daily": "Resgate sua recompensa diária {{target}} vezes"
+    }
+  },
+  "achievements": {
+    "title": "Conquistas",
+    "subtitle": "{{unlocked}} / {{total}} níveis desbloqueados",
+    "hint": "As recompensas são pagas automaticamente. O último nível de cada conquista dá o emblema dela.",
+    "completed": "concluída",
+    "categories": {
+      "career": "Carreira",
+      "finance": "Finanças",
+      "casino": "Cassino",
+      "crime": "Crime",
+      "progress": "Progresso"
+    },
+    "worker": {
+      "name": "Trabalhador incansável",
+      "desc": "Complete turnos de trabalho"
+    },
+    "perfectionist": {
+      "name": "Perfeccionista",
+      "desc": "Termine turnos com nota perfeita"
+    },
+    "breadwinner": {
+      "name": "Arrimo de família",
+      "desc": "Ganhe dinheiro trabalhando"
+    },
+    "artisan": {
+      "name": "Artesão",
+      "desc": "Fabrique itens"
+    },
+    "explorer": {
+      "name": "Explorador",
+      "desc": "Viva aventuras"
+    },
+    "contractor": {
+      "name": "Fornecedor",
+      "desc": "Entregue mercadorias em contratos da cidade"
+    },
+    "foodie": {
+      "name": "Bom de garfo",
+      "desc": "Coma"
+    },
+    "goldsmith": {
+      "name": "Ourives",
+      "desc": "Refine barras de ouro"
+    },
+    "merchant": {
+      "name": "Mercador",
+      "desc": "Ganhe dinheiro no mercado da cidade"
+    },
+    "investor": {
+      "name": "Investidor",
+      "desc": "Negocie ações"
+    },
+    "shareholder": {
+      "name": "Acionista",
+      "desc": "Receba dividendos"
+    },
+    "banker": {
+      "name": "Banqueiro",
+      "desc": "Ganhe juros no banco"
+    },
+    "saver": {
+      "name": "Poupador",
+      "desc": "Abra depósitos a prazo"
+    },
+    "creditworthy": {
+      "name": "Bom pagador",
+      "desc": "Pague empréstimos em dia"
+    },
+    "taxpayer": {
+      "name": "Contribuinte",
+      "desc": "Pague impostos"
+    },
+    "generous": {
+      "name": "Generoso",
+      "desc": "Envie dinheiro para outros jogadores"
+    },
+    "gambler": {
+      "name": "Apostador",
+      "desc": "Jogue rodadas no cassino"
+    },
+    "lucky": {
+      "name": "Sortudo",
+      "desc": "Vença rodadas no cassino"
+    },
+    "high_roller": {
+      "name": "Apostador VIP",
+      "desc": "Maior prêmio único no cassino"
+    },
+    "duelist": {
+      "name": "Duelista",
+      "desc": "Vença duelos"
+    },
+    "jockey": {
+      "name": "Jóquei",
+      "desc": "Ganhe apostas em corridas de cavalos"
+    },
+    "ticket_holder": {
+      "name": "Bilhete na mão",
+      "desc": "Compre bilhetes de loteria"
+    },
+    "jackpot": {
+      "name": "Jackpot!",
+      "desc": "Ganhe a loteria semanal"
+    },
+    "criminal": {
+      "name": "Criminoso",
+      "desc": "Cometa crimes com sucesso"
+    },
+    "robber": {
+      "name": "Ladrão",
+      "desc": "Roube outros jogadores"
+    },
+    "mastermind": {
+      "name": "Cérebro",
+      "desc": "Faça assaltos com sucesso"
+    },
+    "survivor": {
+      "name": "Sobrevivente",
+      "desc": "Seja roubado (e siga em frente)"
+    },
+    "dedicated": {
+      "name": "Dedicado",
+      "desc": "Resgate recompensas diárias"
+    },
+    "streaker": {
+      "name": "Pegando fogo",
+      "desc": "Alcance uma sequência diária"
+    },
+    "climber": {
+      "name": "Alpinista",
+      "desc": "Alcance níveis"
+    },
+    "reborn": {
+      "name": "Renascido",
+      "desc": "Faça prestígio"
+    },
+    "collector": {
+      "name": "Colecionador",
+      "desc": "Use itens"
+    },
+    "season_pass": {
+      "name": "Frequentador da temporada",
+      "desc": "Resgate níveis do passe da temporada"
+    }
+  },
+  "badges": {
+    "worker": "Trabalhador incansável",
+    "perfectionist": "Perfeccionista",
+    "breadwinner": "Arrimo de família",
+    "artisan": "Artesão",
+    "explorer": "Explorador",
+    "contractor": "Fornecedor",
+    "foodie": "Bom de garfo",
+    "goldsmith": "Ourives",
+    "merchant": "Mercador",
+    "investor": "Investidor",
+    "shareholder": "Acionista",
+    "banker": "Banqueiro",
+    "saver": "Poupador",
+    "creditworthy": "Bom pagador",
+    "taxpayer": "Contribuinte",
+    "generous": "Generoso",
+    "gambler": "Apostador",
+    "lucky": "Sortudo",
+    "high_roller": "Apostador VIP",
+    "duelist": "Duelista",
+    "jockey": "Jóquei",
+    "ticket_holder": "Bilhete na mão",
+    "jackpot": "Jackpot!",
+    "criminal": "Criminoso",
+    "robber": "Ladrão",
+    "mastermind": "Cérebro",
+    "survivor": "Sobrevivente",
+    "dedicated": "Dedicado",
+    "streaker": "Pegando fogo",
+    "climber": "Alpinista",
+    "reborn": "Renascido",
+    "collector": "Colecionador",
+    "season_pass": "Frequentador da temporada",
+    "season": "Lenda da temporada",
+    "statue": "Estátua Mint",
+    "genesis": "Troféu Gênese",
+    "founder": "Coroa do fundador"
+  },
+  "unlocks": {
+    "explore": "Aventuras (/explore)",
+    "pay": "Enviar dinheiro (/pay)",
+    "craft": "Fabricação",
+    "market": "Mercado da cidade",
+    "contracts": "Contratos da cidade",
+    "stocks": "Bolsa de valores",
+    "gold": "Comércio de ouro",
+    "monthly": "Recompensa mensal",
+    "lottery": "Loteria semanal",
+    "auction": "Casa de leilões",
+    "trade": "Trocas entre jogadores",
+    "pets": "Mascotes",
+    "loans": "Empréstimos bancários",
+    "insurance": "Seguros",
+    "crime": "Crime",
+    "rob": "Roubar jogadores",
+    "title_apprentice": "Título: Aprendiz",
+    "business": "Negócios",
+    "deposits": "Depósitos a prazo",
+    "property": "Imóveis",
+    "vip1": "VIP I do cassino",
+    "business_slot": "+1 espaço de negócio",
+    "title_entrepreneur": "Título: Empreendedor",
+    "heist": "Assaltos",
+    "advanced_jobs": "Carreiras avançadas",
+    "limitOrders": "Ordens limitadas e stop",
+    "vip2": "VIP II do cassino",
+    "title_magnate": "Título: Magnata",
+    "island": "Ilhas particulares",
+    "title_legend": "Título: Lenda",
+    "prestige": "Prestígio",
+    "title_immortal": "Título: Imortal"
+  },
+  "notices": {
+    "title": "Progresso",
+    "achievement": "Conquista desbloqueada: **{{name}}**",
+    "badge": "Novo emblema: {{badge}}",
+    "quest": "Missão concluída: **{{quest}}**",
+    "level_up": "Nível {{level}} alcançado!"
+  },
+  "season": {
+    "title": "Temporada {{number}} · {{theme}}",
+    "ends": "Termina {{when}}",
+    "tier": "Nível {{tier}} / {{max}}",
+    "maxed": "Todos os níveis alcançados!",
+    "pass": "Passe",
+    "premium": "Premium",
+    "free": "Grátis",
+    "season_xp": "XP da temporada",
+    "next_tiers": "Próximos níveis (grátis ┃ premium)",
+    "hint": "Todo XP que você ganha também conta como XP da temporada. As missões dão bônus grandes.",
+    "claim_count": "Resgatar {{count}}",
+    "buy": "Premium · {{price}}",
+    "all_tiers": "Todos os níveis",
+    "top": "Top 10 da temporada",
+    "columns": "Grátis ┃ Premium · ✅ resgatado · 🎁 pronto · 🔒 só premium",
+    "prizes_hint": "Os 25 melhores ganham prêmios no fim da temporada; o nº 1 vira Campeão da temporada.",
+    "claimed": "{{count}} recompensa(s) resgatada(s)!",
+    "bought": "Passe premium liberado por {{price}}.",
+    "confirm_title": "Liberar o passe premium?",
+    "confirm_body": "Por **{{price}}** você libera a trilha premium desta temporada, incluindo os níveis que já alcançou. Metade do preço é destruída e a outra metade vai para o Tesouro.",
+    "already_premium": "Você já tem o passe premium.",
+    "nothing_to_claim": "Ainda não há nada para resgatar.",
+    "prize_title": "A temporada {{season}} acabou!",
+    "prize": "Você terminou em **#{{rank}}** e ganhou **{{amount}}**. Uma nova temporada começou!",
+    "themes": {
+      "genesis": "Gênese",
+      "gold_rush": "Corrida do ouro",
+      "neon_city": "Cidade neon",
+      "frontier": "Fronteira",
+      "deep_sea": "Mar profundo",
+      "skyline": "Arranha-céus",
+      "harvest": "Colheita"
+    }
+  },
+  "leaderboard": {
+    "boards": {
+      "networth": "Patrimônio",
+      "wallet": "Carteira",
+      "level": "Nível",
+      "weekly": "Ganhos da semana",
+      "streak": "Sequência diária",
+      "season": "XP da temporada",
+      "achievements": "Conquistas",
+      "casino": "Lucro no cassino",
+      "portfolio": "Carteira de ações"
+    },
+    "server": "Ranking do servidor · {{server}}",
+    "global": "Ranking global",
+    "you": "Você está em **#{{rank}}** · {{value}}",
+    "unranked": "Você ainda não aparece neste ranking.",
+    "updated": "atualizado {{when}}",
+    "server_hint": "Jogadores que usaram o bot neste servidor",
+    "privacy": "esconda-se em /settings",
+    "choose": "Escolha um ranking…",
+    "empty": "Ninguém aqui ainda."
+  },
+  "reminders": {
+    "daily_title": "Sua recompensa diária está pronta",
+    "daily": "Resgate com /daily para manter sua sequência.",
+    "energy_title": "Sua energia está cheia",
+    "energy": "Hora de outro turno — /work.",
+    "footer": "Você pode desligar os lembretes em /settings."
+  }
+}

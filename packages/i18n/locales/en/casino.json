@@ -1,0 +1,248 @@
+{
+  "games": {
+    "coinflip": "Coin flip",
+    "dice": "Dice",
+    "slots": "Slots",
+    "roulette": "Roulette",
+    "wheel": "Wheel of fortune",
+    "scratch": "Scratch card",
+    "blackjack": "Blackjack",
+    "mines": "Mines",
+    "highlow": "Higher or lower",
+    "crash": "Crash",
+    "race": "Horse race",
+    "duel": "Duel",
+    "lottery": "Lottery"
+  },
+  "jackpot": "Jackpot",
+  "bankroll": "House bankroll",
+  "max_win": "Max win",
+  "again": "Again · {{bet}}",
+  "cashout": "Cash out {{amount}}",
+  "expired_note": "This game timed out and was settled automatically.",
+  "result": {
+    "won": "You won {{amount}}!",
+    "lost": "You lost {{amount}}",
+    "push": "Push — stake returned",
+    "bet": "Bet",
+    "payout": "Payout"
+  },
+  "lobby": {
+    "title": "{{bot}} Casino",
+    "subtitle": "Provably fair games · every RTP is public",
+    "up_to": "up to {{max}}",
+    "hint": "Play with /casino <game> <bet>. Bets accept 1.5k, half, all or 10%. Set personal limits any time.",
+    "desc": {
+      "coinflip": "Heads or tails, double or nothing.",
+      "dice": "Pick your win chance (2–95%) — lower chance, bigger payout.",
+      "slots": "Three reels, eight symbols. 💎💎💎 also wins the progressive jackpot.",
+      "roulette": "European wheel with a single zero.",
+      "wheel": "Spin for a multiplier between 0× and 10×.",
+      "blackjack": "Beat the dealer to 21. Blackjack pays 3:2, double on two cards.",
+      "mines": "Find diamonds on a 5×5 grid, cash out before you hit a mine.",
+      "highlow": "Guess whether the next card is higher or lower. Ties lose.",
+      "crash": "The multiplier climbs until it crashes — cash out in time.",
+      "race": "Bet on six horses with fixed odds; everyone in the channel can join.",
+      "duel": "Challenge a player: winner takes the pot (3% rake).",
+      "lottery": "One winner takes the weekly pot — /lottery."
+    }
+  },
+  "coinflip": {
+    "heads": "Heads",
+    "tails": "Tails",
+    "picked": "You picked **{{side}}**."
+  },
+  "dice": {
+    "target_under": "Needed **under {{value}}** · chance {{chance}} · pays {{multiplier}}",
+    "target_over": "Needed **over {{value}}** · chance {{chance}} · pays {{multiplier}}"
+  },
+  "slots": {
+    "jackpot_won": "JACKPOT! You won {{amount}}"
+  },
+  "roulette": {
+    "your_bet": "Your bet: **{{bet}}**",
+    "number_required": "Pick a number (0–36) for a straight bet.",
+    "bets": {
+      "red": "Red",
+      "black": "Black",
+      "odd": "Odd",
+      "even": "Even",
+      "low": "1–18",
+      "high": "19–36",
+      "dozen1": "1st dozen",
+      "dozen2": "2nd dozen",
+      "dozen3": "3rd dozen",
+      "number": "Single number"
+    }
+  },
+  "scratch": {
+    "title": "{{tier}} scratch card",
+    "subtitle": "Tap the fields to scratch — three matching symbols win!",
+    "won": "🎉 You won {{amount}}!",
+    "lost": "No luck this time.",
+    "another": "Another · {{price}}",
+    "tiers": {
+      "bronze": "Bronze",
+      "silver": "Silver",
+      "gold": "Gold"
+    }
+  },
+  "blackjack": {
+    "subtitle": "Bet {{bet}}",
+    "dealer": "Dealer",
+    "you": "You",
+    "soft": "soft",
+    "hit": "Hit",
+    "stand": "Stand",
+    "double": "Double (+{{bet}})",
+    "rules": "Dealer stands on soft 17 · Blackjack pays 3:2 · Abandoned hands stand automatically",
+    "outcomes": {
+      "blackjack": "Blackjack! 🃏",
+      "win": "You win!",
+      "lose": "Dealer wins",
+      "push": "Push",
+      "bust": "Bust!"
+    }
+  },
+  "mines": {
+    "subtitle": "{{mines}} mines · bet {{bet}}",
+    "status": "Current {{current}} · next diamond {{next}} · {{safe}} safe fields left",
+    "boom": "💥 You hit a mine!",
+    "cashed": "You cashed out at **{{multiplier}}**."
+  },
+  "highlow": {
+    "subtitle": "Bet {{bet}} · multiplier {{multiplier}}",
+    "rules": "Ace is low, King is high. Equal cards lose.",
+    "higher": "Higher {{multiplier}} · {{chance}}",
+    "lower": "Lower {{multiplier}} · {{chance}}",
+    "wrong": "Wrong guess!",
+    "cashed": "You cashed out at **{{multiplier}}**."
+  },
+  "crash": {
+    "subtitle": "Bet {{bet}}",
+    "auto": "Auto cash out at {{at}}",
+    "hint": "The curve can crash at any moment — press cash out before it does.",
+    "crashed": "The rocket crashed at **{{at}}**.",
+    "cashed": "You bailed out at **{{at}}** — it crashed at {{crash}}."
+  },
+  "race": {
+    "title": "Horse race",
+    "subtitle": "Betting closes {{when}}",
+    "running": "And they're off!",
+    "finished": "Race finished",
+    "form": "form {{form}}",
+    "pool": "{{total}} staked · 👥 {{bettors}}",
+    "hint": "Tap a horse to bet. Fixed odds: stronger form wins more often but pays less",
+    "start": "Start now",
+    "bet_title": "Bet on horse #{{horse}}",
+    "bet_placed": "You bet {{amount}} on horse #{{horse}} at ×{{odds}}.",
+    "winner": "Winner: **{{horse}}** at {{odds}}",
+    "no_winners": "Nobody backed the winner this time.",
+    "seed": "Seed (verify the result): `{{seed}}`",
+    "already_running": "A race is already open in this channel.",
+    "closed": "Betting for this race has closed.",
+    "max_bets": "You can place at most {{max}} bets per race.",
+    "horse_full": "The house can't take more bets on this horse.",
+    "no_bets": "Nobody has placed a bet yet.",
+    "not_yet": "Betting is still open."
+  },
+  "duel": {
+    "title": "Duel challenge",
+    "expires": "Expires {{when}}",
+    "challenge": "{{a}} challenges {{b}} to a **{{game}}** duel for **{{amount}}**!",
+    "terms": "Winner takes {{prize}}",
+    "accept": "Accept",
+    "decline": "Decline",
+    "finished": "Duel finished",
+    "rolls": "🎲 {{a}} rolled **{{ra}}** · {{b}} rolled **{{rb}}**",
+    "flip": "🪙 The coin shows **{{side}}** (heads = {{a}})",
+    "prize": "Prize {{amount}} · house rake {{rake}}",
+    "declined": "Duel declined",
+    "cancelled": "Duel withdrawn",
+    "refunded": "{{user}} got the {{amount}} stake back."
+  },
+  "limits": {
+    "title": "Responsible gaming",
+    "subtitle": "Your limits, your rules",
+    "bets": "Bet range",
+    "loss_today": "Net loss today",
+    "no_limit": "no daily limit",
+    "pending": "Change pending: {{value}} {{when}}",
+    "break": "Break",
+    "no_break": "not taking a break",
+    "break_until": "casino locked until {{when}}",
+    "hint": "Lowering a limit applies at once; raising or removing it takes 24 hours. Breaks can't be shortened.",
+    "set": "Set loss limit",
+    "remove": "Remove limit",
+    "modal_label": "Maximum net loss per day",
+    "break_choose": "Take a break from the casino…",
+    "break_days": "{{days}} day(s)",
+    "break_confirm_title": "Lock the casino for {{days}} day(s)?",
+    "break_confirm": "During a break you can't play any casino game, scratch cards or the lottery. A break can't be cancelled or shortened.",
+    "break_confirm_button": "Lock for {{days}} day(s)",
+    "saved": "Your daily loss limit has been updated.",
+    "removed": "Your daily loss limit was removed.",
+    "cooling_off": "Raising or removing a limit takes effect {{when}} (24 h cooling-off)."
+  },
+  "stats": {
+    "title": "Casino stats",
+    "subtitle": "Your last {{days}} days",
+    "line": "{{wins}} wins · return {{rtp}}",
+    "empty": "You haven't played yet.",
+    "total": "Total"
+  },
+  "lottery": {
+    "title": "Weekly lottery",
+    "draw": "Draw {{date}} · {{when}}",
+    "ticket": "Ticket",
+    "sold": "{{count}} sold",
+    "yours": "Your tickets",
+    "chance": "{{pct}} chance",
+    "split": "Every ticket: 70% into the pot, 20% to the treasury, 10% burned. No winner → the pot rolls over.",
+    "last": "Last draws",
+    "no_draws": "No draws yet.",
+    "rolled_over": "no tickets — rolled over",
+    "buy": "{{count}}× · {{price}}",
+    "custom": "Other amount",
+    "count_label": "Number of tickets",
+    "bought": "You bought {{count}} ticket(s) for {{total}} — you now hold {{owned}}.",
+    "closed": "This draw is closed. Try again in a moment.",
+    "max": "You can hold at most {{max}} tickets per draw (you have {{owned}}).",
+    "notify_title": "You won the lottery!",
+    "notify": "Your ticket was drawn — **{{amount}}** has been added to your wallet.",
+    "notify_odds": "You held {{tickets}} of {{total}} tickets."
+  },
+  "fair": {
+    "title": "Provably fair",
+    "subtitle": "Check that no round was ever rigged",
+    "server_hash": "Server seed (SHA-256 hash)",
+    "server_seed": "Server seed",
+    "client_seed": "Client seed",
+    "nonce": "Next nonce",
+    "previous": "Previous pair (revealed)",
+    "rounds": "{{count}} rounds",
+    "no_previous": "Rotate your seed pair to reveal the current server seed and verify its rounds.",
+    "formula": "Each round's numbers = HMAC-SHA256(server seed, \"client:nonce:cursor\"), 4 bytes per float.",
+    "rotate": "New seed pair",
+    "set_client": "Set client seed",
+    "verify": "Verify a round",
+    "game": "Game",
+    "rotated": "New seed pair active — the previous server seed is now revealed.",
+    "invalid_client": "Use 1–32 letters, digits, - or _.",
+    "verified_title": "{{game}} · nonce {{nonce}}",
+    "hash_ok": "The server seed matches the hash you were shown.",
+    "hash_mismatch": "This server seed does not match your previous hash.",
+    "hash_of": "SHA-256 of this seed: `{{hash}}`",
+    "mines_order": "Cell order (0–24, mines are the first N): {{order}}"
+  },
+  "errors": {
+    "max_bet": "Your maximum bet is {{max}} (VIP limits grow with your level).",
+    "excluded": "You're on a casino break until {{until}}.",
+    "loss_limit": "That would exceed your daily loss limit of {{limit}} ({{left}} left today).",
+    "bankroll": "The house can't cover that bet right now — the maximum is {{max}}.",
+    "already_playing": "You already have a game of this kind open.",
+    "cannot_double": "You can only double on your first two cards.",
+    "reveal_first": "Make at least one move before cashing out.",
+    "impossible_guess": "That guess can never win."
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "titles": {
+    "apprentice": "Çırak",
+    "entrepreneur": "Girişimci",
+    "magnate": "Kodaman",
+    "legend": "Efsane",
+    "immortal": "Ölümsüz",
+    "hustler": "Koşturmacı",
+    "investor": "Yatırımcı",
+    "gambler": "Büyük Oyuncu",
+    "tycoon": "Patron",
+    "mogul": "Baron",
+    "season_champion": "Sezon Şampiyonu",
+    "season_finalist": "Sezon Finalisti",
+    "season_veteran": "Sezon Gazisi",
+    "season_legend": "Sezon Efsanesi"
+  },
+  "prestige": {
+    "not_ready": "Prestij {{level}}. seviyede açılır.",
+    "max": "En yüksek prestije ulaştın."
+  },
+  "level": {
+    "title": "Seviyen",
+    "title_of": "{{user}} kullanıcısının seviyesi",
+    "max_reached": "En yüksek seviyeye ulaştın — prestij zamanı!",
+    "total_xp": "Toplam XP",
+    "prestige": "Prestij",
+    "next_unlocks": "Sıradakiler",
+    "next_crate": "{{level}}. seviyede seni bir kasa bekliyor.",
+    "roadmap": "Ödül yol haritası",
+    "roadmap_subtitle": "Her seviyenin açtıkları",
+    "roadmap_hint": "Her seviye para ödülü, her 5 seviye bir kasa verir; kilometre taşları unvan ekler.",
+    "prestige_button": "Prestij",
+    "prestige_title": "Prestij {{next}} yapılsın mı?",
+    "prestige_body": "Seviye 1’e dönersin ama paranı, eşyalarını ve açtığın özellikleri korursun; kalıcı **+{{bonus}}** XP ve iş bonusu kazanırsın. Bu işlem geri alınamaz.",
+    "prestige_confirm": "Şimdi prestij yap"
+  },
+  "quests": {
+    "title": "Görevler",
+    "subtitle": "Görevleri bitir; para, XP ve sezon XP’si kazan",
+    "daily": "Günlük görevler",
+    "weekly": "Haftalık görev",
+    "resets": "yenileri {{when}}",
+    "older": "Önceki dönemlerden alınmayı bekleyen {{count}} tamamlanmış görev var.",
+    "claim_all": "Ödülleri al",
+    "claim_count": "{{count}} ödülü al",
+    "reroll_placeholder": "Bir görevi değiştir (dönem başına 1 ücretsiz)…",
+    "reroll_hint": "Günde ve haftada bir ücretsiz değiştirme",
+    "claimed_title": "{{count}} görev ödülü alındı!",
+    "nothing_to_claim": "Alınacak tamamlanmış görevin yok.",
+    "not_found": "Bu görev artık aktif değil.",
+    "already_done": "Bu görev zaten tamamlandı.",
+    "reroll_used": "Bu dönemin ücretsiz değiştirme hakkını kullandın.",
+    "no_alternative": "Şu an başka uygun görev yok.",
+    "names": {
+      "shifts": "{{target}} vardiya çalış",
+      "perfect_shifts": "{{target}} vardiyayı kusursuz bitir",
+      "earn_work": "İşte {{target}} kazan",
+      "earn": "İşte {{target}} kazan",
+      "explore": "{{target}} maceraya çık",
+      "sell": "Pazarda {{target}} ürün sat",
+      "market": "Pazarda {{target}} kazan",
+      "craft": "{{target}} eşya üret",
+      "contracts": "Şehir ihalelerine {{target}} mal teslim et",
+      "casino": "{{target}} kumarhane turu oyna",
+      "trade": "{{target}} hisse işlemi yap",
+      "eat": "{{target}} öğün ye",
+      "crime": "{{target}} başarılı suç işle",
+      "save": "Bankaya {{target}} yatır",
+      "daily": "Günlük ödülünü {{target}} kez al"
+    }
+  },
+  "achievements": {
+    "title": "Başarımlar",
+    "subtitle": "{{total}} kademeden {{unlocked}} tanesi açıldı",
+    "hint": "Ödüller otomatik ödenir. Her başarımın son kademesi rozetini verir.",
+    "completed": "tamamlandı",
+    "categories": {
+      "career": "Kariyer",
+      "finance": "Finans",
+      "casino": "Kumarhane",
+      "crime": "Suç",
+      "progress": "İlerleme"
+    },
+    "worker": {
+      "name": "Çalışkan",
+      "desc": "Vardiya tamamla"
+    },
+    "perfectionist": {
+      "name": "Mükemmeliyetçi",
+      "desc": "Vardiyaları kusursuz skorla bitir"
+    },
+    "breadwinner": {
+      "name": "Ekmek Parası",
+      "desc": "İşte para kazan"
+    },
+    "artisan": {
+      "name": "Zanaatkâr",
+      "desc": "Eşya üret"
+    },
+    "explorer": {
+      "name": "Kâşif",
+      "desc": "Maceralara çık"
+    },
+    "contractor": {
+      "name": "Müteahhit",
+      "desc": "Şehir ihalelerine mal teslim et"
+    },
+    "foodie": {
+      "name": "Gurme",
+      "desc": "Yemek ye"
+    },
+    "goldsmith": {
+      "name": "Kuyumcu",
+      "desc": "Altın külçe erit"
+    },
+    "merchant": {
+      "name": "Tüccar",
+      "desc": "Şehir pazarında para kazan"
+    },
+    "investor": {
+      "name": "Yatırımcı",
+      "desc": "Hisse al-sat yap"
+    },
+    "shareholder": {
+      "name": "Hissedar",
+      "desc": "Temettü topla"
+    },
+    "banker": {
+      "name": "Bankacı",
+      "desc": "Bankada faiz kazan"
+    },
+    "saver": {
+      "name": "Tasarruf Sahibi",
+      "desc": "Vadeli mevduat aç"
+    },
+    "creditworthy": {
+      "name": "Güvenilir",
+      "desc": "Kredileri zamanında öde"
+    },
+    "taxpayer": {
+      "name": "Vergi Mükellefi",
+      "desc": "Vergi öde"
+    },
+    "generous": {
+      "name": "Cömert",
+      "desc": "Diğer oyunculara para gönder"
+    },
+    "gambler": {
+      "name": "Kumarbaz",
+      "desc": "Kumarhane turu oyna"
+    },
+    "lucky": {
+      "name": "Şanslı",
+      "desc": "Kumarhane turu kazan"
+    },
+    "high_roller": {
+      "name": "Büyük Oyuncu",
+      "desc": "Tek seferdeki en büyük kumar kazancı"
+    },
+    "duelist": {
+      "name": "Düellocu",
+      "desc": "Düello kazan"
+    },
+    "jockey": {
+      "name": "Jokey",
+      "desc": "At yarışı bahsi kazan"
+    },
+    "ticket_holder": {
+      "name": "Bilet Sahibi",
+      "desc": "Piyango bileti al"
+    },
+    "jackpot": {
+      "name": "Büyük İkramiye!",
+      "desc": "Haftalık piyangoyu kazan"
+    },
+    "criminal": {
+      "name": "Suçlu",
+      "desc": "Başarılı suç işle"
+    },
+    "robber": {
+      "name": "Soyguncu",
+      "desc": "Diğer oyuncuları soy"
+    },
+    "mastermind": {
+      "name": "Beyin",
+      "desc": "Başarılı soygun planla"
+    },
+    "survivor": {
+      "name": "Hayatta Kalan",
+      "desc": "Soyul (ve devam et)"
+    },
+    "dedicated": {
+      "name": "Sadık",
+      "desc": "Günlük ödül al"
+    },
+    "streaker": {
+      "name": "Alev Alev",
+      "desc": "Günlük seri yakala"
+    },
+    "climber": {
+      "name": "Tırmanıcı",
+      "desc": "Seviyelere ulaş"
+    },
+    "reborn": {
+      "name": "Yeniden Doğuş",
+      "desc": "Prestij yap"
+    },
+    "collector": {
+      "name": "Koleksiyoncu",
+      "desc": "Eşya kullan"
+    },
+    "season_pass": {
+      "name": "Sezon Müdavimi",
+      "desc": "Sezon kartı kademesi al"
+    }
+  },
+  "badges": {
+    "worker": "Çalışkan",
+    "perfectionist": "Mükemmeliyetçi",
+    "breadwinner": "Ekmek Parası",
+    "artisan": "Zanaatkâr",
+    "explorer": "Kâşif",
+    "contractor": "Müteahhit",
+    "foodie": "Gurme",
+    "goldsmith": "Kuyumcu",
+    "merchant": "Tüccar",
+    "investor": "Yatırımcı",
+    "shareholder": "Hissedar",
+    "banker": "Bankacı",
+    "saver": "Tasarruf Sahibi",
+    "creditworthy": "Güvenilir",
+    "taxpayer": "Vergi Mükellefi",
+    "generous": "Cömert",
+    "gambler": "Kumarbaz",
+    "lucky": "Şanslı",
+    "high_roller": "Büyük Oyuncu",
+    "duelist": "Düellocu",
+    "jockey": "Jokey",
+    "ticket_holder": "Bilet Sahibi",
+    "jackpot": "Büyük İkramiye!",
+    "criminal": "Suçlu",
+    "robber": "Soyguncu",
+    "mastermind": "Beyin",
+    "survivor": "Hayatta Kalan",
+    "dedicated": "Sadık",
+    "streaker": "Alev Alev",
+    "climber": "Tırmanıcı",
+    "reborn": "Yeniden Doğuş",
+    "collector": "Koleksiyoncu",
+    "season_pass": "Sezon Müdavimi",
+    "season": "Sezon Efsanesi",
+    "statue": "Mint Heykeli",
+    "genesis": "Başlangıç Kupası",
+    "founder": "Kurucu Tacı"
+  },
+  "unlocks": {
+    "explore": "Maceralar (/explore)",
+    "pay": "Para gönderme (/pay)",
+    "craft": "Üretim",
+    "market": "Şehir pazarı",
+    "contracts": "Şehir ihaleleri",
+    "stocks": "Borsa",
+    "gold": "Altın alım-satımı",
+    "monthly": "Aylık ödül",
+    "lottery": "Haftalık piyango",
+    "auction": "İhale evi",
+    "trade": "Oyuncu takası",
+    "pets": "Evcil hayvanlar",
+    "loans": "Banka kredisi",
+    "insurance": "Sigorta",
+    "crime": "Suç",
+    "rob": "Oyuncu soyma",
+    "title_apprentice": "Unvan: Çırak",
+    "business": "İşletmeler",
+    "deposits": "Vadeli mevduat",
+    "property": "Emlak",
+    "vip1": "Kumarhane VIP I",
+    "business_slot": "+1 işletme yuvası",
+    "title_entrepreneur": "Unvan: Girişimci",
+    "heist": "Büyük soygunlar",
+    "advanced_jobs": "İleri meslekler",
+    "limitOrders": "Limit ve stop emirleri",
+    "vip2": "Kumarhane VIP II",
+    "title_magnate": "Unvan: Kodaman",
+    "island": "Özel adalar",
+    "title_legend": "Unvan: Efsane",
+    "prestige": "Prestij",
+    "title_immortal": "Unvan: Ölümsüz"
+  },
+  "notices": {
+    "title": "İlerleme",
+    "achievement": "Başarım açıldı: **{{name}}**",
+    "badge": "Yeni rozet: {{badge}}",
+    "quest": "Görev tamamlandı: **{{quest}}**",
+    "level_up": "{{level}}. seviyeye ulaştın!"
+  },
+  "season": {
+    "title": "Sezon {{number}} · {{theme}}",
+    "ends": "Bitiş: {{when}}",
+    "tier": "Kademe {{tier}} / {{max}}",
+    "maxed": "Tüm kademelere ulaştın!",
+    "pass": "Kart",
+    "premium": "Premium",
+    "free": "Ücretsiz",
+    "season_xp": "Sezon XP",
+    "next_tiers": "Sıradaki kademeler (ücretsiz ┃ premium)",
+    "hint": "Kazandığın her XP sezon XP’si olarak da sayılır. Görevler büyük bonus verir.",
+    "claim_count": "{{count}} ödülü al",
+    "buy": "Premium · {{price}}",
+    "all_tiers": "Tüm kademeler",
+    "top": "Sezonun ilk 10’u",
+    "columns": "Ücretsiz ┃ Premium · ✅ alındı · 🎁 hazır · 🔒 sadece premium",
+    "prizes_hint": "Sezon bitince ilk 25 ödül kazanır; 1. olan Sezon Şampiyonu olur.",
+    "claimed": "{{count}} ödül alındı!",
+    "bought": "Premium kart {{price}} karşılığında açıldı.",
+    "confirm_title": "Premium kart açılsın mı?",
+    "confirm_body": "**{{price}}** karşılığında bu sezonun premium hattını, ulaştığın kademeler dahil açarsın. Ücretin yarısı yakılır, yarısı hazineye gider.",
+    "already_premium": "Premium kartın zaten var.",
+    "nothing_to_claim": "Henüz alınacak bir şey yok.",
+    "prize_title": "Sezon {{season}} sona erdi!",
+    "prize": "**#{{rank}}** olarak bitirdin ve **{{amount}}** kazandın. Yeni sezon başladı!",
+    "themes": {
+      "genesis": "Başlangıç",
+      "gold_rush": "Altına Hücum",
+      "neon_city": "Neon Şehir",
+      "frontier": "Sınır Boyu",
+      "deep_sea": "Derin Deniz",
+      "skyline": "Gökdelenler",
+      "harvest": "Hasat"
+    }
+  },
+  "leaderboard": {
+    "boards": {
+      "networth": "Net servet",
+      "wallet": "Cüzdan",
+      "level": "Seviye",
+      "weekly": "Bu hafta kazanılan",
+      "streak": "Günlük seri",
+      "season": "Sezon XP",
+      "achievements": "Başarımlar",
+      "casino": "Kumarhane kârı",
+      "portfolio": "Hisse portföyü"
+    },
+    "server": "Sunucu sıralaması · {{server}}",
+    "global": "Global sıralama",
+    "you": "Sen **#{{rank}}** sıradasın · {{value}}",
+    "unranked": "Henüz bu sıralamada değilsin.",
+    "updated": "{{when}} güncellendi",
+    "server_hint": "Botu bu sunucuda kullanan oyuncular",
+    "privacy": "/settings üzerinden kendini gizleyebilirsin",
+    "choose": "Bir sıralama seç…",
+    "empty": "Burada henüz kimse yok."
+  },
+  "reminders": {
+    "daily_title": "Günlük ödülün hazır",
+    "daily": "Serini korumak için /daily ile al.",
+    "energy_title": "Enerjin doldu",
+    "energy": "Yeni bir vardiya zamanı — /work.",
+    "footer": "Hatırlatıcıları /settings üzerinden kapatabilirsin."
+  }
+}

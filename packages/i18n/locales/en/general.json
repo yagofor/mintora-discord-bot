@@ -1,0 +1,14 @@
+{
+  "botinfo": {
+    "subtitle": "Version {{version}} · a global economy with a limited money supply",
+    "servers": "Servers",
+    "users": "Users",
+    "shard": "Shard",
+    "ping": "Ping",
+    "uptime": "Uptime",
+    "memory": "Memory",
+    "supply": "Money supply",
+    "cpi": "Price index",
+    "footer": "Every coin in circulation exists exactly once. Nothing is printed for free."
+  }
+}

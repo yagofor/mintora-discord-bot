@@ -1,0 +1,305 @@
+{
+  "template": {
+    "roles": {
+      "staff": "Mintora-Team",
+      "champion": "Saisonchampion",
+      "top10": "Top 10",
+      "supporter": "Unterstützer",
+      "level_100": "Level 100",
+      "level_75": "Level 75+",
+      "level_50": "Level 50+",
+      "level_25": "Level 25+",
+      "level_10": "Level 10+",
+      "verified": "Verifiziert",
+      "ping_giveaways": "Gewinnspiel-Ping",
+      "ping_events": "Event-Ping",
+      "ping_news": "News-Ping",
+      "ping_updates": "Update-Ping",
+      "lang_tr": "Türkçe",
+      "lang_en": "English",
+      "lang_de": "Deutsch",
+      "lang_es": "Español",
+      "lang_fr": "Français",
+      "lang_pt": "Português",
+      "lang_ru": "Русский"
+    },
+    "categories": {
+      "info": "✦ HIER STARTEN",
+      "community": "✦ COMMUNITY",
+      "lounges": "✦ GLOBALE LOUNGES",
+      "economy": "✦ MINTORA-WIRTSCHAFT",
+      "help": "✦ HILFE",
+      "staff": "✦ TEAM",
+      "stats": "✦ LIVE-STATISTIKEN"
+    },
+    "channels": {
+      "rules": "📜┃regeln",
+      "announcements": "📣┃ankündigungen",
+      "changelog": "🛠️┃changelog",
+      "welcome": "👋┃willkommen",
+      "roles": "🎭┃rollen",
+      "general": "🌍┃global-chat",
+      "commands": "🤖┃bot-befehle",
+      "suggestions": "💡┃vorschläge",
+      "giveaways": "🎉┃gewinnspiele",
+      "events": "🎮┃events",
+      "news": "📰┃wirtschaftsnews",
+      "leaderboard": "🏆┃rangliste",
+      "tickets": "🎫┃support",
+      "guide": "🧭┃befehlsübersicht",
+      "modlog": "🛡️┃mod-log",
+      "appeals": "⚖️┃einsprüche",
+      "status": "📟┃bot-status",
+      "stat_players": "👥 Spieler: …",
+      "stat_servers": "🌍 Server: …",
+      "stat_cpi": "📈 Inflation: …",
+      "lounge_en": "🇬🇧┃english",
+      "lounge_tr": "🇹🇷┃türkçe",
+      "lounge_de": "🇩🇪┃deutsch",
+      "lounge_es": "🇪🇸┃español",
+      "lounge_fr": "🇫🇷┃français",
+      "lounge_pt": "🇧🇷┃português",
+      "lounge_ru": "🇷🇺┃русский"
+    },
+    "topics": {
+      "rules": "Serverregeln — hier verifizieren, um die Community freizuschalten.",
+      "announcements": "Offizielle Ankündigungen.",
+      "changelog": "Jedes Bot-Update.",
+      "welcome": "Neue Mitglieder.",
+      "roles": "Wähle deine Ping- und Sprachrollen.",
+      "general": "Globaler Chat in der gemeinsamen Sprache. Jede andere Sprache hat ihre eigene Lounge.",
+      "commands": "Benutze den Bot hier.",
+      "suggestions": "Ideen für den Bot.",
+      "giveaways": "Automatische Gewinnspiele — mit einem Klick teilnehmen.",
+      "events": "Live-Events: Quiz, Bosskämpfe, Auktionen und mehr.",
+      "news": "Wirtschaftsschlagzeilen und der Tagesbericht.",
+      "leaderboard": "Globale Live-Rangliste.",
+      "tickets": "Öffne ein privates Ticket.",
+      "guide": "Alle Befehle auf einen Blick.",
+      "modlog": "Moderationsprotokoll.",
+      "appeals": "Einsprüche gegen Sperren.",
+      "status": "Status der Shards und Jobs.",
+      "lounge_en": "🇬🇧 English-Lounge — chatte mit Spielern, die deine Sprache sprechen.",
+      "lounge_tr": "🇹🇷 Türkçe-Lounge — chatte mit Spielern, die deine Sprache sprechen.",
+      "lounge_de": "🇩🇪 Deutsch-Lounge — chatte mit Spielern, die deine Sprache sprechen.",
+      "lounge_es": "🇪🇸 Español-Lounge — chatte mit Spielern, die deine Sprache sprechen.",
+      "lounge_fr": "🇫🇷 Français-Lounge — chatte mit Spielern, die deine Sprache sprechen.",
+      "lounge_pt": "🇧🇷 Português-Lounge — chatte mit Spielern, die deine Sprache sprechen.",
+      "lounge_ru": "🇷🇺 Русский-Lounge — chatte mit Spielern, die deine Sprache sprechen."
+    }
+  },
+  "panels": {
+    "rules": {
+      "title": "Willkommen bei {{bot}}",
+      "items": {
+        "respect": "Sei respektvoll. Keine Belästigung, keine Hassrede, keine Diskriminierung.",
+        "no_spam": "Kein Spam, kein Fluten, keine übermäßigen Erwähnungen.",
+        "no_ads": "Keine Werbung oder Einladungslinks ohne Erlaubnis.",
+        "no_trading": "Spielgeld hat keinen echten Wert — tausche es nie gegen echtes Geld oder Gegenstände.",
+        "languages": "Gemeinsame Kanäle: {{language}}. In den Sprach-Lounges ist jede Sprache willkommen.",
+        "staff": "Folge den Anweisungen des Teams. Einsprüche gegen Sperren laufen über ein Ticket."
+      },
+      "verify_hint": "Drück den Button zur Verifizierung — du bekommst einen einmaligen Willkommensbonus und deine Sprach-Lounge wird automatisch freigeschaltet.",
+      "verify": "Ich akzeptiere die Regeln",
+      "subtitle": "Globale Wirtschafts-Community · {{count}} Sprachen",
+      "intro": "Eine Wirtschaft für alle Server: begrenzte Geldmenge, eine echte Zentralbank und Spieler aus aller Welt. Lies die Regeln, verifiziere dich und leg los.",
+      "global": "**Sprach-Lounges:** {{lounges}}"
+    },
+    "roles": {
+      "title": "Wähle deine Rollen",
+      "pings": "Benachrichtigungen…",
+      "languages": "Sprachen…",
+      "descriptions": {
+        "ping_giveaways": "Neue Gewinnspiele",
+        "ping_events": "Live-Events",
+        "ping_news": "Große Wirtschaftsnews",
+        "ping_updates": "Bot-Updates",
+        "lang_tr": "Ich spreche Türkisch",
+        "lang_en": "Ich spreche Englisch",
+        "lang_de": "Ich spreche Deutsch",
+        "lang_es": "Ich spreche Spanisch",
+        "lang_fr": "Ich spreche Französisch",
+        "lang_pt": "Ich spreche Portugiesisch",
+        "lang_ru": "Ich spreche Russisch"
+      },
+      "subtitle": "Benachrichtigungen und Sprachen — jederzeit änderbar",
+      "pings_hint": "**Benachrichtigungen** — werde nur für das gepingt, was dich interessiert.",
+      "languages_hint": "**Sprachen** — jede gewählte Sprache schaltet ihre Lounge frei."
+    },
+    "tickets": {
+      "title": "Brauchst du Hilfe?",
+      "body": "Öffne ein privates Ticket — nur du und das Team können es sehen.",
+      "choose": "Worum geht es?",
+      "subtitle": "Privat · nur du und das Team",
+      "languages": "Schreib in jeder Sprache — wir antworten in deiner oder auf Englisch."
+    },
+    "guide": {
+      "title": "Befehlsübersicht von {{bot}}",
+      "sections": {
+        "start": "Erste Schritte",
+        "earn": "Verdienen",
+        "money": "Geld & Märkte",
+        "play": "Spielen",
+        "grow": "Fortschritt",
+        "own": "Besitz"
+      },
+      "hint": "Befehle erscheinen in deiner Sprache. Starte mit /start für eine geführte Tour mit Belohnungen.",
+      "subtitle": "Alle Befehle nach Themen — Namen erscheinen in deiner Sprache"
+    },
+    "translate": "🌐 In einer anderen Sprache lesen…"
+  },
+  "verify": {
+    "already": "Du bist bereits verifiziert.",
+    "done": "Verifiziert — willkommen in der Community!",
+    "bonus": "Willkommensbonus: {{amount}}",
+    "too_new": "Dein Discord-Konto muss mindestens {{days}} Tage alt sein. Bitte komm später wieder.",
+    "lounge": "Deine Sprach-Lounge ist offen: {{channel}}"
+  },
+  "roles": {
+    "updated": "Deine Rollen: {{roles}}",
+    "cleared": "Rollen entfernt."
+  },
+  "tickets": {
+    "categories": {
+      "help": "Hilfe",
+      "bug": "Fehlerbericht",
+      "appeal": "Einspruch gegen Sperre",
+      "report": "Spieler melden",
+      "other": "Sonstiges"
+    },
+    "descriptions": {
+      "help": "Fragen zum Bot",
+      "bug": "Etwas funktioniert nicht",
+      "appeal": "Einspruch gegen eine Bot-Sperre",
+      "report": "Schummeln, Betrug, Missbrauch",
+      "other": "Alles andere"
+    },
+    "card_title": "Ticket #{{id}} · {{category}}",
+    "opened_by": "Geöffnet von",
+    "subject": "Betreff",
+    "subject_placeholder": "Kurze Zusammenfassung",
+    "details": "Details",
+    "status": "Status",
+    "reason": "Grund",
+    "statuses": {
+      "open": "Offen",
+      "claimed": "In Bearbeitung",
+      "closed": "Geschlossen"
+    },
+    "claim": "Übernehmen",
+    "close": "Schließen",
+    "transcript": "Verlauf",
+    "opened": "Dein Ticket ist offen: {{channel}}",
+    "transcript_ready": "Hier ist der Verlauf.",
+    "closed_log": "Ticket #{{id}} von {{user}} wurde von {{by}} geschlossen.",
+    "rate_title": "Wie war Ticket #{{id}}?",
+    "rate_body": "Bewerte die Hilfe, die du bekommen hast.",
+    "rated": "Danke für dein Feedback! {{stars}}",
+    "errors": {
+      "too_many": "Du hast bereits {{max}} offene Tickets.",
+      "closed": "Dieses Ticket ist bereits geschlossen.",
+      "not_found": "Ticket nicht gefunden."
+    }
+  },
+  "welcome": {
+    "title": "Willkommen, {{user}}!",
+    "body": "{{user}} ist dem Server beigetreten. Lies {{rules}} und verifiziere dich, um alles freizuschalten.",
+    "card_subtitle": "Mitglied #{{count}}",
+    "dm_title": "Willkommen auf dem {{bot}}-Server!",
+    "dm_body": "Verifiziere dich in {{verify}}, um die Community freizuschalten und deinen einmaligen Willkommensbonus zu erhalten.",
+    "dm_start": "Gute erste Befehle"
+  },
+  "boost": {
+    "title": "Danke fürs Boosten!",
+    "body": "{{user}} hat den Server geboostet und ist jetzt Unterstützer 💜"
+  },
+  "raid": {
+    "title": "Raid erkannt",
+    "body": "Zu viele Beitritte in kurzer Zeit — die Verifizierung wurde für {{minutes}} Minuten auf die höchste Stufe gesetzt. {{staff}}"
+  },
+  "automod": {
+    "presets": "Beleidigungen & Schimpfwörter",
+    "spam": "Spam",
+    "mentions": "Erwähnungs-Spam",
+    "invites": "Einladungslinks",
+    "logged": "AutoMod hat bei {{user}} eingegriffen · {{rule}}"
+  },
+  "admin": {
+    "setup_done": "Support-Server bereit",
+    "setup_counts": "{{created}} erstellt · {{reused}} wiederverwendet (nichts wurde gelöscht)",
+    "automod_done": "AutoMod-Regeln",
+    "status_title": "Status des Support-Servers",
+    "status_counts": "Kanäle {{channels}}/{{totalChannels}} · Rollen {{roles}}/{{totalRoles}}"
+  },
+  "errors": {
+    "wrong_guild": "Das funktioniert nur auf dem Support-Server.",
+    "not_set_up": "Der Support-Server ist noch nicht eingerichtet (/admin support setup).",
+    "not_found": "Dieser Beitrag ist nicht mehr verfügbar."
+  },
+  "giveaways": {
+    "winners": "{{count}} Gewinner",
+    "ends": "Endet {{when}}",
+    "ended": "Beendet {{when}}",
+    "entries": "{{count}} Teilnahmen",
+    "requirements": "Benötigt Level {{level}} und ein {{days}} Tage altes Konto",
+    "no_entries": "Niemand hat an diesem Gewinnspiel teilgenommen.",
+    "booster_hint": "Server-Booster erhalten eine doppelte Teilnahme",
+    "join": "Teilnehmen",
+    "reroll": "Neu auslosen",
+    "joined": "Du bist dabei! Lose: ×{{weight}}. Erneut drücken, um auszutreten.",
+    "left": "Du hast das Gewinnspiel verlassen.",
+    "rerolled": "Neue Gewinner: {{users}}",
+    "congrats": "🎉 Glückwunsch {{users}} — ihr habt **{{title}}** gewonnen! Der Preis ist bereits in eurer Geldbörse.",
+    "started": "Gewinnspiel #{{id}} gestartet.",
+    "ended_manual": "Gewinnspiel mit {{count}} Gewinner(n) beendet.",
+    "titles": {
+      "daily": "Tägliches Gewinnspiel",
+      "weekly": "Wöchentliches Mega-Gewinnspiel",
+      "milestone": "Feier zu {{milestone}} Servern"
+    },
+    "errors": {
+      "no_prize": "Ein Gewinnspiel braucht einen Preis.",
+      "over": "Dieses Gewinnspiel ist vorbei.",
+      "not_ended": "Das Gewinnspiel ist noch nicht beendet.",
+      "level": "Du brauchst Level {{level}}, um teilzunehmen.",
+      "account": "Dein Discord-Konto muss {{days}} Tage alt sein, um teilzunehmen."
+    }
+  },
+  "events": {
+    "none_running": "Gerade läuft kein Event.",
+    "ended_manual": "Event beendet.",
+    "started": "{{type}} gestartet.",
+    "errors": {
+      "unavailable": "Dieses Event ist gerade nicht verfügbar.",
+      "over": "Dieses Event ist vorbei.",
+      "answered": "Du hast bereits teilgenommen.",
+      "taken": "Jemand war schneller!",
+      "cooldown": "Atme kurz durch — greif {{when}} wieder an.",
+      "bid_low": "Biete mindestens {{min}}.",
+      "already_highest": "Du hast bereits das höchste Gebot."
+    }
+  },
+  "live": {
+    "leaderboard_title": "Live-Rangliste",
+    "updated": "aktualisiert {{when}}",
+    "report_title": "Täglicher Wirtschaftsbericht",
+    "report": {
+      "supply": "Geldmenge",
+      "cpi": "VPI",
+      "rate": "Leitzins",
+      "day": "Tag",
+      "treasury": "Staatskasse",
+      "phase": "Wirtschaft"
+    },
+    "status_title": "Bot-Status",
+    "no_shards": "Noch kein Shard hat sich gemeldet.",
+    "jobs_ok": "Alle Hintergrundjobs laufen einwandfrei",
+    "changelog_title": "Mintora {{version}} ist live",
+    "changelog_body": "Eine neue Version wurde veröffentlicht. Details findest du unter /botinfo.",
+    "stats": {
+      "players": "👥 Spieler: {{count}}",
+      "servers": "🌍 Server: {{count}}",
+      "inflation": "📈 Inflation (7T): {{value}}"
+    }
+  }
+}

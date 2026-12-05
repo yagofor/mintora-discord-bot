@@ -1,0 +1,52 @@
+{
+  "ban_dm": {
+    "title": "You have been banned from {{bot}}",
+    "description": "You can no longer use {{bot}} commands. Your data is kept and will be available again if the ban is lifted.",
+    "reason": "Reason",
+    "duration": "Duration",
+    "until": "{{date}} ({{relative}})",
+    "permanent": "Permanent",
+    "case": "Case",
+    "appeal_hint": "If you think this is a mistake you can appeal once. Staff will review it.",
+    "appeal": "Appeal",
+    "no_appeal": "This ban can't be appealed."
+  },
+  "unban_dm": {
+    "title": "Your {{bot}} ban was lifted",
+    "description": "Welcome back! You can use all commands again.",
+    "reason": "Note"
+  },
+  "ban_expired_dm": {
+    "title": "Your {{bot}} ban has expired",
+    "description": "You can use the bot again. Please follow the rules. 💚"
+  },
+  "appeal_result_dm": {
+    "accepted_title": "Your appeal was accepted",
+    "accepted": "Your ban was lifted. Welcome back!",
+    "rejected_title": "Your appeal was rejected",
+    "rejected": "The staff reviewed your appeal and decided to keep the ban.",
+    "response": "Staff response"
+  },
+  "banned_card": {
+    "title": "You are banned",
+    "description": "You can't use {{bot}} while banned.",
+    "appeal_hint": "Check your DMs for the appeal button or join the support server."
+  },
+  "appeal_modal": {
+    "title": "Appeal ban #{{id}}",
+    "label": "Why should the ban be lifted?",
+    "placeholder": "Explain honestly what happened…"
+  },
+  "appeal_sent": "Your appeal was sent to the staff. You'll get a DM with the decision.",
+  "staff": {
+    "ban_title": "User banned",
+    "unban_title": "User unbanned",
+    "appeal_title": "New ban appeal",
+    "user": "User",
+    "moderator": "Moderator",
+    "dm": "DM delivered",
+    "accept": "Accept",
+    "reject": "Reject",
+    "decided": "{{decision}} by {{moderator}}"
+  }
+}

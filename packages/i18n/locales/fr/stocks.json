@@ -1,0 +1,89 @@
+{
+  "sectors": {
+    "finance": "Finance",
+    "mining": "Mines",
+    "farming": "Agriculture",
+    "fishing": "Pêche",
+    "forestry": "Sylviculture",
+    "food": "Alimentation",
+    "tech": "Technologie",
+    "energy": "Énergie",
+    "realestate": "Immobilier",
+    "entertainment": "Divertissement",
+    "logistics": "Logistique",
+    "gaming": "Jeux vidéo",
+    "commodity": "Matières premières"
+  },
+  "market": {
+    "title": "Bourse",
+    "subtitle": "Les cours réagissent à l'actualité, au cycle économique et à l'activité réelle des joueurs",
+    "choose": "Ouvrir une action…",
+    "hint": "Les actions minières montent quand les joueurs minent beaucoup, l'alimentaire quand ils mangent — le marché reflète l'économie réelle."
+  },
+  "view": {
+    "chart_24h": "Dernières 24 heures",
+    "chart_7d": "7 derniers jours",
+    "price": "Cours",
+    "market_cap": "Capitalisation",
+    "float": "Disponibles",
+    "dividend": "Rendement du dividende",
+    "sector": "Secteur",
+    "position": "Ta position",
+    "shares_unit": "actions",
+    "halted": "Cotation suspendue jusqu'à {{until}} (coupe-circuit)",
+    "fees": "0,5 % de frais · 0,2 % d'écart · 10 % d'impôt sur les plus-values"
+  },
+  "portfolio": {
+    "title": "Portefeuille",
+    "subtitle": "Valeur {{value}} · {{pnl}}",
+    "empty": "Tu ne possèdes encore aucune action.",
+    "recent": "Transactions récentes"
+  },
+  "orders": {
+    "title": "Ordres",
+    "none": "Aucun ordre ouvert.",
+    "hint": "Les ordres à cours limité et stop s'exécutent automatiquement quand le cours est atteint (niveau 30).",
+    "cancel": "Annuler un ordre…",
+    "placed": "Ordre #{{id}} passé.",
+    "types": {
+      "limit": "limite",
+      "stop": "stop"
+    }
+  },
+  "ipo": {
+    "title": "Introduction en bourse",
+    "banner": "Introduction en cours : {{names}}",
+    "none": "Aucune introduction en bourse pour le moment.",
+    "hint": "Si une introduction est sursouscrite, les actions sont attribuées au prorata et le reste est remboursé.",
+    "subscribe": "Souscrire à {{ticker}}",
+    "subscribed": "Tu as souscrit {{amount}} à l'introduction de {{ticker}}."
+  },
+  "trade": {
+    "title": "Transaction exécutée",
+    "quantity": "Quantité",
+    "bought": "{{shares}} {{ticker}} achetées pour **{{total}}** (frais {{fee}}).",
+    "sold": "{{shares}} {{ticker}} vendues pour **{{net}}** (impôt {{tax}}, bénéfice {{profit}})."
+  },
+  "gold": {
+    "reserves": "Réserves d'or",
+    "underground": "⛏️ **{{grams}} g** encore sous terre · {{mined}} g extraits jusqu'ici",
+    "hint": "L'or est limité. Quand de l'argent est imprimé ou que la confiance baisse, l'or a tendance à monter.",
+    "refine": "Raffiner {{bars}} lingots → {{grams}} g",
+    "refined": "Raffiné en {{grams}} g d'or."
+  },
+  "notify": {
+    "ipo_title": "Attribution de l'introduction",
+    "ipo": "Tu as reçu **{{shares}}** actions de {{name}} ({{ticker}}). Remboursé : {{refund}}."
+  },
+  "errors": {
+    "unknown": "Symbole inconnu.",
+    "not_listed": "Cette entreprise n'est pas encore cotée.",
+    "halted": "La cotation est suspendue jusqu'à {{until}}.",
+    "float": "Seulement {{available}} actions sont disponibles.",
+    "position": "Position maximale par joueur : {{limit}} actions.",
+    "not_enough": "Tu n'as que {{have}}.",
+    "liquidity": "La bourse ne peut pas payer pour l'instant. Essaie un montant plus petit.",
+    "no_ipo": "Il n'y a pas d'introduction en bourse ouverte pour cette entreprise.",
+    "trade_size": "Un seul ordre peut porter sur {{limit}} actions au maximum. Divise-le en ordres plus petits."
+  }
+}

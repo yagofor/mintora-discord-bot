@@ -1,0 +1,30 @@
+{
+  "balance": {
+    "name": "saldo",
+    "description": "Carteira, banco e patrimônio",
+    "options": { "user": { "name": "usuário", "description": "Ver o saldo de outra pessoa" } }
+  },
+  "daily": { "name": "diária", "description": "Resgate sua recompensa diária e aumente sua sequência" },
+  "rewards": { "name": "recompensas", "description": "Recompensas diárias, semanais e mensais" },
+  "pay": {
+    "name": "pagar",
+    "description": "Envie dinheiro para outro jogador (há taxa de transferência)",
+    "options": {
+      "user": { "name": "usuário", "description": "Destinatário" },
+      "amount": { "name": "valor", "description": "Valor, ex.: 5000, 2,5k, metade" },
+      "note": { "name": "observação", "description": "Observação opcional para o destinatário" }
+    }
+  },
+  "bank": { "name": "banco", "description": "Sua conta no banco, capacidade e juros" },
+  "deposit": {
+    "name": "depositar",
+    "description": "Passe dinheiro da carteira para o banco",
+    "options": { "amount": { "name": "valor", "description": "Valor, ex.: 5000, tudo, 50%" } }
+  },
+  "withdraw": {
+    "name": "sacar",
+    "description": "Passe dinheiro do banco para a carteira",
+    "options": { "amount": { "name": "valor", "description": "Valor, ex.: 5000, tudo, 50%" } }
+  },
+  "tax": { "name": "impostos", "description": "Alíquotas e a sua faixa de imposto" }
+}

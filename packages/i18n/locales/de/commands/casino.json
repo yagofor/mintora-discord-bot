@@ -1,0 +1,207 @@
+{
+  "casino": {
+    "name": "casino",
+    "description": "Casinospiele mit nachweislich fairen Ergebnissen",
+    "sub": {
+      "lobby": {
+        "name": "lobby",
+        "description": "Alle Spiele, Quoten und der Jackpot"
+      },
+      "coinflip": {
+        "name": "münzwurf",
+        "description": "Kopf oder Zahl — zahlt ×1,96",
+        "options": {
+          "bet": {
+            "name": "einsatz",
+            "description": "Dein Einsatz (z. B. 500, 1,5k, hälfte, alles)"
+          },
+          "side": {
+            "name": "seite",
+            "description": "Kopf oder Zahl",
+            "choices": {
+              "heads": "Kopf",
+              "tails": "Zahl"
+            }
+          }
+        }
+      },
+      "dice": {
+        "name": "würfel",
+        "description": "Würfle unter (oder über) deine gewählte Chance",
+        "options": {
+          "bet": {
+            "name": "einsatz",
+            "description": "Dein Einsatz (z. B. 500, 1,5k, hälfte, alles)"
+          },
+          "chance": {
+            "name": "chance",
+            "description": "Gewinnchance in % (2–95, Standard 50)"
+          },
+          "direction": {
+            "name": "richtung",
+            "description": "Unter oder über würfeln",
+            "choices": {
+              "under": "Unter",
+              "over": "Über"
+            }
+          }
+        }
+      },
+      "slots": {
+        "name": "slots",
+        "description": "Dreh am Spielautomaten (progressiver Jackpot)",
+        "options": {
+          "bet": {
+            "name": "einsatz",
+            "description": "Dein Einsatz (z. B. 500, 1,5k, hälfte, alles)"
+          }
+        }
+      },
+      "roulette": {
+        "name": "roulette",
+        "description": "Europäisches Roulette",
+        "options": {
+          "bet": {
+            "name": "einsatz",
+            "description": "Dein Einsatz (z. B. 500, 1,5k, hälfte, alles)"
+          },
+          "on": {
+            "name": "auf",
+            "description": "Worauf du setzt",
+            "choices": {
+              "red": "Rot ×2",
+              "black": "Schwarz ×2",
+              "odd": "Ungerade ×2",
+              "even": "Gerade ×2",
+              "low": "1–18 ×2",
+              "high": "19–36 ×2",
+              "dozen1": "1. Dutzend ×3",
+              "dozen2": "2. Dutzend ×3",
+              "dozen3": "3. Dutzend ×3",
+              "number": "Einzelne Zahl ×36"
+            }
+          },
+          "number": {
+            "name": "zahl",
+            "description": "Zahl für eine Zahlenwette (0–36)"
+          }
+        }
+      },
+      "wheel": {
+        "name": "glücksrad",
+        "description": "Dreh am Glücksrad",
+        "options": {
+          "bet": {
+            "name": "einsatz",
+            "description": "Dein Einsatz (z. B. 500, 1,5k, hälfte, alles)"
+          }
+        }
+      },
+      "blackjack": {
+        "name": "blackjack",
+        "description": "Spiel eine Runde Blackjack",
+        "options": {
+          "bet": {
+            "name": "einsatz",
+            "description": "Dein Einsatz (z. B. 500, 1,5k, hälfte, alles)"
+          }
+        }
+      },
+      "mines": {
+        "name": "minen",
+        "description": "Finde Diamanten, meide die Minen",
+        "options": {
+          "bet": {
+            "name": "einsatz",
+            "description": "Dein Einsatz (z. B. 500, 1,5k, hälfte, alles)"
+          },
+          "mines": {
+            "name": "minen",
+            "description": "Anzahl der Minen (1–20, Standard 3)"
+          }
+        }
+      },
+      "highlow": {
+        "name": "höher-tiefer",
+        "description": "Rate höher oder tiefer",
+        "options": {
+          "bet": {
+            "name": "einsatz",
+            "description": "Dein Einsatz (z. B. 500, 1,5k, hälfte, alles)"
+          }
+        }
+      },
+      "crash": {
+        "name": "crash",
+        "description": "Kassiere, bevor die Rakete abstürzt",
+        "options": {
+          "bet": {
+            "name": "einsatz",
+            "description": "Dein Einsatz (z. B. 500, 1,5k, hälfte, alles)"
+          },
+          "auto": {
+            "name": "auto",
+            "description": "Multiplikator für automatisches Kassieren (z. B. 2)"
+          }
+        }
+      },
+      "race": {
+        "name": "pferderennen",
+        "description": "Starte ein Pferderennen in diesem Kanal"
+      },
+      "duel": {
+        "name": "duell",
+        "description": "Fordere einen Spieler zum Duell heraus",
+        "options": {
+          "user": {
+            "name": "gegner",
+            "description": "Dein Gegner"
+          },
+          "bet": {
+            "name": "einsatz",
+            "description": "Dein Einsatz (z. B. 500, 1,5k, hälfte, alles)"
+          },
+          "game": {
+            "name": "spiel",
+            "description": "Duellspiel (Standard: Münzwurf)",
+            "choices": {
+              "coinflip": "Münzwurf",
+              "dice": "Würfel"
+            }
+          }
+        }
+      },
+      "limits": {
+        "name": "limits",
+        "description": "Verlustlimits und Casinopausen"
+      },
+      "stats": {
+        "name": "statistik",
+        "description": "Deine Casino-Statistik"
+      }
+    }
+  },
+  "lottery": {
+    "name": "lotterie",
+    "description": "Wöchentliche Lotterie"
+  },
+  "scratch": {
+    "name": "rubbellos",
+    "description": "Rubbellose",
+    "options": {
+      "card": {
+        "name": "los",
+        "description": "Losart (Standard: Bronze)",
+        "choices": {
+          "bronze": "Bronze",
+          "silver": "Silber",
+          "gold": "Gold"
+        }
+      }
+    }
+  },
+  "fair": {
+    "name": "fairness",
+    "description": "Seeds und Prüfung für nachweisliche Fairness"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Ajuda do {{bot}}",
+  "subtitle": "Uma economia viva em que cada {{currency}} existe uma única vez",
+  "intro": "No Mintora o dinheiro **nunca surge do nada**. Cada {{currency}} que você ganha vem do tesouro do banco central ou de outros jogadores — e volta por meio de impostos, lojas e taxas. Quando o tesouro está cheio, as recompensas são generosas; quando ele seca, os tempos ficam difíceis. Se a equipe imprimir dinheiro novo, os preços sobem para todo mundo. 📈",
+  "quickstart": "Início rápido",
+  "tip": "Dica: os valores aceitam atalhos como `2.5k`, `1m`, `all`, `half` ou `25%`.",
+  "choose": "Escolha um tema…",
+  "topics": {
+    "start": {
+      "title": "Primeiros passos",
+      "short": "As cinco primeiras coisas a fazer",
+      "body": "Use `/start` para um tour guiado com recompensa. Resgate o `/daily` todo dia para manter sua sequência, trabalhe turnos com `/work`, guarde suas economias no `/bank` e gaste com sabedoria na `/shop`."
+    },
+    "money": {
+      "title": "O sistema monetário",
+      "short": "Oferta limitada, inflação, banco central",
+      "body": "🏛️ **Tesouro:** paga salários e recompensas. A saúde dele (reserva ÷ oferta) ajusta toda recompensa.\n🖨️ **Oferta:** total de {{currency}} existentes. Só cresce quando a equipe imprime dinheiro ou a população aumenta.\n🛒 **Preços (IPC):** os preços da loja seguem o índice de preços. Imprimir dinheiro faz ele subir — suas economias perdem poder de compra.\n📊 **Taxa de juros:** o banco central sobe os juros quando a inflação está alta e corta nas recessões.\n🌦️ **Clima econômico:** boom, expansão, estável, recessão ou crise — muda salários, ações e eventos."
+    },
+    "work": {
+      "title": "Trabalho e carreira",
+      "short": "Profissões, minijogos e energia",
+      "body": "Cada profissão tem seu próprio minijogo rápido: quanto melhor você joga, mais ganha (0,6×–1,6×). Profissões de produção (minerador, fazendeiro, pescador, lenhador) geram recursos em vez de salário. Os turnos gastam energia, que volta com o tempo ou com comida. Suba seis níveis de carreira, compre diplomas e libere profissões melhores."
+    },
+    "market": {
+      "title": "Mercado e fabricação",
+      "short": "Preço por oferta e demanda",
+      "body": "O mercado da cidade compra recursos por preços definidos pela oferta e demanda reais: se todo mundo vende trigo, o trigo fica barato. Transforme recursos em produtos para ter margens melhores e entregue produtos para os contratos globais da cidade em troca de recompensas compartilhadas e bônus para todos os servidores."
+    },
+    "bank": {
+      "title": "Banco e transferências",
+      "short": "Poupança, juros, empréstimos",
+      "body": "Sua carteira pode ser roubada — o banco, não. O banco paga juros diários ligados à taxa do banco central, até a sua capacidade. Os empréstimos dependem da sua pontuação de crédito. Transferências entre jogadores pagam um pequeno imposto que volta para o tesouro."
+    },
+    "invest": {
+      "title": "Investimentos",
+      "short": "Ações e ouro",
+      "body": "As ações se movem com as notícias, o ciclo econômico e a atividade real dos jogadores no setor de cada empresa. O ouro tem oferta fixa e costuma subir quando se imprime dinheiro — uma proteção clássica contra a inflação."
+    },
+    "casino": {
+      "title": "Cassino",
+      "short": "Jogos comprovadamente justos",
+      "body": "Cada resultado é gerado a partir de uma semente do servidor com hash, sua semente de cliente e um nonce, então você pode verificar cada rodada com `/fair`. A vantagem da casa alimenta o tesouro. Defina limites pessoais de perda quando quiser."
+    },
+    "progress": {
+      "title": "Progresso e recompensas",
+      "short": "Níveis, missões, temporadas, rankings",
+      "body": "Seu nível é global — ele te acompanha em todos os servidores. Subir de nível dá moedas, caixas e títulos e libera novos recursos. Complete missões diárias, corra atrás de conquistas, avance no passe de temporada e suba nos rankings (do servidor e global)."
+    },
+    "shop": {
+      "title": "Loja e bens",
+      "short": "Itens, negócios, imóveis",
+      "body": "Compre ferramentas, comida, bônus, melhorias e cosméticos. Metas de longo prazo: negócios que rendem enquanto você está fora, imóveis limitados que pagam aluguel, pets com bônus passivos e colecionáveis numerados. Negocie com outros jogadores na casa de leilões."
+    },
+    "crime": {
+      "title": "Crime",
+      "short": "Alto risco, alta recompensa",
+      "body": "Crimes podem render bem — ou te levar para a cadeia com uma multa. Roubos só funcionam entre jogadores que desligaram o modo passivo. Cadeados, guarda-costas e seguros protegem sua carteira."
+    },
+    "settings": {
+      "title": "Perfil e configurações",
+      "short": "Idioma, privacidade, opções do servidor",
+      "body": "Escolha seu idioma (ou siga o do Discord), configure notificações, esconda-se dos rankings e ligue ou desligue o modo passivo. Administradores podem definir um idioma padrão e desativar recursos no servidor."
+    }
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "titles": {
+    "apprentice": "Apprentice",
+    "entrepreneur": "Entrepreneur",
+    "magnate": "Magnate",
+    "legend": "Legend",
+    "immortal": "Immortal",
+    "hustler": "Hustler",
+    "investor": "Investor",
+    "gambler": "High Roller",
+    "tycoon": "Tycoon",
+    "mogul": "Mogul",
+    "season_champion": "Season Champion",
+    "season_finalist": "Season Finalist",
+    "season_veteran": "Season Veteran",
+    "season_legend": "Season Legend"
+  },
+  "prestige": {
+    "not_ready": "Prestige unlocks at level {{level}}.",
+    "max": "You reached the maximum prestige."
+  },
+  "level": {
+    "title": "Your level",
+    "title_of": "{{user}}'s level",
+    "max_reached": "Maximum level reached — time to prestige!",
+    "total_xp": "Total XP",
+    "prestige": "Prestige",
+    "next_unlocks": "Coming up",
+    "next_crate": "A crate is waiting at level {{level}}.",
+    "roadmap": "Rewards roadmap",
+    "roadmap_subtitle": "What every level unlocks",
+    "roadmap_hint": "Every level pays a coin reward, every 5 levels a crate, milestones add titles.",
+    "prestige_button": "Prestige",
+    "prestige_title": "Prestige {{next}}?",
+    "prestige_body": "You go back to level 1 but keep your money, items and unlocks, and earn a permanent **+{{bonus}}** XP & work bonus. This cannot be undone.",
+    "prestige_confirm": "Prestige now"
+  },
+  "quests": {
+    "title": "Quests",
+    "subtitle": "Finish quests for coins, XP and season XP",
+    "daily": "Daily quests",
+    "weekly": "Weekly quest",
+    "resets": "new ones {{when}}",
+    "older": "{{count}} completed quest(s) from earlier periods are waiting to be claimed.",
+    "claim_all": "Claim rewards",
+    "claim_count": "Claim {{count}} reward(s)",
+    "reroll_placeholder": "Swap a quest (1 free per period)…",
+    "reroll_hint": "One free swap per day and per week",
+    "claimed_title": "{{count}} quest reward(s) claimed!",
+    "nothing_to_claim": "You have no completed quests to claim.",
+    "not_found": "That quest is no longer active.",
+    "already_done": "That quest is already done.",
+    "reroll_used": "You've already used this period's free swap.",
+    "no_alternative": "There is no other quest available right now.",
+    "names": {
+      "shifts": "Work {{target}} shifts",
+      "perfect_shifts": "Finish {{target}} shift(s) with a perfect score",
+      "earn_work": "Earn {{target}} at work",
+      "earn": "Earn {{target}} at work",
+      "explore": "Go on {{target}} adventure(s)",
+      "sell": "Sell {{target}} items on the market",
+      "market": "Earn {{target}} on the market",
+      "craft": "Craft {{target}} items",
+      "contracts": "Deliver {{target}} goods to city contracts",
+      "casino": "Play {{target}} casino rounds",
+      "trade": "Make {{target}} stock trade(s)",
+      "eat": "Eat {{target}} meal(s)",
+      "crime": "Commit {{target}} successful crime(s)",
+      "save": "Deposit {{target}} in the bank",
+      "daily": "Claim your daily reward {{target}} times"
+    }
+  },
+  "achievements": {
+    "title": "Achievements",
+    "subtitle": "{{unlocked}} / {{total}} tiers unlocked",
+    "hint": "Rewards are paid automatically. The last tier of every achievement grants its badge.",
+    "completed": "completed",
+    "categories": {
+      "career": "Career",
+      "finance": "Finance",
+      "casino": "Casino",
+      "crime": "Crime",
+      "progress": "Progress"
+    },
+    "worker": {
+      "name": "Hard Worker",
+      "desc": "Complete work shifts"
+    },
+    "perfectionist": {
+      "name": "Perfectionist",
+      "desc": "Finish shifts with a perfect score"
+    },
+    "breadwinner": {
+      "name": "Breadwinner",
+      "desc": "Earn money at work"
+    },
+    "artisan": {
+      "name": "Artisan",
+      "desc": "Craft items"
+    },
+    "explorer": {
+      "name": "Explorer",
+      "desc": "Go on adventures"
+    },
+    "contractor": {
+      "name": "Contractor",
+      "desc": "Deliver goods to city contracts"
+    },
+    "foodie": {
+      "name": "Foodie",
+      "desc": "Eat food"
+    },
+    "goldsmith": {
+      "name": "Goldsmith",
+      "desc": "Refine gold bars"
+    },
+    "merchant": {
+      "name": "Merchant",
+      "desc": "Earn money on the city market"
+    },
+    "investor": {
+      "name": "Investor",
+      "desc": "Trade stocks"
+    },
+    "shareholder": {
+      "name": "Shareholder",
+      "desc": "Collect dividends"
+    },
+    "banker": {
+      "name": "Banker",
+      "desc": "Earn interest at the bank"
+    },
+    "saver": {
+      "name": "Saver",
+      "desc": "Open term deposits"
+    },
+    "creditworthy": {
+      "name": "Creditworthy",
+      "desc": "Repay loans on time"
+    },
+    "taxpayer": {
+      "name": "Taxpayer",
+      "desc": "Pay taxes"
+    },
+    "generous": {
+      "name": "Generous",
+      "desc": "Send money to other players"
+    },
+    "gambler": {
+      "name": "Gambler",
+      "desc": "Play casino rounds"
+    },
+    "lucky": {
+      "name": "Lucky",
+      "desc": "Win casino rounds"
+    },
+    "high_roller": {
+      "name": "High Roller",
+      "desc": "Biggest single casino win"
+    },
+    "duelist": {
+      "name": "Duelist",
+      "desc": "Win duels"
+    },
+    "jockey": {
+      "name": "Jockey",
+      "desc": "Win horse race bets"
+    },
+    "ticket_holder": {
+      "name": "Ticket Holder",
+      "desc": "Buy lottery tickets"
+    },
+    "jackpot": {
+      "name": "Jackpot!",
+      "desc": "Win the weekly lottery"
+    },
+    "criminal": {
+      "name": "Criminal",
+      "desc": "Commit successful crimes"
+    },
+    "robber": {
+      "name": "Robber",
+      "desc": "Rob other players"
+    },
+    "mastermind": {
+      "name": "Mastermind",
+      "desc": "Pull off successful heists"
+    },
+    "survivor": {
+      "name": "Survivor",
+      "desc": "Get robbed (and keep going)"
+    },
+    "dedicated": {
+      "name": "Dedicated",
+      "desc": "Claim daily rewards"
+    },
+    "streaker": {
+      "name": "On Fire",
+      "desc": "Reach a daily streak"
+    },
+    "climber": {
+      "name": "Climber",
+      "desc": "Reach levels"
+    },
+    "reborn": {
+      "name": "Reborn",
+      "desc": "Prestige"
+    },
+    "collector": {
+      "name": "Collector",
+      "desc": "Use items"
+    },
+    "season_pass": {
+      "name": "Season Regular",
+      "desc": "Claim season pass tiers"
+    }
+  },
+  "badges": {
+    "worker": "Hard Worker",
+    "perfectionist": "Perfectionist",
+    "breadwinner": "Breadwinner",
+    "artisan": "Artisan",
+    "explorer": "Explorer",
+    "contractor": "Contractor",
+    "foodie": "Foodie",
+    "goldsmith": "Goldsmith",
+    "merchant": "Merchant",
+    "investor": "Investor",
+    "shareholder": "Shareholder",
+    "banker": "Banker",
+    "saver": "Saver",
+    "creditworthy": "Creditworthy",
+    "taxpayer": "Taxpayer",
+    "generous": "Generous",
+    "gambler": "Gambler",
+    "lucky": "Lucky",
+    "high_roller": "High Roller",
+    "duelist": "Duelist",
+    "jockey": "Jockey",
+    "ticket_holder": "Ticket Holder",
+    "jackpot": "Jackpot!",
+    "criminal": "Criminal",
+    "robber": "Robber",
+    "mastermind": "Mastermind",
+    "survivor": "Survivor",
+    "dedicated": "Dedicated",
+    "streaker": "On Fire",
+    "climber": "Climber",
+    "reborn": "Reborn",
+    "collector": "Collector",
+    "season_pass": "Season Regular",
+    "season": "Season Legend",
+    "statue": "Mint Statue",
+    "genesis": "Genesis Trophy",
+    "founder": "Founder Crown"
+  },
+  "unlocks": {
+    "explore": "Adventures (/explore)",
+    "pay": "Sending money (/pay)",
+    "craft": "Crafting",
+    "market": "City market",
+    "contracts": "City contracts",
+    "stocks": "Stock exchange",
+    "gold": "Gold trading",
+    "monthly": "Monthly reward",
+    "lottery": "Weekly lottery",
+    "auction": "Auction house",
+    "trade": "Player trades",
+    "pets": "Pets",
+    "loans": "Bank loans",
+    "insurance": "Insurance",
+    "crime": "Crime",
+    "rob": "Robbing players",
+    "title_apprentice": "Title: Apprentice",
+    "business": "Businesses",
+    "deposits": "Term deposits",
+    "property": "Real estate",
+    "vip1": "Casino VIP I",
+    "business_slot": "+1 business slot",
+    "title_entrepreneur": "Title: Entrepreneur",
+    "heist": "Heists",
+    "advanced_jobs": "Advanced careers",
+    "limitOrders": "Limit & stop orders",
+    "vip2": "Casino VIP II",
+    "title_magnate": "Title: Magnate",
+    "island": "Private islands",
+    "title_legend": "Title: Legend",
+    "prestige": "Prestige",
+    "title_immortal": "Title: Immortal"
+  },
+  "notices": {
+    "title": "Progress",
+    "achievement": "Achievement unlocked: **{{name}}**",
+    "badge": "New badge: {{badge}}",
+    "quest": "Quest complete: **{{quest}}**",
+    "level_up": "Level {{level}} reached!"
+  },
+  "season": {
+    "title": "Season {{number}} · {{theme}}",
+    "ends": "Ends {{when}}",
+    "tier": "Tier {{tier}} / {{max}}",
+    "maxed": "All tiers reached!",
+    "pass": "Pass",
+    "premium": "Premium",
+    "free": "Free",
+    "season_xp": "Season XP",
+    "next_tiers": "Next tiers (free ┃ premium)",
+    "hint": "Every XP you earn also counts as season XP. Quests give big bonuses.",
+    "claim_count": "Claim {{count}}",
+    "buy": "Premium · {{price}}",
+    "all_tiers": "All tiers",
+    "top": "Season top 10",
+    "columns": "Free ┃ Premium · ✅ claimed · 🎁 ready · 🔒 premium only",
+    "prizes_hint": "The top 25 win prizes when the season ends; #1 becomes Season Champion.",
+    "claimed": "{{count}} reward(s) claimed!",
+    "bought": "Premium pass unlocked for {{price}}.",
+    "confirm_title": "Unlock the premium pass?",
+    "confirm_body": "For **{{price}}** you unlock the premium track for this season, including tiers you already reached. Half of the price is destroyed, half goes to the treasury.",
+    "already_premium": "You already have the premium pass.",
+    "nothing_to_claim": "There is nothing to claim yet.",
+    "prize_title": "Season {{season}} has ended!",
+    "prize": "You finished **#{{rank}}** and won **{{amount}}**. A new season has started!",
+    "themes": {
+      "genesis": "Genesis",
+      "gold_rush": "Gold Rush",
+      "neon_city": "Neon City",
+      "frontier": "Frontier",
+      "deep_sea": "Deep Sea",
+      "skyline": "Skyline",
+      "harvest": "Harvest"
+    }
+  },
+  "leaderboard": {
+    "boards": {
+      "networth": "Net worth",
+      "wallet": "Wallet",
+      "level": "Level",
+      "weekly": "Earned this week",
+      "streak": "Daily streak",
+      "season": "Season XP",
+      "achievements": "Achievements",
+      "casino": "Casino profit",
+      "portfolio": "Stock portfolio"
+    },
+    "server": "Server ranking · {{server}}",
+    "global": "Global ranking",
+    "you": "You are **#{{rank}}** · {{value}}",
+    "unranked": "You're not on this board yet.",
+    "updated": "updated {{when}}",
+    "server_hint": "Players who used the bot in this server",
+    "privacy": "hide yourself in /settings",
+    "choose": "Choose a leaderboard…",
+    "empty": "Nobody here yet."
+  },
+  "reminders": {
+    "daily_title": "Your daily reward is ready",
+    "daily": "Claim it with /daily to keep your streak alive.",
+    "energy_title": "Your energy is full",
+    "energy": "Time for another shift — /work.",
+    "footer": "You can turn reminders off in /settings."
+  }
+}

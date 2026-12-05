@@ -1,0 +1,58 @@
+{
+  "title": "Assistant Mintora",
+  "subtitle": "Réponse à « {{question}} »",
+  "thinking": "Je cherche…",
+  "not_found": "Je n’ai rien trouvé à ce sujet. Essaie une commande, un objet, un métier ou un sujet — ou consulte {{help}}.",
+  "empty": "Salut ! Mentionne-moi avec une question, par exemple : **@{{bot}} comment vendre du blé ?** ou **@{{bot}} c’est quoi l’inflation ?**",
+  "did_you_mean": "Réponses liées…",
+  "footer": "Mentionne-moi pour toute question sur le jeu · réponses basées sur les données en direct",
+  "cooldown": "Une question toutes les quelques secondes, s’il te plaît.",
+  "labels": {
+    "command": "Commande",
+    "subcommands": "Sous-commandes",
+    "rarity": "Rareté",
+    "shop_price": "Prix en boutique",
+    "market_price": "Le marché paie",
+    "level": "Niveau requis",
+    "energy": "Énergie par service",
+    "pay": "Salaire de base",
+    "type": "Type",
+    "cost": "Prix",
+    "revenue": "Revenus",
+    "cap": "Stockage",
+    "limit": "Unités dans le monde",
+    "rent": "Loyer",
+    "perk": "Bonus",
+    "egg": "Œuf",
+    "price": "Cours de l’action",
+    "sector": "Secteur",
+    "dividend": "Rendement du dividende",
+    "how_to_get": "Comment l’obtenir",
+    "used_in": "Sert à fabriquer",
+    "open": "Ouvrir"
+  },
+  "sources": {
+    "shop": "Achète-le dans {{cmd}}",
+    "craft": "Fabrique-le dans {{cmd}} : {{inputs}}",
+    "gather": "Récolte-le avec les métiers de production ({{work}}) ou en aventure ({{explore}})",
+    "market": "Achète-le au marché de la ville ({{cmd}}) quand des joueurs en ont vendu",
+    "crate": "Trouvé dans les caisses et récompenses"
+  },
+  "job_types": {
+    "service": "Salaire",
+    "production": "Produit des ressources"
+  },
+  "per_hour": "{{amount}} / heure",
+  "per_day": "{{amount}} / jour",
+  "hours": "{{count}} h",
+  "economy": {
+    "title": "L’économie en ce moment",
+    "phase": "Météo économique",
+    "cpi": "Indice des prix (IPC)",
+    "inflation": "Inflation hebdomadaire",
+    "rate": "Taux directeur",
+    "reserve": "Réserve du trésor",
+    "supply": "Masse monétaire",
+    "more": "Rapport complet : {{cmd}}"
+  }
+}

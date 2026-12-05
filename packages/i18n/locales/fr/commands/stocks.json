@@ -1,0 +1,96 @@
+{
+  "stocks": {
+    "name": "bourse",
+    "description": "La Bourse",
+    "sub": {
+      "market": {
+        "name": "marché",
+        "description": "Toutes les actions cotées"
+      },
+      "view": {
+        "name": "voir",
+        "description": "Graphique et détails d'une action",
+        "options": {
+          "ticker": {
+            "name": "symbole",
+            "description": "Symbole boursier"
+          }
+        }
+      },
+      "buy": {
+        "name": "acheter",
+        "description": "Acheter des actions",
+        "options": {
+          "ticker": {
+            "name": "symbole",
+            "description": "Symbole boursier"
+          },
+          "shares": {
+            "name": "actions",
+            "description": "Nombre d'actions"
+          }
+        }
+      },
+      "sell": {
+        "name": "vendre",
+        "description": "Vendre des actions",
+        "options": {
+          "ticker": {
+            "name": "symbole",
+            "description": "Symbole boursier"
+          },
+          "shares": {
+            "name": "actions",
+            "description": "Nombre d'actions"
+          }
+        }
+      },
+      "portfolio": {
+        "name": "portefeuille",
+        "description": "Tes positions et tes plus- ou moins-values"
+      },
+      "order": {
+        "name": "ordre",
+        "description": "Passer un ordre limite ou stop",
+        "options": {
+          "ticker": {
+            "name": "symbole",
+            "description": "Symbole boursier"
+          },
+          "side": {
+            "name": "sens",
+            "description": "Achat ou vente",
+            "choices": {
+              "buy": "Achat",
+              "sell": "Vente"
+            }
+          },
+          "type": {
+            "name": "type",
+            "description": "Type d'ordre",
+            "choices": {
+              "limit": "Limite",
+              "stop": "Stop"
+            }
+          },
+          "shares": {
+            "name": "actions",
+            "description": "Nombre d'actions"
+          },
+          "price": {
+            "name": "prix",
+            "description": "Prix de déclenchement"
+          }
+        }
+      },
+      "orders": {
+        "name": "ordres",
+        "description": "Tes ordres ouverts"
+      }
+    }
+  },
+  "gold": {
+    "name": "or",
+    "description": "Achète et vends de l'or — une protection contre l'inflation"
+  }
+}

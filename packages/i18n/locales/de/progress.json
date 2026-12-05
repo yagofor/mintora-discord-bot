@@ -1,0 +1,362 @@
+{
+  "titles": {
+    "apprentice": "Lehrling",
+    "entrepreneur": "Unternehmer",
+    "magnate": "Magnat",
+    "legend": "Legende",
+    "immortal": "Unsterblich",
+    "hustler": "Macher",
+    "investor": "Investor",
+    "gambler": "High Roller",
+    "tycoon": "Tycoon",
+    "mogul": "Mogul",
+    "season_champion": "Saisonchampion",
+    "season_finalist": "Saisonfinalist",
+    "season_veteran": "Saisonveteran",
+    "season_legend": "Saisonlegende"
+  },
+  "prestige": {
+    "not_ready": "Prestige wird auf Level {{level}} freigeschaltet.",
+    "max": "Du hast das maximale Prestige erreicht."
+  },
+  "level": {
+    "title": "Dein Level",
+    "title_of": "Level von {{user}}",
+    "max_reached": "Maximales Level erreicht — Zeit für Prestige!",
+    "total_xp": "Gesamt-XP",
+    "prestige": "Prestige",
+    "next_unlocks": "Demnächst",
+    "next_crate": "Auf Level {{level}} wartet eine Kiste.",
+    "roadmap": "Belohnungsfahrplan",
+    "roadmap_subtitle": "Was jedes Level freischaltet",
+    "roadmap_hint": "Jedes Level bringt eine Münzbelohnung, alle 5 Level gibt es eine Kiste, Meilensteine bringen Titel.",
+    "prestige_button": "Prestige",
+    "prestige_title": "Prestige {{next}}?",
+    "prestige_body": "Du fängst wieder bei Level 1 an, behältst aber dein Geld, deine Gegenstände und Freischaltungen und bekommst dauerhaft **+{{bonus}}** XP- und Arbeitsbonus. Das kann nicht rückgängig gemacht werden.",
+    "prestige_confirm": "Jetzt Prestige"
+  },
+  "quests": {
+    "title": "Quests",
+    "subtitle": "Erledige Quests für Münzen, XP und Saison-XP",
+    "daily": "Tägliche Quests",
+    "weekly": "Wöchentliche Quest",
+    "resets": "neue {{when}}",
+    "older": "{{count}} erledigte Quest(s) aus früheren Zeiträumen warten auf Abholung.",
+    "claim_all": "Belohnungen abholen",
+    "claim_count": "{{count}} Belohnung(en) abholen",
+    "reroll_placeholder": "Quest tauschen (1 gratis pro Zeitraum)…",
+    "reroll_hint": "Ein Gratis-Tausch pro Tag und pro Woche",
+    "claimed_title": "{{count}} Quest-Belohnung(en) abgeholt!",
+    "nothing_to_claim": "Du hast keine erledigten Quests zum Abholen.",
+    "not_found": "Diese Quest ist nicht mehr aktiv.",
+    "already_done": "Diese Quest ist bereits erledigt.",
+    "reroll_used": "Du hast den Gratis-Tausch für diesen Zeitraum schon genutzt.",
+    "no_alternative": "Gerade gibt es keine andere Quest.",
+    "names": {
+      "shifts": "Arbeite {{target}} Schichten",
+      "perfect_shifts": "Beende {{target}} Schicht(en) mit perfekter Wertung",
+      "earn_work": "Verdiene {{target}} bei der Arbeit",
+      "earn": "Verdiene {{target}} bei der Arbeit",
+      "explore": "Erlebe {{target}} Abenteuer",
+      "sell": "Verkaufe {{target}} Gegenstände auf dem Markt",
+      "market": "Verdiene {{target}} auf dem Markt",
+      "craft": "Stelle {{target}} Gegenstände her",
+      "contracts": "Liefere {{target}} Waren für Stadtaufträge",
+      "casino": "Spiele {{target}} Casinorunden",
+      "trade": "Mach {{target}} Aktiengeschäft(e)",
+      "eat": "Iss {{target}} Mahlzeit(en)",
+      "crime": "Begehe {{target}} erfolgreiche(s) Verbrechen",
+      "save": "Zahle {{target}} auf der Bank ein",
+      "daily": "Hol {{target}}-mal deine Tagesbelohnung ab"
+    }
+  },
+  "achievements": {
+    "title": "Erfolge",
+    "subtitle": "{{unlocked}} / {{total}} Stufen freigeschaltet",
+    "hint": "Belohnungen werden automatisch ausgezahlt. Die letzte Stufe jedes Erfolgs schaltet sein Abzeichen frei.",
+    "completed": "abgeschlossen",
+    "categories": {
+      "career": "Karriere",
+      "finance": "Finanzen",
+      "casino": "Casino",
+      "crime": "Verbrechen",
+      "progress": "Fortschritt"
+    },
+    "worker": {
+      "name": "Fleißiges Bienchen",
+      "desc": "Absolviere Arbeitsschichten"
+    },
+    "perfectionist": {
+      "name": "Perfektionist",
+      "desc": "Beende Schichten mit perfekter Wertung"
+    },
+    "breadwinner": {
+      "name": "Ernährer",
+      "desc": "Verdiene Geld bei der Arbeit"
+    },
+    "artisan": {
+      "name": "Handwerker",
+      "desc": "Stelle Gegenstände her"
+    },
+    "explorer": {
+      "name": "Entdecker",
+      "desc": "Erlebe Abenteuer"
+    },
+    "contractor": {
+      "name": "Auftragnehmer",
+      "desc": "Liefere Waren für Stadtaufträge"
+    },
+    "foodie": {
+      "name": "Feinschmecker",
+      "desc": "Iss etwas"
+    },
+    "goldsmith": {
+      "name": "Goldschmied",
+      "desc": "Veredle Goldbarren"
+    },
+    "merchant": {
+      "name": "Kaufmann",
+      "desc": "Verdiene Geld auf dem Stadtmarkt"
+    },
+    "investor": {
+      "name": "Investor",
+      "desc": "Handle mit Aktien"
+    },
+    "shareholder": {
+      "name": "Aktionär",
+      "desc": "Kassiere Dividenden"
+    },
+    "banker": {
+      "name": "Banker",
+      "desc": "Verdiene Zinsen auf der Bank"
+    },
+    "saver": {
+      "name": "Sparfuchs",
+      "desc": "Eröffne Festgeldkonten"
+    },
+    "creditworthy": {
+      "name": "Kreditwürdig",
+      "desc": "Zahle Kredite pünktlich zurück"
+    },
+    "taxpayer": {
+      "name": "Steuerzahler",
+      "desc": "Zahle Steuern"
+    },
+    "generous": {
+      "name": "Großzügig",
+      "desc": "Sende anderen Spielern Geld"
+    },
+    "gambler": {
+      "name": "Zocker",
+      "desc": "Spiele Casinorunden"
+    },
+    "lucky": {
+      "name": "Glückspilz",
+      "desc": "Gewinne Casinorunden"
+    },
+    "high_roller": {
+      "name": "High Roller",
+      "desc": "Größter Einzelgewinn im Casino"
+    },
+    "duelist": {
+      "name": "Duellant",
+      "desc": "Gewinne Duelle"
+    },
+    "jockey": {
+      "name": "Jockey",
+      "desc": "Gewinne Wetten beim Pferderennen"
+    },
+    "ticket_holder": {
+      "name": "Losbesitzer",
+      "desc": "Kaufe Lotterielose"
+    },
+    "jackpot": {
+      "name": "Jackpot!",
+      "desc": "Gewinne die wöchentliche Lotterie"
+    },
+    "criminal": {
+      "name": "Krimineller",
+      "desc": "Begehe erfolgreiche Verbrechen"
+    },
+    "robber": {
+      "name": "Räuber",
+      "desc": "Raube andere Spieler aus"
+    },
+    "mastermind": {
+      "name": "Mastermind",
+      "desc": "Zieh erfolgreiche Coups durch"
+    },
+    "survivor": {
+      "name": "Stehaufmännchen",
+      "desc": "Werde ausgeraubt (und mach weiter)"
+    },
+    "dedicated": {
+      "name": "Treue Seele",
+      "desc": "Hol Tagesbelohnungen ab"
+    },
+    "streaker": {
+      "name": "Feuer und Flamme",
+      "desc": "Erreiche eine Tagesserie"
+    },
+    "climber": {
+      "name": "Aufsteiger",
+      "desc": "Erreiche Level"
+    },
+    "reborn": {
+      "name": "Wiedergeboren",
+      "desc": "Steig ins Prestige auf"
+    },
+    "collector": {
+      "name": "Sammler",
+      "desc": "Benutze Gegenstände"
+    },
+    "season_pass": {
+      "name": "Saison-Stammgast",
+      "desc": "Hol Stufen des Saisonpasses ab"
+    }
+  },
+  "badges": {
+    "worker": "Fleißiges Bienchen",
+    "perfectionist": "Perfektionist",
+    "breadwinner": "Ernährer",
+    "artisan": "Handwerker",
+    "explorer": "Entdecker",
+    "contractor": "Auftragnehmer",
+    "foodie": "Feinschmecker",
+    "goldsmith": "Goldschmied",
+    "merchant": "Kaufmann",
+    "investor": "Investor",
+    "shareholder": "Aktionär",
+    "banker": "Banker",
+    "saver": "Sparfuchs",
+    "creditworthy": "Kreditwürdig",
+    "taxpayer": "Steuerzahler",
+    "generous": "Großzügig",
+    "gambler": "Zocker",
+    "lucky": "Glückspilz",
+    "high_roller": "High Roller",
+    "duelist": "Duellant",
+    "jockey": "Jockey",
+    "ticket_holder": "Losbesitzer",
+    "jackpot": "Jackpot!",
+    "criminal": "Krimineller",
+    "robber": "Räuber",
+    "mastermind": "Mastermind",
+    "survivor": "Stehaufmännchen",
+    "dedicated": "Treue Seele",
+    "streaker": "Feuer und Flamme",
+    "climber": "Aufsteiger",
+    "reborn": "Wiedergeboren",
+    "collector": "Sammler",
+    "season_pass": "Saison-Stammgast",
+    "season": "Saisonlegende",
+    "statue": "Mint-Statue",
+    "genesis": "Genesis-Trophäe",
+    "founder": "Gründerkrone"
+  },
+  "unlocks": {
+    "explore": "Abenteuer (/explore)",
+    "pay": "Geld senden (/pay)",
+    "craft": "Herstellung",
+    "market": "Stadtmarkt",
+    "contracts": "Stadtaufträge",
+    "stocks": "Börse",
+    "gold": "Goldhandel",
+    "monthly": "Monatsbelohnung",
+    "lottery": "Wöchentliche Lotterie",
+    "auction": "Auktionshaus",
+    "trade": "Tausch zwischen Spielern",
+    "pets": "Haustiere",
+    "loans": "Bankkredite",
+    "insurance": "Versicherungen",
+    "crime": "Verbrechen",
+    "rob": "Spieler ausrauben",
+    "title_apprentice": "Titel: Lehrling",
+    "business": "Unternehmen",
+    "deposits": "Festgeld",
+    "property": "Immobilien",
+    "vip1": "Casino-VIP I",
+    "business_slot": "+1 Unternehmensplatz",
+    "title_entrepreneur": "Titel: Unternehmer",
+    "heist": "Coups",
+    "advanced_jobs": "Fortgeschrittene Karrieren",
+    "limitOrders": "Limit- und Stop-Orders",
+    "vip2": "Casino-VIP II",
+    "title_magnate": "Titel: Magnat",
+    "island": "Privatinseln",
+    "title_legend": "Titel: Legende",
+    "prestige": "Prestige",
+    "title_immortal": "Titel: Unsterblich"
+  },
+  "notices": {
+    "title": "Fortschritt",
+    "achievement": "Erfolg freigeschaltet: **{{name}}**",
+    "badge": "Neues Abzeichen: {{badge}}",
+    "quest": "Quest erledigt: **{{quest}}**",
+    "level_up": "Level {{level}} erreicht!"
+  },
+  "season": {
+    "title": "Saison {{number}} · {{theme}}",
+    "ends": "Endet {{when}}",
+    "tier": "Stufe {{tier}} / {{max}}",
+    "maxed": "Alle Stufen erreicht!",
+    "pass": "Pass",
+    "premium": "Premium",
+    "free": "Gratis",
+    "season_xp": "Saison-XP",
+    "next_tiers": "Nächste Stufen (gratis ┃ Premium)",
+    "hint": "Jede XP, die du verdienst, zählt auch als Saison-XP. Quests geben dicke Boni.",
+    "claim_count": "{{count}} abholen",
+    "buy": "Premium · {{price}}",
+    "all_tiers": "Alle Stufen",
+    "top": "Saison-Top-10",
+    "columns": "Gratis ┃ Premium · ✅ abgeholt · 🎁 bereit · 🔒 nur Premium",
+    "prizes_hint": "Die Top 25 gewinnen am Saisonende Preise; Platz 1 wird Saisonchampion.",
+    "claimed": "{{count}} Belohnung(en) abgeholt!",
+    "bought": "Premium-Pass für {{price}} freigeschaltet.",
+    "confirm_title": "Premium-Pass freischalten?",
+    "confirm_body": "Für **{{price}}** schaltest du die Premium-Leiste dieser Saison frei, inklusive bereits erreichter Stufen. Die Hälfte des Preises wird vernichtet, die andere Hälfte geht an die Staatskasse.",
+    "already_premium": "Du hast den Premium-Pass bereits.",
+    "nothing_to_claim": "Es gibt noch nichts abzuholen.",
+    "prize_title": "Saison {{season}} ist vorbei!",
+    "prize": "Du bist auf **Platz {{rank}}** gelandet und hast **{{amount}}** gewonnen. Eine neue Saison hat begonnen!",
+    "themes": {
+      "genesis": "Genesis",
+      "gold_rush": "Goldrausch",
+      "neon_city": "Neonstadt",
+      "frontier": "Grenzland",
+      "deep_sea": "Tiefsee",
+      "skyline": "Skyline",
+      "harvest": "Ernte"
+    }
+  },
+  "leaderboard": {
+    "boards": {
+      "networth": "Nettovermögen",
+      "wallet": "Geldbörse",
+      "level": "Level",
+      "weekly": "Diese Woche verdient",
+      "streak": "Tagesserie",
+      "season": "Saison-XP",
+      "achievements": "Erfolge",
+      "casino": "Casinogewinn",
+      "portfolio": "Aktienportfolio"
+    },
+    "server": "Serverrangliste · {{server}}",
+    "global": "Globale Rangliste",
+    "you": "Du bist **#{{rank}}** · {{value}}",
+    "unranked": "Du stehst noch nicht auf dieser Liste.",
+    "updated": "aktualisiert {{when}}",
+    "server_hint": "Spieler, die den Bot auf diesem Server benutzt haben",
+    "privacy": "in /settings kannst du dich verbergen",
+    "choose": "Wähle eine Rangliste…",
+    "empty": "Hier ist noch niemand."
+  },
+  "reminders": {
+    "daily_title": "Deine Tagesbelohnung ist bereit",
+    "daily": "Hol sie mit /daily ab, damit deine Serie nicht reißt.",
+    "energy_title": "Deine Energie ist voll",
+    "energy": "Zeit für die nächste Schicht — /work.",
+    "footer": "Erinnerungen kannst du in /settings abschalten."
+  }
+}

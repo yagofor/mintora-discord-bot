@@ -1,0 +1,14 @@
+{
+  "botinfo": {
+    "subtitle": "Sürüm {{version}} · arzı sınırlı global bir ekonomi",
+    "servers": "Sunucular",
+    "users": "Kullanıcılar",
+    "shard": "Shard",
+    "ping": "Gecikme",
+    "uptime": "Çalışma süresi",
+    "memory": "Bellek",
+    "supply": "Para arzı",
+    "cpi": "Fiyat endeksi",
+    "footer": "Dolaşımdaki her coin tam olarak bir kez var. Hiçbir şey bedavaya basılmaz."
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "loan": {
+    "title": "Prêts",
+    "subtitle": "Emprunte à la banque centrale — rembourse à temps pour améliorer ton score de crédit",
+    "score": "Score de crédit",
+    "limit": "Plafond de crédit",
+    "rate": "{{rate}} % par jour",
+    "current": "Ton prêt",
+    "outstanding": "Restant dû",
+    "principal": "capital",
+    "due": "Échéance",
+    "status": {
+      "active": "🟢 actif",
+      "overdue": "🔴 en retard"
+    },
+    "overdue_hint": "En retard ! 30 % de chaque revenu sont retenus jusqu'au remboursement. Un défaut signifie saisie et faillite.",
+    "repay_all": "Tout rembourser",
+    "repay": "Rembourser…",
+    "offer": "Offre",
+    "offer_line": "Intérêts ≈ {{interest}} · total ≈ {{total}}",
+    "hint": "Les intérêts sont prélevés chaque jour sur le restant dû. Les retards abîment ton score.",
+    "choose_term": "Choisis une durée…",
+    "take": "Emprunter",
+    "already": "Tu as déjà un prêt en cours.",
+    "over_limit": "Ton plafond est de {{limit}}.",
+    "none": "Tu n'as aucun prêt en cours."
+  },
+  "term": {
+    "title": "Dépôts à terme",
+    "subtitle": "Bloque de l'argent pour un taux fixe et plus élevé",
+    "none": "Aucun dépôt à terme en cours.",
+    "hint": "Casser un dépôt avant l'échéance coûte 5 % et ne rapporte aucun intérêt.",
+    "open": "Bloquer {{days}} jours",
+    "break": "Casser un dépôt avant l'échéance…",
+    "opened": "{{amount}} bloqués — intérêts attendus {{expected}}.",
+    "broken": "Dépôt cassé : {{payout}} restitués (pénalité {{penalty}})."
+  },
+  "insurance": {
+    "title": "Assurances",
+    "active_until": "active jusqu'au {{until}}",
+    "inactive": "non assuré",
+    "extend": "Prolonger de 7 jours",
+    "buy": "Acheter 7 jours",
+    "types": {
+      "theft": {
+        "name": "Assurance vol",
+        "desc": "Rembourse une partie de chaque vol"
+      },
+      "business": {
+        "name": "Assurance entreprise",
+        "desc": "Couvre les incendies, contrôles et cambriolages dans tes entreprises"
+      }
+    }
+  },
+  "notify": {
+    "overdue_title": "Ton prêt est en retard",
+    "overdue": "Tu dois encore **{{amount}}**. 30 % de tes revenus sont désormais retenus. Rembourse sous {{days}} jours pour éviter le défaut.",
+    "default_title": "Défaut de paiement",
+    "default": "La banque a saisi **{{seized}}** sur tes comptes et a annulé {{written}}. Tu es en faillite pendant 7 jours.",
+    "matured_title": "Dépôt à terme échu",
+    "matured": "{{principal}} + **{{interest}}** d'intérêts ont été versés sur ta banque."
+  }
+}

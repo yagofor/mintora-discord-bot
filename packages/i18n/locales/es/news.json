@@ -1,0 +1,249 @@
+{
+  "title": "Noticias de {{bot}}",
+  "subtitle": "Lo que mueve la economía ahora mismo",
+  "empty": "Hoy es un día tranquilo en la economía.",
+  "mint": "El banco central imprimió {{amount}} (+{{pct}} % de la oferta): los economistas prevén ~{{inflation}} % de inflación",
+  "burn": "El banco central destruyó {{amount}} ({{pct}} % de la oferta): los precios podrían moderarse",
+  "expansion": "Auge demográfico: el banco central amplió la oferta monetaria en {{amount}} sin inflación",
+  "phase": {
+    "boom": "☀️ ¡Auge económico! Los sueldos y los mercados se disparan",
+    "expansion": "🌤️ La economía se expande",
+    "stable": "☁️ La economía se ha estabilizado",
+    "recession": "🌧️ Alerta de recesión: la actividad cae",
+    "crisis": "⛈️ ¡Crisis económica! El tesoro está bajo una fuerte presión"
+  },
+  "stock": {
+    "surge": "Las acciones de {{name}} se disparan un {{pct}} %",
+    "crash": "Las acciones de {{name}} se desploman un {{pct}} %",
+    "halt": "Se suspende la cotización de {{name}} tras un movimiento del {{pct}} % (cortacircuitos)"
+  },
+  "sector": {
+    "good": {
+      "mining": "Descubren nuevas vetas de mineral: se espera que suba la producción minera",
+      "farming": "Un tiempo perfecto promete una cosecha récord",
+      "fishing": "Los bancos de peces vuelven a la costa",
+      "forestry": "El auge de la construcción dispara la demanda de madera",
+      "food": "Los restaurantes registran reservas récord",
+      "tech": "El sector tecnológico anuncia un chip revolucionario",
+      "energy": "Los precios de la energía suben por la fuerte demanda",
+      "realestate": "La demanda de vivienda marca un nuevo máximo",
+      "entertainment": "Los turistas abarrotan los casinos",
+      "logistics": "Los volúmenes de transporte baten récords",
+      "finance": "Los bancos registran un fuerte crecimiento del crédito",
+      "gaming": "El lanzamiento de un superventas bate récords de ventas"
+    },
+    "bad": {
+      "mining": "Un derrumbe en una mina detiene la producción",
+      "farming": "La sequía amenaza los cultivos de esta temporada",
+      "fishing": "Las tormentas mantienen a las flotas pesqueras en puerto",
+      "forestry": "Los incendios forestales destruyen las reservas de madera",
+      "food": "Un escándalo alimentario golpea a los restaurantes",
+      "tech": "Una gran filtración de datos sacude al sector tecnológico",
+      "energy": "La avería de una central altera el suministro",
+      "realestate": "Crece el miedo a una burbuja inmobiliaria",
+      "entertainment": "Se anuncian nuevas normas sobre el juego",
+      "logistics": "Una huelga portuaria retrasa los envíos",
+      "finance": "Los préstamos morosos se acumulan en los bancos",
+      "gaming": "Un juego muy esperado se retrasa de forma indefinida"
+    }
+  },
+  "ipo": "OPV: {{name}} abre la suscripción a {{price}} por acción",
+  "dividend": "{{name}} pagó {{amount}} en dividendos a sus accionistas",
+  "gold_rush": "¡Fiebre del oro! Los mineros encuentran más oro durante un tiempo limitado",
+  "lottery": "Un afortunado se lleva el bote de la lotería de {{amount}}",
+  "contract_done": "Contrato de la ciudad cumplido: hay un bonus activo para todo el servidor",
+  "jackpot": "¡Cae un bote de tragaperras de {{amount}}!",
+  "record_gdp": "Hoy se registró una producción económica récord",
+  "season": "La temporada {{season}} ha terminado: ¡enhorabuena al campeón!",
+  "footer": "Redacción económica de Mintora",
+  "no_reason": "sin motivo indicado",
+  "a_player": "un jugador",
+  "read": "Leer artículo",
+  "read_placeholder": "Abre un artículo…",
+  "back": "Todas las noticias",
+  "sections": {
+    "figures": "Cifras clave",
+    "impact": "Impacto en el mercado",
+    "tip": "Qué significa para ti"
+  },
+  "importance": {
+    "1": "Breve",
+    "2": "Destacada",
+    "3": "Portada"
+  },
+  "categories": {
+    "monetary": "Banco central",
+    "economy": "Economía",
+    "markets": "Mercados",
+    "casino": "Casino",
+    "city": "Ciudad",
+    "community": "Comunidad",
+    "general": "Noticias"
+  },
+  "figures": {
+    "supply": "Oferta monetaria",
+    "reference": "Oferta de referencia",
+    "cpi": "Índice de precios",
+    "confidence": "Confianza",
+    "rate": "Tipo oficial / día",
+    "reserve": "Reserva del tesoro",
+    "inflation": "Inflación (7 d)",
+    "income": "Multiplicador de ingresos",
+    "price": "Precio",
+    "halt": "Suspensión de cotización",
+    "company": "Empresa",
+    "sector": "Sector",
+    "per_share": "Por acción",
+    "holders": "Accionistas",
+    "yield": "Rentabilidad anual",
+    "offered": "Acciones ofertadas",
+    "ends": "Cierre de la suscripción",
+    "game": "Juego",
+    "prize": "Premio",
+    "bet": "Apuesta",
+    "pot": "Bote",
+    "tickets": "Boletos vendidos",
+    "winner_tickets": "Boletos del ganador",
+    "item": "Contrato",
+    "participants": "Participantes",
+    "bonus": "Bonus de la ciudad",
+    "season": "Temporada"
+  },
+  "effects": {
+    "double_xp": "XP doble",
+    "work_bonus": "Bonus de trabajo",
+    "happy_hour": "Happy hour del casino",
+    "gold_rush": "Fiebre del oro",
+    "market_boom": "Auge del mercado",
+    "lucky_hour": "Hora de la suerte"
+  },
+  "articles": {
+    "mint": {
+      "lead": "El banco central imprimió **{{amount}}**, el {{pct}} % de todo el dinero existente. Motivo indicado: «{{reason}}».",
+      "body": "Los precios reaccionan primero: el índice de precios saltó de {{cpiBefore}} a {{cpiAfter}} y los economistas esperan que se estabilice cerca de {{cpiLongRun}} (alrededor de un {{inflation}} % de inflación). La confianza en la moneda bajó de {{confidenceBefore}} a {{confidenceAfter}}, así que el banco central sube su tipo oficial de {{rateBefore}} a {{rateAfter}} al día.",
+      "impact": "Las acciones pierden hasta un {{shock}} de sentimiento mientras los inversores se refugian en el oro (movimiento esperado {{gold}}).",
+      "tip": "Desde hoy, el dinero de tu cartera compra menos. Tras una emisión, el oro, las acciones y los inmuebles suelen conservar mejor su valor que el efectivo."
+    },
+    "burn": {
+      "lead": "El banco central destruyó **{{amount}}** del tesoro, el {{pct}} % de la oferta monetaria.",
+      "body": "Menos dinero persiguiendo los mismos bienes alivia la presión sobre los precios. La confianza en la moneda subió de {{confidenceBefore}} a {{confidenceAfter}}; la oferta monetaria es ahora de {{supplyAfter}}.",
+      "impact": "El efectivo gana poder adquisitivo con el tiempo; los deudores notan el apretón porque el dinero escasea.",
+      "tip": "Buen momento para ahorrar: los depósitos conservan más valor real cuando la oferta se reduce."
+    },
+    "expansion": {
+      "lead": "Más jugadores, más economía: el banco central amplió la oferta monetaria en **{{amount}}** ({{pct}} %).",
+      "body": "Como creció el número de jugadores activos, la oferta de referencia subió a {{referenceSupply}}. El dinero nuevo mantiene las recompensas sin presionar los precios: el índice de precios sigue en {{cpi}}.",
+      "tip": "No hay de qué preocuparse: esta ampliación sigue al crecimiento de la población y no es inflacionaria."
+    },
+    "phase_boom": {
+      "lead": "La economía ha entrado en **auge**. La actividad es fuerte y la confianza está en {{confidence}}.",
+      "body": "Los precios están en {{cpi}}, con un {{inflation}} de inflación en la última semana y {{active}} jugadores activos en las últimas 24 horas. Los sueldos y los ingresos de los negocios van ahora a ×{{multiplier}}.",
+      "impact": "Los mercados suelen subir en los auges; ojo con el sobrecalentamiento: el tipo oficial es del {{rate}} al día.",
+      "tip": "Los turnos de trabajo y los negocios pagan más ahora mismo. Asegura beneficios antes de que cambie el ciclo."
+    },
+    "phase_expansion": {
+      "lead": "La economía se **expande**: la demanda repunta y el tesoro está sano ({{reserve}} de la oferta en reserva).",
+      "body": "El índice de precios está en {{cpi}} ({{inflation}} en 7 días) y la confianza en {{confidence}}. Los ingresos van ahora a ×{{multiplier}}.",
+      "impact": "Un clima favorable para las acciones y los nuevos negocios.",
+      "tip": "Buen momento para invertir en un negocio o mejorar tus herramientas."
+    },
+    "phase_stable": {
+      "lead": "La economía se ha **estabilizado**: precios y confianza están en equilibrio.",
+      "body": "El índice de precios está en {{cpi}} con un {{inflation}} de inflación semanal; la confianza está en {{confidence}} y el tipo oficial en el {{rate}} al día.",
+      "impact": "Mercados tranquilos: ahora los movimientos vienen de las noticias de empresas más que del ciclo económico.",
+      "tip": "Las condiciones estables premian los planes estables: depósitos y carteras diversificadas."
+    },
+    "phase_recession": {
+      "lead": "**Alerta de recesión:** la actividad cae y la confianza bajó a {{confidence}}.",
+      "body": "El índice de precios está en {{cpi}} ({{inflation}} en 7 días) y {{active}} jugadores estuvieron activos en las últimas 24 horas. Los ingresos van ahora a ×{{multiplier}}.",
+      "impact": "Las acciones sufren; el oro y el dinero en el banco suelen comportarse mejor.",
+      "tip": "Mantén un colchón de efectivo y evita préstamos arriesgados hasta que la economía se recupere."
+    },
+    "phase_crisis": {
+      "lead": "**Crisis económica:** el tesoro está bajo una fuerte presión, con solo un {{reserve}} de la oferta en reserva.",
+      "body": "La confianza se hundió hasta {{confidence}} y el índice de precios está en {{cpi}}. Las recompensas que paga el tesoro se reducen (×{{multiplier}}) y el equipo podría aprobar un estímulo.",
+      "impact": "Espera mercados volátiles e intereses más altos ({{rate}} al día).",
+      "tip": "Protege tus ahorros: el oro, un depósito bancario y los seguros te ayudan a capear la crisis."
+    },
+    "halt": {
+      "lead": "Se suspendió la cotización de **{{name}}** (`{{ticker}}`) después de que el precio se moviera un {{move}} en una hora.",
+      "body": "El cortacircuitos detuvo todas las órdenes durante {{haltMinutes}} minutos después de que el precio pasara de {{from}} a {{to}}. Las órdenes limitadas abiertas siguen en el libro.",
+      "impact": "Las suspensiones calman el pánico, pero el movimiento suele continuar, o darse la vuelta, al reanudarse la negociación.",
+      "tip": "Usa órdenes limitadas en vez de perseguir el precio cuando se reanude la cotización."
+    },
+    "sector_good": {
+      "lead": "Buenas noticias para el sector {{sector}}: **{{name}}** lidera el movimiento.",
+      "body": "Los inversores descuentan mejores resultados: el sentimiento hacia {{name}} (`{{ticker}}`) mejora en torno a un {{impact}}. La acción cotiza alrededor de {{price}}.",
+      "impact": "Otras empresas del sector {{sector}} suelen seguir el movimiento.",
+      "tip": "Quienes producen bienes del sector {{sector}} también podrían ver más demanda en el mercado de la ciudad."
+    },
+    "sector_bad": {
+      "lead": "Los problemas del sector {{sector}} lastran a **{{name}}**.",
+      "body": "El sentimiento hacia {{name}} (`{{ticker}}`) cae en torno a un {{impact}}; la acción cotiza alrededor de {{price}}.",
+      "impact": "Espera presión sobre las empresas relacionadas durante un tiempo.",
+      "tip": "Los cazagangas esperan a que se asiente el polvo; las órdenes stop protegen las posiciones abiertas."
+    },
+    "dividend": {
+      "lead": "**{{name}}** pagó {{amount}} en dividendos a {{holders}} accionistas.",
+      "body": "El pago es de {{perShare}} por acción: una rentabilidad anual de alrededor del {{yield}} con un precio cercano a {{price}}.",
+      "tip": "Los dividendos llegan a tu cartera cada semana mientras conserves las acciones."
+    },
+    "ipo": {
+      "lead": "**{{name}}** sale a bolsa: las acciones se ofrecen a {{price}}.",
+      "body": "Hay {{shares}} acciones disponibles de esta empresa del sector {{sector}}. La suscripción cierra {{ends}}; las acciones se reparten a prorrata al cerrar la oferta.",
+      "impact": "Las nuevas cotizaciones pueden moverse rápido en su primer día.",
+      "tip": "Suscríbete con /stocks antes de que cierre la oferta: lo que no se adjudique se devuelve."
+    },
+    "jackpot": {
+      "lead": "¡Un jugador consiguió el bote progresivo de **{{amount}}** en {{game}}!",
+      "body": "La tirada ganadora costó solo {{bet}}. El bote vuelve a empezar y crece de nuevo con cada tirada en las tragaperras.",
+      "tip": "Cada tirada alimenta el próximo bote, y cada ronda es demostrablemente justa."
+    },
+    "lottery": {
+      "lead": "La lotería semanal pagó **{{amount}}** a {{user}}.",
+      "body": "En la ronda n.º {{round}} se vendieron {{tickets}} boletos; el ganador tenía {{winnerTickets}}. Ya ha empezado una nueva ronda.",
+      "tip": "Más boletos dan más probabilidades, pero gasta solo lo que puedas permitirte perder."
+    },
+    "contract": {
+      "lead": "La ciudad completó su contrato de **{{item}}** con {{participants}} participantes.",
+      "body": "Como agradecimiento, todos disfrutan de {{buff}} ×{{multiplier}} durante las próximas 24 horas. Los participantes cobraron según su aportación.",
+      "tip": "Cada seis horas se abren contratos nuevos: consulta /contracts."
+    },
+    "season": {
+      "lead": "La temporada {{season}} ha terminado: ¡{{user}} se lleva la corona!",
+      "body": "Los mejores jugadores de la temporada recibieron sus premios y la siguiente temporada ha empezado con un pase nuevo.",
+      "tip": "La XP de temporada sale de casi todo lo que haces. ¡Empieza a escalar pronto!"
+    }
+  },
+  "quotes": {
+    "negative": {
+      "q1": "Cada moneda impresa hoy es un impuesto sobre los ahorros de mañana.",
+      "q2": "Los mercados perdonan mucho, pero nunca la incertidumbre.",
+      "q3": "Cuando la confianza flaquea, los precios son los primeros en notarlo.",
+      "q4": "Dolor a corto plazo: los fundamentales a largo plazo siguen siendo lo que más importa.",
+      "q5": "Aquí es donde los inversores pacientes se separan de los nerviosos."
+    },
+    "positive": {
+      "q1": "Por fin los buenos fundamentales se reflejan en las cifras.",
+      "q2": "La confianza es el estímulo más barato que existe.",
+      "q3": "Un impulso así suele atraer todavía más compradores.",
+      "q4": "Una buena semana para quien planificó con antelación.",
+      "q5": "Una demanda fuerte es la mejor señal que puede dar una economía."
+    },
+    "neutral": {
+      "q1": "No hay motivo para el pánico, ni todavía para celebrar.",
+      "q2": "Observa los datos unos días antes de actuar.",
+      "q3": "Los mercados equilibrados premian la disciplina antes que la rapidez.",
+      "q4": "La estabilidad se infravalora hasta que desaparece.",
+      "q5": "El próximo movimiento depende de lo que hagan los jugadores, no de los titulares."
+    }
+  },
+  "analysts": {
+    "a1": "Mira Kovač · Mintora Research",
+    "a2": "Tomás Ruiz · Harborline Capital",
+    "a3": "Aylin Demirci · Bosphorus Analytics",
+    "a4": "Jonah Brecht · Northgate Markets",
+    "a5": "Sana Okafor · Treasury Watch",
+    "a6": "Leo Marchetti · Copperfield Economics"
+  }
+}

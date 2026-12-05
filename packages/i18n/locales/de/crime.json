@@ -1,0 +1,90 @@
+{
+  "title": "Unterwelt",
+  "subtitle": "Hohes Risiko, hohe Beute",
+  "jailed_until": "🚔 Du sitzt bis {{until}} im Gefängnis",
+  "hint": "Gescheiterte Verbrechen kosten eine Geldstrafe und können dich ins Gefängnis bringen. Glückstränke verbessern deine Chancen.",
+  "chance": "{{pct}} Chance",
+  "choose": "Verbrechen wählen…",
+  "bail": "Kaution zahlen ({{price}})",
+  "bail_paid": "Du hast {{amount}} Kaution gezahlt und bist frei.",
+  "fined": "Geldstrafe: {{amount}}",
+  "jailed": "Im Gefängnis bis {{until}}",
+  "success_title": "Saubere Flucht!",
+  "fail_title": "Erwischt!",
+  "again": "Zurück in die Unterwelt",
+  "crimes": {
+    "pickpocket": {
+      "name": "Taschendiebstahl",
+      "desc": "Geringes Risiko, kleine Beute",
+      "success": "Du hast unbemerkt eine Geldbörse gezogen.",
+      "fail": "Das Opfer packte deinen Arm und rief die Polizei."
+    },
+    "shoplift": {
+      "name": "Ladendiebstahl",
+      "desc": "Schnapp dir Waren aus einem Laden",
+      "success": "Du bist mit einer vollen Tasche hinausspaziert.",
+      "fail": "An der Tür ging der Alarm los."
+    },
+    "hack": {
+      "name": "Firma hacken",
+      "desc": "Krypto von einem Server stehlen",
+      "success": "Du hast ein vergessenes Krypto-Wallet geleert.",
+      "fail": "Die Firewall hat dich zurückverfolgt."
+    },
+    "carjack": {
+      "name": "Auto stehlen",
+      "desc": "An eine Ausschlachtwerkstatt verkaufen",
+      "success": "Die Werkstatt hat gut bezahlt.",
+      "fail": "Das Auto hatte einen GPS-Tracker."
+    },
+    "bank_job": {
+      "name": "Banküberfall",
+      "desc": "Das große Ding",
+      "success": "Du hast den Tresor geknackt!",
+      "fail": "Die Tresortür rührte sich nicht — das SEK war schon da."
+    }
+  },
+  "rob": {
+    "success_title": "Überfall erfolgreich",
+    "fail_title": "Überfall gescheitert",
+    "success": "Du hast **{{amount}}** von {{target}} erbeutet!",
+    "fail": "{{target}} hat dich erwischt. Du hast {{fine}} Entschädigung gezahlt.",
+    "padlock": "Das Vorhängeschloss von {{target}} hat dich gestoppt. Du hast {{fine}} Entschädigung gezahlt.",
+    "insured": "Die Versicherung hat dem Opfer {{amount}} erstattet.",
+    "you_passive": "Du bist im Passivmodus. Schalte ihn in /settings aus, um andere auszurauben.",
+    "target_passive": "Diese Person ist durch den Passivmodus geschützt.",
+    "protected": "Diese Person hat einen Leibwächter.",
+    "recently": "Diese Person wurde erst kürzlich ausgeraubt. Versuche es {{until}} erneut.",
+    "poor_target": "Sie hat weniger als {{min}} in der Geldbörse.",
+    "need_cash": "Du brauchst mindestens {{min}} in deiner Geldbörse als Sicherheit."
+  },
+  "heist": {
+    "title": "Coup auf den Tresor der Zentralbank",
+    "subtitle": "Lobby schließt {{starts}}",
+    "intro": "Stell eine Crew aus 3–6 Leuten zusammen und wählt unterschiedliche Rollen — jede verschiedene Rolle erhöht die Chance.",
+    "chance": "Erfolgschance {{pct}}",
+    "hint": "Jedes Mitglied braucht 15 Energie. Scheitern: Geldstrafe + 15 Minuten Gefängnis für alle.",
+    "start": "Coup starten",
+    "won": "Coup erfolgreich!",
+    "lost": "Der Coup ist gescheitert",
+    "loot": "Beute: **{{loot}}** · jedes Mitglied erhält **{{share}}**",
+    "caught": "Alle wurden erwischt, bestraft und eingesperrt.",
+    "full": "Die Crew ist voll.",
+    "already": "Du bist bereits in dieser Crew.",
+    "need_crew": "Ihr braucht mindestens {{min}} Mitglieder.",
+    "roles": {
+      "hacker": "Hacker",
+      "driver": "Fahrer",
+      "muscle": "Muskel",
+      "lookout": "Schmiere"
+    }
+  },
+  "notify": {
+    "robbed_title": "Du wurdest ausgeraubt!",
+    "robbed": "{{robber}} hat **{{amount}}** aus deiner Geldbörse gestohlen.",
+    "defended_title": "Überfall abgewehrt",
+    "defended": "{{robber}} wollte dich ausrauben und ist gescheitert — du hast {{fine}} Entschädigung erhalten.",
+    "padlock": "Dein Vorhängeschloss hat {{robber}} gestoppt — du hast {{fine}} Entschädigung erhalten.",
+    "tip": "Bewahre Geld auf der Bank auf, kauf Vorhängeschlösser, einen Leibwächter oder eine Diebstahlversicherung."
+  }
+}

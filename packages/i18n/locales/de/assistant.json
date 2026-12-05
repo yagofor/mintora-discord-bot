@@ -1,0 +1,58 @@
+{
+  "title": "Mintora-Assistent",
+  "subtitle": "Antwort auf „{{question}}“",
+  "thinking": "Ich schaue nach…",
+  "not_found": "Dazu habe ich nichts gefunden. Versuche einen Befehl, ein Item, einen Job oder ein Thema — oder sieh in {{help}} nach.",
+  "empty": "Hallo! Erwähne mich mit einer Frage, zum Beispiel: **@{{bot}} wie verkaufe ich Weizen?** oder **@{{bot}} was ist Inflation?**",
+  "did_you_mean": "Ähnliche Antworten…",
+  "footer": "Erwähne mich mit jeder Frage zum Spiel · Antworten basieren auf Live-Spieldaten",
+  "cooldown": "Bitte nur alle paar Sekunden eine Frage.",
+  "labels": {
+    "command": "Befehl",
+    "subcommands": "Unterbefehle",
+    "rarity": "Seltenheit",
+    "shop_price": "Shoppreis",
+    "market_price": "Markt zahlt",
+    "level": "Benötigtes Level",
+    "energy": "Energie pro Schicht",
+    "pay": "Grundlohn",
+    "type": "Art",
+    "cost": "Preis",
+    "revenue": "Einnahmen",
+    "cap": "Lager",
+    "limit": "Einheiten weltweit",
+    "rent": "Miete",
+    "perk": "Bonus",
+    "egg": "Ei",
+    "price": "Aktienkurs",
+    "sector": "Sektor",
+    "dividend": "Dividendenrendite",
+    "how_to_get": "So bekommst du es",
+    "used_in": "Wird verwendet für",
+    "open": "Öffnen"
+  },
+  "sources": {
+    "shop": "Kaufe es in {{cmd}}",
+    "craft": "Stelle es in {{cmd}} her: {{inputs}}",
+    "gather": "Sammle es mit Produktionsjobs ({{work}}) oder auf Abenteuern ({{explore}})",
+    "market": "Kaufe es auf dem Stadtmarkt ({{cmd}}), wenn Spieler welche verkauft haben",
+    "crate": "In Kisten und Belohnungen zu finden"
+  },
+  "job_types": {
+    "service": "Gehalt",
+    "production": "Produziert Ressourcen"
+  },
+  "per_hour": "{{amount}} / Stunde",
+  "per_day": "{{amount}} / Tag",
+  "hours": "{{count}} Std.",
+  "economy": {
+    "title": "Die Wirtschaft gerade",
+    "phase": "Wirtschaftswetter",
+    "cpi": "Preisindex (VPI)",
+    "inflation": "Wöchentliche Inflation",
+    "rate": "Leitzins",
+    "reserve": "Reserve der Staatskasse",
+    "supply": "Geldmenge",
+    "more": "Vollständiger Bericht: {{cmd}}"
+  }
+}

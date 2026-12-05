@@ -1,0 +1,90 @@
+{
+  "title": "Yeraltı dünyası",
+  "subtitle": "Yüksek risk, yüksek ödül",
+  "jailed_until": "🚔 {{until}} hapistesin",
+  "hint": "Başarısız suçlar ceza getirir ve seni hapse atabilir. Şans iksirleri şansını artırır.",
+  "chance": "{{pct}} şans",
+  "choose": "Bir suç seç…",
+  "bail": "Kefalet öde ({{price}})",
+  "bail_paid": "{{amount}} kefalet ödedin ve serbest kaldın.",
+  "fined": "Ceza: {{amount}}",
+  "jailed": "{{until}} hapiste",
+  "success_title": "Temiz iş!",
+  "fail_title": "Yakalandın!",
+  "again": "Yeraltına dön",
+  "crimes": {
+    "pickpocket": {
+      "name": "Yankesicilik",
+      "desc": "Düşük risk, küçük ödüller",
+      "success": "Fark edilmeden bir cüzdan aşırdın.",
+      "fail": "Kurban kolunu yakaladı ve polisi çağırdı."
+    },
+    "shoplift": {
+      "name": "Mağaza hırsızlığı",
+      "desc": "Mağazadan mal kap",
+      "success": "Dolu bir çantayla çıktın.",
+      "fail": "Kapıda alarm çaldı."
+    },
+    "hack": {
+      "name": "Şirket hackle",
+      "desc": "Bir sunucudan kripto çal",
+      "success": "Unutulmuş bir kripto cüzdanını boşalttın.",
+      "fail": "Güvenlik duvarı izini sürdü."
+    },
+    "carjack": {
+      "name": "Araba çal",
+      "desc": "Parçacıya sat",
+      "success": "Parçacı iyi ödedi.",
+      "fail": "Arabada GPS takip cihazı vardı."
+    },
+    "bank_job": {
+      "name": "Banka soygunu",
+      "desc": "Büyük vurgun",
+      "success": "Kasayı patlattın!",
+      "fail": "Kasa kapısı kıpırdamadı — özel harekat geldi."
+    }
+  },
+  "rob": {
+    "success_title": "Soygun başarılı",
+    "fail_title": "Soygun başarısız",
+    "success": "{{target}} kullanıcısından **{{amount}}** soydun!",
+    "fail": "{{target}} seni yakaladı. Ona {{fine}} tazminat ödedin.",
+    "padlock": "{{target}} kullanıcısının kilidi seni durdurdu. {{fine}} tazminat ödedin.",
+    "insured": "Sigorta kurbana {{amount}} geri ödedi.",
+    "you_passive": "Pasif moddasın. Soygun yapmak için /ayarlar'dan kapat.",
+    "target_passive": "Bu oyuncu pasif modla korunuyor.",
+    "protected": "Bu oyuncunun bir koruması var.",
+    "recently": "Bu oyuncu yakın zamanda soyuldu. {{until}} tekrar dene.",
+    "poor_target": "Cüzdanında {{min}} altında para var.",
+    "need_cash": "Teminat olarak cüzdanında en az {{min}} olmalı."
+  },
+  "heist": {
+    "title": "Merkez bankası kasasına vurgun",
+    "subtitle": "Lobi {{starts}} kapanıyor",
+    "intro": "3–6 kişilik bir ekip kur ve farklı roller seç — her farklı rol şansı artırır.",
+    "chance": "Başarı şansı {{pct}}",
+    "hint": "Her üyenin 15 enerjisi olmalı. Başarısızlık: herkese ceza + 15 dakika hapis.",
+    "start": "Vurgunu başlat",
+    "won": "Vurgun başarılı!",
+    "lost": "Vurgun başarısız",
+    "loot": "Ganimet: **{{loot}}** · her üyeye **{{share}}**",
+    "caught": "Herkes yakalandı, ceza yedi ve hapse atıldı.",
+    "full": "Ekip dolu.",
+    "already": "Zaten bu ekiptesin.",
+    "need_crew": "En az {{min}} üye gerekli.",
+    "roles": {
+      "hacker": "Hacker",
+      "driver": "Şoför",
+      "muscle": "Kas gücü",
+      "lookout": "Gözcü"
+    }
+  },
+  "notify": {
+    "robbed_title": "Soyuldun!",
+    "robbed": "{{robber}} cüzdanından **{{amount}}** çaldı.",
+    "defended_title": "Soygun girişimi durduruldu",
+    "defended": "{{robber}} seni soymaya çalıştı ve başaramadı — {{fine}} tazminat aldın.",
+    "padlock": "Kilidin {{robber}} kullanıcısını durdurdu — {{fine}} tazminat aldın.",
+    "tip": "Paranı bankada tut, kilit, koruma veya hırsızlık sigortası al."
+  }
+}

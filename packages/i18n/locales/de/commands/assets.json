@@ -1,0 +1,72 @@
+{
+  "shop": {
+    "name": "laden",
+    "description": "Gegenstände, Upgrades und Kosmetik kaufen",
+    "options": {
+      "category": {
+        "name": "kategorie",
+        "description": "Eine Kategorie direkt öffnen",
+        "choices": {
+          "food": "Essen",
+          "tool": "Werkzeuge",
+          "consumable": "Verbrauchsgüter",
+          "security": "Sicherheit",
+          "diploma": "Diplome",
+          "upgrade": "Upgrades",
+          "vehicle": "Fahrzeuge",
+          "crate": "Kisten",
+          "pet_egg": "Haustier-Eier",
+          "pet_food": "Tierfutter",
+          "cosmetic": "Kosmetik",
+          "collectible": "Sammlerstücke"
+        }
+      }
+    }
+  },
+  "profile": {
+    "name": "profil",
+    "description": "Deine Profilkarte",
+    "options": {
+      "user": {
+        "name": "nutzer",
+        "description": "Einen anderen Spieler anzeigen"
+      }
+    }
+  },
+  "View profile": {
+    "name": "Profil ansehen"
+  },
+  "Send money": {
+    "name": "Geld senden"
+  },
+  "pet": {
+    "name": "haustier",
+    "description": "Haustiere adoptieren und versorgen"
+  },
+  "property": {
+    "name": "immobilien",
+    "description": "Immobilien mit begrenztem Angebot"
+  },
+  "business": {
+    "name": "unternehmen",
+    "description": "Führe Unternehmen, die auch ohne dich verdienen"
+  },
+  "auction": {
+    "name": "auktion",
+    "description": "Auktionshaus der Spieler"
+  },
+  "trade": {
+    "name": "tausch",
+    "description": "Tausche Gegenstände und Münzen mit einem Spieler",
+    "options": {
+      "user": {
+        "name": "nutzer",
+        "description": "Mit wem du tauschen willst"
+      }
+    }
+  },
+  "referral": {
+    "name": "einladen",
+    "description": "Lade Freunde ein und verdiene Belohnungen"
+  }
+}

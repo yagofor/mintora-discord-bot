@@ -1,0 +1,514 @@
+{
+  "stone": {
+    "name": "Pierre",
+    "desc": "Roche ordinaire. Sert à faire du verre."
+  },
+  "coal": {
+    "name": "Charbon",
+    "desc": "Combustible pour fondre les minerais."
+  },
+  "copper_ore": {
+    "name": "Minerai de cuivre",
+    "desc": "Devient du fil de cuivre."
+  },
+  "iron_ore": {
+    "name": "Minerai de fer",
+    "desc": "Fonds-le en lingots de fer."
+  },
+  "silver_ore": {
+    "name": "Minerai d'argent",
+    "desc": "Un minerai brillant et précieux."
+  },
+  "gold_ore": {
+    "name": "Minerai d'or",
+    "desc": "Se raffine en lingots d'or — le monde n'en contient qu'une quantité limitée."
+  },
+  "raw_gem": {
+    "name": "Gemme brute",
+    "desc": "Taille-la pour révéler sa valeur."
+  },
+  "ancient_relic": {
+    "name": "Relique ancienne",
+    "desc": "Une trouvaille inestimable venue des profondeurs."
+  },
+  "wheat": {
+    "name": "Blé",
+    "desc": "Se moud en farine."
+  },
+  "potato": {
+    "name": "Pomme de terre",
+    "desc": "Parfaite pour les frites."
+  },
+  "carrot": {
+    "name": "Carotte",
+    "desc": "Croquante et saine."
+  },
+  "corn": {
+    "name": "Maïs",
+    "desc": "De doux grains dorés."
+  },
+  "tomato": {
+    "name": "Tomate",
+    "desc": "Indispensable pour la pizza et la salade."
+  },
+  "strawberry": {
+    "name": "Fraise",
+    "desc": "De douces baies pour les gâteaux."
+  },
+  "coffee_bean": {
+    "name": "Grain de café",
+    "desc": "Torréfie-le pour le meilleur café."
+  },
+  "golden_apple": {
+    "name": "Pomme dorée",
+    "desc": "Une récolte légendaire."
+  },
+  "junk": {
+    "name": "Vieille botte",
+    "desc": "Quelqu'un l'a perdue. Ça ne vaut presque rien."
+  },
+  "sardine": {
+    "name": "Sardine",
+    "desc": "Petite mais savoureuse."
+  },
+  "trout": {
+    "name": "Truite",
+    "desc": "La star des rivières."
+  },
+  "salmon": {
+    "name": "Saumon",
+    "desc": "Parfait pour les sushis."
+  },
+  "tuna": {
+    "name": "Thon",
+    "desc": "Un puissant poisson du large."
+  },
+  "octopus": {
+    "name": "Poulpe",
+    "desc": "Huit bras, prix élevé."
+  },
+  "pearl": {
+    "name": "Perle",
+    "desc": "Trouvée dans une huître rare."
+  },
+  "golden_fish": {
+    "name": "Poisson doré",
+    "desc": "La légende dit qu'il exauce les vœux."
+  },
+  "log": {
+    "name": "Bûche",
+    "desc": "Du bois de base."
+  },
+  "pine_log": {
+    "name": "Bûche de pin",
+    "desc": "Légère et parfumée."
+  },
+  "oak_log": {
+    "name": "Bûche de chêne",
+    "desc": "Un bois dur et solide."
+  },
+  "birch_log": {
+    "name": "Bûche de bouleau",
+    "desc": "Pâle et élégante."
+  },
+  "resin": {
+    "name": "Résine",
+    "desc": "Une sève collante."
+  },
+  "ebony_log": {
+    "name": "Bûche d'ébène",
+    "desc": "Un bois noir et rare."
+  },
+  "ancient_wood": {
+    "name": "Bois ancestral",
+    "desc": "Issu d'un arbre millénaire."
+  },
+  "plank": {
+    "name": "Planche",
+    "desc": "Du bois travaillé pour construire."
+  },
+  "glass": {
+    "name": "Verre",
+    "desc": "De la pierre fondue, claire comme le cristal."
+  },
+  "iron_ingot": {
+    "name": "Lingot de fer",
+    "desc": "Du fer fondu."
+  },
+  "steel": {
+    "name": "Acier",
+    "desc": "Fer et charbon réunis — l'industrie l'adore."
+  },
+  "copper_wire": {
+    "name": "Fil de cuivre",
+    "desc": "Indispensable pour l'électronique."
+  },
+  "silver_ingot": {
+    "name": "Lingot d'argent",
+    "desc": "De l'argent pur."
+  },
+  "gold_bar": {
+    "name": "Lingot d'or",
+    "desc": "Peut être raffiné en grammes d'or échangeables."
+  },
+  "cut_gem": {
+    "name": "Gemme taillée",
+    "desc": "Une pierre polie et éclatante."
+  },
+  "flour": {
+    "name": "Farine",
+    "desc": "Pour le pain, la pizza et les gâteaux."
+  },
+  "roasted_coffee": {
+    "name": "Café torréfié",
+    "desc": "Les cafés le paient cher."
+  },
+  "circuit": {
+    "name": "Circuit imprimé",
+    "desc": "Un composant high-tech."
+  },
+  "furniture": {
+    "name": "Meubles",
+    "desc": "Faits main et précieux."
+  },
+  "jewelry": {
+    "name": "Bijoux",
+    "desc": "Un chef-d'œuvre de gemmes et d'argent."
+  },
+  "apple": {
+    "name": "Pomme",
+    "desc": "Un en-cas rapide. +8 d'énergie."
+  },
+  "bread": {
+    "name": "Pain",
+    "desc": "Tout juste sorti du four. +14 d'énergie."
+  },
+  "fries": {
+    "name": "Frites",
+    "desc": "Croustillantes. +16 d'énergie."
+  },
+  "salad": {
+    "name": "Salade",
+    "desc": "Saine et fraîche. +22 d'énergie."
+  },
+  "coffee_cup": {
+    "name": "Café",
+    "desc": "+18 d'énergie et un petit bonus d'XP."
+  },
+  "fish_sandwich": {
+    "name": "Sandwich au poisson",
+    "desc": "+32 d'énergie."
+  },
+  "pizza": {
+    "name": "Pizza",
+    "desc": "+40 d'énergie."
+  },
+  "sushi": {
+    "name": "Sushi",
+    "desc": "+55 d'énergie."
+  },
+  "strawberry_cake": {
+    "name": "Fraisier",
+    "desc": "+50 d'énergie."
+  },
+  "energy_drink": {
+    "name": "Boisson énergisante",
+    "desc": "+60 d'énergie, peut dépasser ton maximum."
+  },
+  "golden_feast": {
+    "name": "Festin doré",
+    "desc": "+100 d'énergie, peut dépasser ton maximum."
+  },
+  "certificate_trading": {
+    "name": "Certificat de commerce",
+    "desc": "Débloque le métier de négociant."
+  },
+  "diploma_cs": {
+    "name": "Diplôme d'informatique",
+    "desc": "Débloque le métier de développeur."
+  },
+  "diploma_law": {
+    "name": "Diplôme de droit",
+    "desc": "Débloque le métier d'avocat."
+  },
+  "diploma_medicine": {
+    "name": "Diplôme de médecine",
+    "desc": "Débloque le métier de médecin."
+  },
+  "xp_boost": {
+    "name": "Boost d'XP",
+    "desc": "XP doublée pendant 1 heure."
+  },
+  "work_boost": {
+    "name": "Boost de travail",
+    "desc": "+50 % de salaire pendant 1 heure."
+  },
+  "luck_potion": {
+    "name": "Potion de chance",
+    "desc": "Meilleures trouvailles rares et chances de crime pendant 30 minutes."
+  },
+  "energy_potion": {
+    "name": "Potion d'énergie",
+    "desc": "+50 d'énergie, peut dépasser ton maximum."
+  },
+  "streak_freeze": {
+    "name": "Gel de série",
+    "desc": "Protège ta série quotidienne pour un jour manqué."
+  },
+  "lawyer_card": {
+    "name": "Carte d'avocat",
+    "desc": "Sors de prison instantanément."
+  },
+  "padlock": {
+    "name": "Cadenas",
+    "desc": "Bloque une tentative de vol."
+  },
+  "bodyguard": {
+    "name": "Garde du corps",
+    "desc": "Personne ne peut te voler pendant 24 heures."
+  },
+  "bank_card_silver": {
+    "name": "Carte bancaire argent",
+    "desc": "Plus de capacité bancaire."
+  },
+  "bank_card_gold": {
+    "name": "Carte bancaire or",
+    "desc": "Beaucoup plus de capacité bancaire."
+  },
+  "bank_card_platinum": {
+    "name": "Carte bancaire platine",
+    "desc": "Une capacité bancaire énorme."
+  },
+  "bank_card_black": {
+    "name": "Carte noire",
+    "desc": "Pour les ultra-riches."
+  },
+  "energy_core": {
+    "name": "Noyau d'énergie",
+    "desc": "+20 d'énergie max de façon permanente (jusqu'à 5)."
+  },
+  "quest_slot": {
+    "name": "Emplacement de quête",
+    "desc": "+1 quête quotidienne de façon permanente (jusqu'à 2)."
+  },
+  "business_license": {
+    "name": "Licence commerciale",
+    "desc": "+1 emplacement d'entreprise (jusqu'à 3)."
+  },
+  "auto_manager": {
+    "name": "Gérant automatique",
+    "desc": "Récupère automatiquement les recettes de tes entreprises pendant 7 jours."
+  },
+  "bg_midnight": {
+    "name": "Fond Minuit",
+    "desc": "Fond de profil."
+  },
+  "bg_ocean": {
+    "name": "Fond Océan",
+    "desc": "Fond de profil."
+  },
+  "bg_forest": {
+    "name": "Fond Forêt",
+    "desc": "Fond de profil."
+  },
+  "bg_sunset": {
+    "name": "Fond Coucher de soleil",
+    "desc": "Fond de profil."
+  },
+  "bg_sakura": {
+    "name": "Fond Sakura",
+    "desc": "Fond de profil."
+  },
+  "bg_neon": {
+    "name": "Fond Néon",
+    "desc": "Fond de profil."
+  },
+  "bg_gold": {
+    "name": "Fond Doré",
+    "desc": "Fond de profil."
+  },
+  "bg_galaxy": {
+    "name": "Fond Galaxie",
+    "desc": "Fond de profil."
+  },
+  "title_hustler": {
+    "name": "Titre : Débrouillard",
+    "desc": "Titre de profil."
+  },
+  "title_investor": {
+    "name": "Titre : Investisseur",
+    "desc": "Titre de profil."
+  },
+  "title_gambler": {
+    "name": "Titre : Flambeur",
+    "desc": "Titre de profil."
+  },
+  "title_tycoon": {
+    "name": "Titre : Tycoon",
+    "desc": "Titre de profil."
+  },
+  "title_mogul": {
+    "name": "Titre : Nabab",
+    "desc": "Titre de profil."
+  },
+  "bicycle": {
+    "name": "Vélo",
+    "desc": "+10 % de salaire de coursier. Perd de la valeur avec le temps."
+  },
+  "scooter": {
+    "name": "Scooter",
+    "desc": "+20 % de salaire de coursier. Perd de la valeur avec le temps."
+  },
+  "sedan": {
+    "name": "Berline",
+    "desc": "Livraisons et échanges plus rapides. Perd de la valeur avec le temps."
+  },
+  "sports_car": {
+    "name": "Voiture de sport",
+    "desc": "Un symbole de statut qui booste tes métiers."
+  },
+  "supercar": {
+    "name": "Supercar",
+    "desc": "Le moyen le plus rapide de frimer."
+  },
+  "yacht": {
+    "name": "Yacht",
+    "desc": "Les pêcheurs gagnent plus. Le luxe absolu."
+  },
+  "crate_common": {
+    "name": "Caisse commune",
+    "desc": "Des surprises au hasard."
+  },
+  "crate_rare": {
+    "name": "Caisse rare",
+    "desc": "De meilleures récompenses au hasard."
+  },
+  "crate_epic": {
+    "name": "Caisse épique",
+    "desc": "De superbes récompenses à l'intérieur."
+  },
+  "crate_legendary": {
+    "name": "Caisse légendaire",
+    "desc": "Les meilleures récompenses."
+  },
+  "crate_seasonal": {
+    "name": "Caisse de saison",
+    "desc": "Des récompenses de saison exclusives."
+  },
+  "egg_common": {
+    "name": "Œuf de compagnon",
+    "desc": "Donne naissance à un compagnon commun."
+  },
+  "egg_rare": {
+    "name": "Œuf de compagnon rare",
+    "desc": "Donne naissance à un compagnon rare."
+  },
+  "egg_legendary": {
+    "name": "Œuf de dragon",
+    "desc": "Quelque chose de légendaire se cache à l'intérieur."
+  },
+  "pet_food": {
+    "name": "Nourriture pour compagnon",
+    "desc": "Nourrit ton compagnon."
+  },
+  "pet_treat": {
+    "name": "Friandise",
+    "desc": "Rend ton compagnon heureux et lui donne de l'XP."
+  },
+  "trophy_genesis": {
+    "name": "Trophée Genèse",
+    "desc": "Il n'en existera jamais que 500."
+  },
+  "crown_founder": {
+    "name": "Couronne du fondateur",
+    "desc": "Il n'en existera jamais que 100."
+  },
+  "statue_mint": {
+    "name": "Statue Mint",
+    "desc": "Il n'en existera jamais que 1 000."
+  },
+  "season_relic": {
+    "name": "Relique de saison",
+    "desc": "La preuve que tu as conquis une saison."
+  },
+  "pickaxe_t1": {
+    "name": "Pioche en bois",
+    "desc": "Nécessaire pour miner. Niveau 1."
+  },
+  "pickaxe_t2": {
+    "name": "Pioche en pierre",
+    "desc": "Nécessaire pour miner. Niveau 2."
+  },
+  "pickaxe_t3": {
+    "name": "Pioche en fer",
+    "desc": "Nécessaire pour miner. Niveau 3."
+  },
+  "pickaxe_t4": {
+    "name": "Pioche en diamant",
+    "desc": "Nécessaire pour miner. Niveau 4."
+  },
+  "pickaxe_t5": {
+    "name": "Pioche mythique",
+    "desc": "Nécessaire pour miner. Niveau 5."
+  },
+  "rod_t1": {
+    "name": "Canne à pêche en bois",
+    "desc": "Nécessaire pour pêcher. Niveau 1."
+  },
+  "rod_t2": {
+    "name": "Canne à pêche en pierre",
+    "desc": "Nécessaire pour pêcher. Niveau 2."
+  },
+  "rod_t3": {
+    "name": "Canne à pêche en fer",
+    "desc": "Nécessaire pour pêcher. Niveau 3."
+  },
+  "rod_t4": {
+    "name": "Canne à pêche en diamant",
+    "desc": "Nécessaire pour pêcher. Niveau 4."
+  },
+  "rod_t5": {
+    "name": "Canne à pêche mythique",
+    "desc": "Nécessaire pour pêcher. Niveau 5."
+  },
+  "axe_t1": {
+    "name": "Hache en bois",
+    "desc": "Nécessaire pour bûcheronner. Niveau 1."
+  },
+  "axe_t2": {
+    "name": "Hache en pierre",
+    "desc": "Nécessaire pour bûcheronner. Niveau 2."
+  },
+  "axe_t3": {
+    "name": "Hache en fer",
+    "desc": "Nécessaire pour bûcheronner. Niveau 3."
+  },
+  "axe_t4": {
+    "name": "Hache en diamant",
+    "desc": "Nécessaire pour bûcheronner. Niveau 4."
+  },
+  "axe_t5": {
+    "name": "Hache mythique",
+    "desc": "Nécessaire pour bûcheronner. Niveau 5."
+  },
+  "hoe_t1": {
+    "name": "Houe en bois",
+    "desc": "Nécessaire pour cultiver. Niveau 1."
+  },
+  "hoe_t2": {
+    "name": "Houe en pierre",
+    "desc": "Nécessaire pour cultiver. Niveau 2."
+  },
+  "hoe_t3": {
+    "name": "Houe en fer",
+    "desc": "Nécessaire pour cultiver. Niveau 3."
+  },
+  "hoe_t4": {
+    "name": "Houe en diamant",
+    "desc": "Nécessaire pour cultiver. Niveau 4."
+  },
+  "hoe_t5": {
+    "name": "Houe mythique",
+    "desc": "Nécessaire pour cultiver. Niveau 5."
+  }
+}

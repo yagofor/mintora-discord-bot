@@ -1,0 +1,305 @@
+{
+  "template": {
+    "roles": {
+      "staff": "Mintora Ekibi",
+      "champion": "Sezon Şampiyonu",
+      "top10": "İlk 10",
+      "supporter": "Destekçi",
+      "level_100": "Seviye 100",
+      "level_75": "Seviye 75+",
+      "level_50": "Seviye 50+",
+      "level_25": "Seviye 25+",
+      "level_10": "Seviye 10+",
+      "verified": "Doğrulanmış",
+      "ping_giveaways": "Çekiliş bildirimi",
+      "ping_events": "Etkinlik bildirimi",
+      "ping_news": "Haber bildirimi",
+      "ping_updates": "Güncelleme bildirimi",
+      "lang_tr": "Türkçe",
+      "lang_en": "English",
+      "lang_de": "Deutsch",
+      "lang_es": "Español",
+      "lang_fr": "Français",
+      "lang_pt": "Português",
+      "lang_ru": "Русский"
+    },
+    "categories": {
+      "info": "✦ BAŞLANGIÇ",
+      "community": "✦ TOPLULUK",
+      "lounges": "✦ GLOBAL SALONLAR",
+      "economy": "✦ MINTORA EKONOMİSİ",
+      "help": "✦ YARDIM MASASI",
+      "staff": "✦ EKİP",
+      "stats": "✦ CANLI İSTATİSTİK"
+    },
+    "channels": {
+      "rules": "📜┃kurallar",
+      "announcements": "📣┃duyurular",
+      "changelog": "🛠️┃değişiklikler",
+      "welcome": "👋┃hoş-geldin",
+      "roles": "🎭┃roller",
+      "general": "🌍┃global-sohbet",
+      "commands": "🤖┃bot-komutları",
+      "suggestions": "💡┃öneriler",
+      "giveaways": "🎉┃çekilişler",
+      "events": "🎮┃etkinlikler",
+      "news": "📰┃ekonomi-haberleri",
+      "leaderboard": "🏆┃sıralama",
+      "tickets": "🎫┃destek",
+      "guide": "🧭┃komut-rehberi",
+      "modlog": "🛡️┃mod-kayıt",
+      "appeals": "⚖️┃itirazlar",
+      "status": "📟┃bot-durumu",
+      "stat_players": "👥 Oyuncu: …",
+      "stat_servers": "🌍 Sunucu: …",
+      "stat_cpi": "📈 Enflasyon: …",
+      "lounge_en": "🇬🇧┃english",
+      "lounge_tr": "🇹🇷┃türkçe",
+      "lounge_de": "🇩🇪┃deutsch",
+      "lounge_es": "🇪🇸┃español",
+      "lounge_fr": "🇫🇷┃français",
+      "lounge_pt": "🇧🇷┃português",
+      "lounge_ru": "🇷🇺┃русский"
+    },
+    "topics": {
+      "rules": "Sunucu kuralları — topluluğu açmak için burada doğrula.",
+      "announcements": "Resmî duyurular.",
+      "changelog": "Botun tüm güncellemeleri.",
+      "welcome": "Yeni üyeler.",
+      "roles": "Bildirim ve dil rollerini seç.",
+      "general": "Ortak dilde global sohbet. Diğer tüm dillerin kendi salonu var.",
+      "commands": "Botu burada kullan.",
+      "suggestions": "Bot için fikirler.",
+      "giveaways": "Otomatik çekilişler — tek tıkla katıl.",
+      "events": "Canlı etkinlikler: bilgi yarışması, boss savaşları, açık artırmalar ve daha fazlası.",
+      "news": "Ekonomi manşetleri ve günlük rapor.",
+      "leaderboard": "Canlı global sıralamalar.",
+      "tickets": "Özel bir destek talebi aç.",
+      "guide": "Tüm komutlar bir bakışta.",
+      "modlog": "Moderasyon kaydı.",
+      "appeals": "Ban itirazları.",
+      "status": "Shard ve iş durumu.",
+      "lounge_en": "🇬🇧 English salonu — senin dilini konuşan oyuncularla sohbet et.",
+      "lounge_tr": "🇹🇷 Türkçe salonu — senin dilini konuşan oyuncularla sohbet et.",
+      "lounge_de": "🇩🇪 Deutsch salonu — senin dilini konuşan oyuncularla sohbet et.",
+      "lounge_es": "🇪🇸 Español salonu — senin dilini konuşan oyuncularla sohbet et.",
+      "lounge_fr": "🇫🇷 Français salonu — senin dilini konuşan oyuncularla sohbet et.",
+      "lounge_pt": "🇧🇷 Português salonu — senin dilini konuşan oyuncularla sohbet et.",
+      "lounge_ru": "🇷🇺 Русский salonu — senin dilini konuşan oyuncularla sohbet et."
+    }
+  },
+  "panels": {
+    "rules": {
+      "title": "{{bot}} sunucusuna hoş geldin",
+      "items": {
+        "respect": "Saygılı ol. Taciz, nefret söylemi ve ayrımcılık yasak.",
+        "no_spam": "Spam, flood ve aşırı etiketleme yasak.",
+        "no_ads": "İzinsiz reklam ve davet bağlantısı yasak.",
+        "no_trading": "Oyun parasının gerçek bir değeri yoktur — asla gerçek parayla ya da eşyayla takas etme.",
+        "languages": "Ortak kanallarda {{language}} kullan. Her dil kendi salonunda serbest.",
+        "staff": "Ekibin uyarılarına uy. Ban itirazları destek talebiyle yapılır."
+      },
+      "verify_hint": "Doğrulanmak için butona bas — tek seferlik hoş geldin bonusu alırsın ve dil salonun otomatik açılır.",
+      "verify": "Kuralları kabul ediyorum",
+      "subtitle": "Global ekonomi topluluğu · {{count}} dil",
+      "intro": "Tüm sunucuların paylaştığı tek bir ekonomi: sınırlı para arzı, gerçek bir merkez bankası ve dünyanın her yerinden oyuncular. Kuralları oku, doğrulan ve aramıza katıl.",
+      "global": "**Dil salonları:** {{lounges}}"
+    },
+    "roles": {
+      "title": "Rollerini seç",
+      "pings": "Bildirimler…",
+      "languages": "Diller…",
+      "descriptions": {
+        "ping_giveaways": "Yeni çekilişler",
+        "ping_events": "Canlı etkinlikler",
+        "ping_news": "Önemli ekonomi haberleri",
+        "ping_updates": "Bot güncellemeleri",
+        "lang_tr": "Türkçe konuşuyorum",
+        "lang_en": "İngilizce konuşuyorum",
+        "lang_de": "Almanca konuşuyorum",
+        "lang_es": "İspanyolca konuşuyorum",
+        "lang_fr": "Fransızca konuşuyorum",
+        "lang_pt": "Portekizce konuşuyorum",
+        "lang_ru": "Rusça konuşuyorum"
+      },
+      "subtitle": "Bildirimler ve diller — istediğin zaman değiştir",
+      "pings_hint": "**Bildirimler** — sadece ilgilendiğin şeyler için etiketlen.",
+      "languages_hint": "**Diller** — seçtiğin her dil kendi salonunu açar."
+    },
+    "tickets": {
+      "title": "Yardım mı lazım?",
+      "body": "Özel bir destek talebi aç — yalnızca sen ve ekip görebilir.",
+      "choose": "Konu nedir?",
+      "subtitle": "Gizli · sadece sen ve ekip",
+      "languages": "İstediğin dilde yaz — senin dilinde ya da İngilizce yanıtlarız."
+    },
+    "guide": {
+      "title": "{{bot}} komut rehberi",
+      "sections": {
+        "start": "Başlangıç",
+        "earn": "Kazan",
+        "money": "Para ve piyasalar",
+        "play": "Oyna",
+        "grow": "İlerleme",
+        "own": "Sahip ol"
+      },
+      "hint": "Komutlar kendi dilinde görünür. Ödüllü rehber tur için /start ile başla.",
+      "subtitle": "Tüm komutlar gruplu — adlar senin dilinde görünür"
+    },
+    "translate": "🌐 Başka bir dilde oku…"
+  },
+  "verify": {
+    "already": "Zaten doğrulanmışsın.",
+    "done": "Doğrulandın — topluluğa hoş geldin!",
+    "bonus": "Hoş geldin bonusu: {{amount}}",
+    "too_new": "Discord hesabın en az {{days}} günlük olmalı. Lütfen daha sonra tekrar gel.",
+    "lounge": "Dil salonun açıldı: {{channel}}"
+  },
+  "roles": {
+    "updated": "Rollerin: {{roles}}",
+    "cleared": "Roller kaldırıldı."
+  },
+  "tickets": {
+    "categories": {
+      "help": "Yardım",
+      "bug": "Hata bildirimi",
+      "appeal": "Ban itirazı",
+      "report": "Oyuncu şikâyeti",
+      "other": "Diğer"
+    },
+    "descriptions": {
+      "help": "Botla ilgili sorular",
+      "bug": "Bir şey bozuk",
+      "appeal": "Bot banına itiraz",
+      "report": "Hile, dolandırıcılık, kötüye kullanım",
+      "other": "Diğer her şey"
+    },
+    "card_title": "Talep #{{id}} · {{category}}",
+    "opened_by": "Açan",
+    "subject": "Konu",
+    "subject_placeholder": "Kısa özet",
+    "details": "Ayrıntılar",
+    "status": "Durum",
+    "reason": "Sebep",
+    "statuses": {
+      "open": "Açık",
+      "claimed": "İlgileniliyor",
+      "closed": "Kapalı"
+    },
+    "claim": "Üstlen",
+    "close": "Kapat",
+    "transcript": "Döküm",
+    "opened": "Talebin açıldı: {{channel}}",
+    "transcript_ready": "Döküm hazır.",
+    "closed_log": "{{user}} kullanıcısının #{{id}} numaralı talebi {{by}} tarafından kapatıldı.",
+    "rate_title": "#{{id}} numaralı talep nasıldı?",
+    "rate_body": "Aldığın desteği puanla.",
+    "rated": "Geri bildirimin için teşekkürler! {{stars}}",
+    "errors": {
+      "too_many": "Zaten {{max}} açık talebin var.",
+      "closed": "Bu talep zaten kapalı.",
+      "not_found": "Talep bulunamadı."
+    }
+  },
+  "welcome": {
+    "title": "Hoş geldin, {{user}}!",
+    "body": "{{user}} sunucuya katıldı. {{rules}} kanalını oku ve her şeyi açmak için doğrula.",
+    "card_subtitle": "{{count}}. üye",
+    "dm_title": "{{bot}} sunucusuna hoş geldin!",
+    "dm_body": "Topluluğu açmak ve tek seferlik hoş geldin bonusunu almak için {{verify}} kanalında doğrula.",
+    "dm_start": "İlk komutlar"
+  },
+  "boost": {
+    "title": "Boost için teşekkürler!",
+    "body": "{{user}} sunucuyu boostladı ve Destekçi oldu 💜"
+  },
+  "raid": {
+    "title": "Raid tespit edildi",
+    "body": "Kısa sürede çok fazla katılım — doğrulama seviyesi {{minutes}} dakikalığına en yükseğe çıkarıldı. {{staff}}"
+  },
+  "automod": {
+    "presets": "Küfür ve hakaret",
+    "spam": "Spam",
+    "mentions": "Etiket spamı",
+    "invites": "Davet bağlantıları",
+    "logged": "AutoMod {{user}} için devreye girdi · {{rule}}"
+  },
+  "admin": {
+    "setup_done": "Destek sunucusu hazır",
+    "setup_counts": "{{created}} oluşturuldu · {{reused}} yeniden kullanıldı (hiçbir şey silinmedi)",
+    "automod_done": "AutoMod kuralları",
+    "status_title": "Destek sunucusu durumu",
+    "status_counts": "Kanallar {{channels}}/{{totalChannels}} · roller {{roles}}/{{totalRoles}}"
+  },
+  "errors": {
+    "wrong_guild": "Bu yalnızca destek sunucusunda çalışır.",
+    "not_set_up": "Destek sunucusu henüz kurulmadı (/admin support setup).",
+    "not_found": "Bu gönderi artık mevcut değil."
+  },
+  "giveaways": {
+    "winners": "{{count}} kazanan",
+    "ends": "{{when}} bitiyor",
+    "ended": "{{when}} bitti",
+    "entries": "{{count}} katılım",
+    "requirements": "Seviye {{level}} ve {{days}} günlük hesap gerekir",
+    "no_entries": "Bu çekilişe kimse katılmadı.",
+    "booster_hint": "Sunucu booster’ları çift katılım hakkı kazanır",
+    "join": "Katıl",
+    "reroll": "Yeniden çek",
+    "joined": "Katıldın! Katılım hakkı: ×{{weight}}. Ayrılmak için tekrar bas.",
+    "left": "Çekilişten ayrıldın.",
+    "rerolled": "Yeni kazanan(lar): {{users}}",
+    "congrats": "🎉 Tebrikler {{users}} — **{{title}}** çekilişini kazandınız! Ödül cüzdanınızda.",
+    "started": "#{{id}} numaralı çekiliş başladı.",
+    "ended_manual": "Çekiliş {{count}} kazananla bitti.",
+    "titles": {
+      "daily": "Günlük çekiliş",
+      "weekly": "Haftalık mega çekiliş",
+      "milestone": "{{milestone}} sunucu kutlaması"
+    },
+    "errors": {
+      "no_prize": "Çekilişin bir ödülü olmalı.",
+      "over": "Bu çekiliş sona erdi.",
+      "not_ended": "Çekiliş henüz bitmedi.",
+      "level": "Katılmak için {{level}}. seviye gerekir.",
+      "account": "Katılmak için Discord hesabın {{days}} günlük olmalı."
+    }
+  },
+  "events": {
+    "none_running": "Şu an çalışan bir etkinlik yok.",
+    "ended_manual": "Etkinlik bitirildi.",
+    "started": "{{type}} başladı.",
+    "errors": {
+      "unavailable": "Bu etkinlik şu an kullanılamıyor.",
+      "over": "Bu etkinlik sona erdi.",
+      "answered": "Zaten katıldın.",
+      "taken": "Biri senden hızlıydı!",
+      "cooldown": "Nefeslen — {{when}} tekrar saldır.",
+      "bid_low": "En az {{min}} teklif ver.",
+      "already_highest": "En yüksek teklif zaten senin."
+    }
+  },
+  "live": {
+    "leaderboard_title": "Canlı sıralama",
+    "updated": "{{when}} güncellendi",
+    "report_title": "Günlük ekonomi raporu",
+    "report": {
+      "supply": "Para arzı",
+      "cpi": "TÜFE",
+      "rate": "Politika faizi",
+      "day": "gün",
+      "treasury": "Hazine",
+      "phase": "Ekonomi"
+    },
+    "status_title": "Bot durumu",
+    "no_shards": "Henüz rapor veren shard yok.",
+    "jobs_ok": "Tüm arka plan işleri sağlıklı",
+    "changelog_title": "Mintora {{version}} yayında",
+    "changelog_body": "Yeni bir sürüm yayınlandı. Ayrıntılar için /botinfo.",
+    "stats": {
+      "players": "👥 Oyuncu: {{count}}",
+      "servers": "🌍 Sunucu: {{count}}",
+      "inflation": "📈 Enflasyon (7g): {{value}}"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "work": {
+    "name": "travailler",
+    "description": "Fais un service dans ton métier (mini-jeu interactif)"
+  },
+  "job": {
+    "name": "métier",
+    "description": "Parcours les métiers, postule et gère ta carrière"
+  },
+  "energy": {
+    "name": "énergie",
+    "description": "Consulte ton énergie et mange quelque chose"
+  },
+  "market": {
+    "name": "marché",
+    "description": "Marché de la ville : vends des ressources, achète des matériaux",
+    "sub": {
+      "view": {
+        "name": "prix",
+        "description": "Consulter les prix",
+        "options": {
+          "category": {
+            "name": "catégorie",
+            "description": "Catégorie",
+            "choices": {
+              "resource": "Ressources",
+              "material": "Matériaux",
+              "food": "Nourriture"
+            }
+          }
+        }
+      },
+      "sell": {
+        "name": "vendre",
+        "description": "Vendre un objet à la ville",
+        "options": {
+          "item": {
+            "name": "objet",
+            "description": "Objet à vendre"
+          },
+          "quantity": {
+            "name": "quantité",
+            "description": "Quantité ou « tout » (par défaut : tout)"
+          }
+        }
+      },
+      "buy": {
+        "name": "acheter",
+        "description": "Acheter à l'entrepôt de la ville",
+        "options": {
+          "item": {
+            "name": "objet",
+            "description": "Objet à acheter"
+          },
+          "quantity": {
+            "name": "quantité",
+            "description": "Quantité"
+          }
+        }
+      }
+    }
+  },
+  "craft": {
+    "name": "fabriquer",
+    "description": "Fabrique des biens à partir de tes ressources"
+  },
+  "contracts": {
+    "name": "contrats",
+    "description": "Contrats mondiaux de la ville auxquels tout le monde participe"
+  },
+  "explore": {
+    "name": "explorer",
+    "description": "Pars pour une courte aventure à choix"
+  },
+  "inventory": {
+    "name": "inventaire",
+    "description": "Tes objets",
+    "options": {
+      "user": {
+        "name": "joueur",
+        "description": "Voir l'inventaire de quelqu'un d'autre"
+      }
+    }
+  },
+  "use": {
+    "name": "utiliser",
+    "description": "Utilise, mange ou ouvre un objet",
+    "options": {
+      "item": {
+        "name": "objet",
+        "description": "Objet à utiliser"
+      },
+      "quantity": {
+        "name": "quantité",
+        "description": "Combien (1 par défaut)"
+      }
+    }
+  }
+}

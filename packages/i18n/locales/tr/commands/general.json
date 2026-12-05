@@ -1,0 +1,28 @@
+{
+  "help": {
+    "name": "yardım",
+    "description": "Mintora'nın nasıl çalıştığını öğren ve tüm komutlara göz at",
+    "options": {
+      "topic": {
+        "name": "konu",
+        "description": "Doğrudan bir konuya git",
+        "choices": {
+          "start": "Başlarken",
+          "money": "Para sistemi",
+          "work": "İş ve kariyer",
+          "market": "Pazar ve üretim",
+          "bank": "Banka ve transferler",
+          "invest": "Yatırım",
+          "casino": "Kumarhane",
+          "progress": "İlerleme ve ödüller",
+          "shop": "Mağaza ve varlıklar",
+          "crime": "Suç",
+          "settings": "Profil ve ayarlar"
+        }
+      }
+    }
+  },
+  "settings": { "name": "ayarlar", "description": "Dil, bildirimler, gizlilik ve PvP" },
+  "server": { "name": "sunucu", "description": "Yöneticiler için sunucu ayarları" },
+  "start": { "name": "başla", "description": "Başlangıç ödüllü etkileşimli eğitim" }
+}

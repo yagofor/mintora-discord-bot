@@ -1,0 +1,99 @@
+{
+  "work": {
+    "name": "trabalhar",
+    "description": "Faça um turno na sua profissão (minijogo interativo)"
+  },
+  "job": {
+    "name": "profissão",
+    "description": "Veja profissões, candidate-se e gerencie sua carreira"
+  },
+  "energy": {
+    "name": "energia",
+    "description": "Veja sua energia e coma algo"
+  },
+  "market": {
+    "name": "mercado",
+    "description": "Mercado da cidade: venda recursos, compre materiais",
+    "sub": {
+      "view": {
+        "name": "preços",
+        "description": "Ver preços",
+        "options": {
+          "category": {
+            "name": "categoria",
+            "description": "Categoria",
+            "choices": {
+              "resource": "Recursos",
+              "material": "Materiais",
+              "food": "Comida"
+            }
+          }
+        }
+      },
+      "sell": {
+        "name": "vender",
+        "description": "Venda um item para a cidade",
+        "options": {
+          "item": {
+            "name": "item",
+            "description": "Item a vender"
+          },
+          "quantity": {
+            "name": "quantidade",
+            "description": "Quantidade ou \"tudo\" (padrão: tudo)"
+          }
+        }
+      },
+      "buy": {
+        "name": "comprar",
+        "description": "Compre no armazém da cidade",
+        "options": {
+          "item": {
+            "name": "item",
+            "description": "Item a comprar"
+          },
+          "quantity": {
+            "name": "quantidade",
+            "description": "Quantidade"
+          }
+        }
+      }
+    }
+  },
+  "craft": {
+    "name": "fabricar",
+    "description": "Fabrique bens com seus recursos"
+  },
+  "contracts": {
+    "name": "contratos",
+    "description": "Contratos globais da cidade em que todos colaboram"
+  },
+  "explore": {
+    "name": "explorar",
+    "description": "Viva uma aventura curta com escolhas"
+  },
+  "inventory": {
+    "name": "inventário",
+    "description": "Seus itens",
+    "options": {
+      "user": {
+        "name": "usuário",
+        "description": "Ver o inventário de outra pessoa"
+      }
+    }
+  },
+  "use": {
+    "name": "usar",
+    "description": "Use, coma ou abra um item",
+    "options": {
+      "item": {
+        "name": "item",
+        "description": "Item a usar"
+      },
+      "quantity": {
+        "name": "quantidade",
+        "description": "Quantos (padrão 1)"
+      }
+    }
+  }
+}

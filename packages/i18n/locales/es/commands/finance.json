@@ -1,0 +1,44 @@
+{
+  "loan": {
+    "name": "préstamo",
+    "description": "Pide dinero prestado al banco"
+  },
+  "insurance": {
+    "name": "seguro",
+    "description": "Protégete contra robos y desastres"
+  },
+  "deposits": {
+    "name": "depósitos",
+    "description": "Depósitos a plazo con un interés fijo más alto"
+  },
+  "crime": {
+    "name": "delito",
+    "description": "Delitos arriesgados: gran botín o cárcel"
+  },
+  "rob": {
+    "name": "robar",
+    "description": "Intenta robar la cartera de otro jugador",
+    "options": {
+      "user": {
+        "name": "usuario",
+        "description": "Tu objetivo"
+      }
+    }
+  },
+  "heist": {
+    "name": "golpe",
+    "description": "Planea un golpe cooperativo con tu banda",
+    "options": {
+      "role": {
+        "name": "rol",
+        "description": "Tu papel en la banda",
+        "choices": {
+          "hacker": "Hacker",
+          "driver": "Conductor",
+          "muscle": "Músculo",
+          "lookout": "Vigía"
+        }
+      }
+    }
+  }
+}

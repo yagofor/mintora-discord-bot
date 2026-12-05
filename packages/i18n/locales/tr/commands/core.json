@@ -1,0 +1,315 @@
+{
+  "botinfo": {
+    "name": "botbilgi",
+    "description": "Bot istatistikleri, shard'lar ve faydalı bağlantılar"
+  },
+  "admin": {
+    "name": "admin",
+    "description": "Mintora yetkili araçları",
+    "group": {
+      "user": {
+        "name": "kullanıcı",
+        "description": "Bir kullanıcıyı yönet",
+        "sub": {
+          "ban": {
+            "name": "yasakla",
+            "description": "Kullanıcıyı bottan yasakla (sebep DM olarak gider)",
+            "options": {
+              "user": {
+                "name": "kullanıcı",
+                "description": "Yasaklanacak kullanıcı"
+              },
+              "reason": {
+                "name": "sebep",
+                "description": "Kullanıcıya gösterilecek sebep"
+              },
+              "duration": {
+                "name": "süre",
+                "description": "ör. 12h, 7d, 30d — boş bırakılırsa kalıcı"
+              },
+              "evidence": {
+                "name": "kanıt",
+                "description": "Dahili not / kanıt bağlantısı (kullanıcıya gösterilmez)"
+              },
+              "appealable": {
+                "name": "itiraz",
+                "description": "Kullanıcı itiraz edebilsin mi (varsayılan: evet)"
+              }
+            }
+          },
+          "unban": {
+            "name": "yasak-kaldır",
+            "description": "Yasağı kaldır",
+            "options": {
+              "user": {
+                "name": "kullanıcı",
+                "description": "Yasağı kaldırılacak kullanıcı"
+              },
+              "reason": {
+                "name": "sebep",
+                "description": "Kullanıcıya gönderilecek not"
+              }
+            }
+          },
+          "info": {
+            "name": "bilgi",
+            "description": "Profil, bakiyeler ve moderasyon geçmişi",
+            "options": {
+              "user": {
+                "name": "kullanıcı",
+                "description": "İncelenecek kullanıcı"
+              }
+            }
+          },
+          "freeze": {
+            "name": "dondur",
+            "description": "Kullanıcının varlıklarını dondur veya çöz",
+            "options": {
+              "user": {
+                "name": "kullanıcı",
+                "description": "Hedef kullanıcı"
+              },
+              "frozen": {
+                "name": "dondur",
+                "description": "Dondur (true) veya çöz (false)"
+              }
+            }
+          }
+        }
+      },
+      "economy": {
+        "name": "ekonomi",
+        "description": "Para politikası",
+        "sub": {
+          "mint": {
+            "name": "para-bas",
+            "description": "Hazineye yeni para bas (önce enflasyon bedelini gösterir)",
+            "options": {
+              "amount": {
+                "name": "miktar",
+                "description": "Basılacak miktar, ör. 50m"
+              },
+              "reason": {
+                "name": "sebep",
+                "description": "Herkese açık sebep (haberlerde görünür)"
+              }
+            }
+          },
+          "burn": {
+            "name": "para-yak",
+            "description": "Hazineden para yok et",
+            "options": {
+              "amount": {
+                "name": "miktar",
+                "description": "Yok edilecek miktar"
+              },
+              "reason": {
+                "name": "sebep",
+                "description": "Herkese açık sebep"
+              }
+            }
+          },
+          "status": {
+            "name": "durum",
+            "description": "Defter denetimi ve merkez bankası durumu"
+          }
+        }
+      },
+      "guild": {
+        "name": "sunucu",
+        "description": "Sunucu kara listesi",
+        "sub": {
+          "blacklist": {
+            "name": "kara-liste",
+            "description": "Sunucuyu kara listeye al (bot sunucudan ayrılır)",
+            "options": {
+              "id": {
+                "name": "id",
+                "description": "Sunucu ID"
+              },
+              "reason": {
+                "name": "sebep",
+                "description": "Sebep"
+              }
+            }
+          },
+          "unblacklist": {
+            "name": "kara-liste-kaldır",
+            "description": "Sunucuyu kara listeden çıkar",
+            "options": {
+              "id": {
+                "name": "id",
+                "description": "Sunucu ID"
+              }
+            }
+          }
+        }
+      },
+      "system": {
+        "name": "sistem",
+        "description": "Bot geneli anahtarlar",
+        "sub": {
+          "maintenance": {
+            "name": "bakım",
+            "description": "Bakım modunu aç veya kapat",
+            "options": {
+              "enabled": {
+                "name": "aktif",
+                "description": "Açık veya kapalı"
+              },
+              "message": {
+                "name": "mesaj",
+                "description": "Kullanıcılara gösterilecek mesaj"
+              }
+            }
+          }
+        }
+      },
+      "staff": {
+        "name": "yetkili",
+        "description": "Yetkili rolleri",
+        "sub": {
+          "set": {
+            "name": "ata",
+            "description": "Yetkili rolü ver",
+            "options": {
+              "user": {
+                "name": "kullanıcı",
+                "description": "Kullanıcı"
+              },
+              "role": {
+                "name": "rol",
+                "description": "Rol",
+                "choices": {
+                  "admin": "Yönetici",
+                  "economist": "Ekonomist",
+                  "moderator": "Moderatör",
+                  "support": "Destek",
+                  "viewer": "İzleyici"
+                }
+              }
+            }
+          },
+          "remove": {
+            "name": "kaldır",
+            "description": "Yetkiliyi kaldır",
+            "options": {
+              "user": {
+                "name": "kullanıcı",
+                "description": "Kullanıcı"
+              }
+            }
+          },
+          "list": {
+            "name": "liste",
+            "description": "Yetkilileri listele"
+          }
+        }
+      },
+      "support": {
+        "name": "destek",
+        "description": "Destek sunucusu otomasyonu",
+        "sub": {
+          "setup": {
+            "name": "kurulum",
+            "description": "Kanalları, rolleri ve panelleri oluştur ya da onar"
+          },
+          "automod": {
+            "name": "automod",
+            "description": "Yerleşik AutoMod kurallarını kur"
+          },
+          "status": {
+            "name": "durum",
+            "description": "Neyin kurulu, neyin eksik olduğu"
+          }
+        }
+      },
+      "event": {
+        "name": "etkinlik",
+        "description": "Destek sunucusunda canlı etkinlikler",
+        "sub": {
+          "start": {
+            "name": "başlat",
+            "description": "Şimdi bir canlı etkinlik başlat",
+            "options": {
+              "type": {
+                "name": "tür",
+                "description": "Etkinlik türü",
+                "choices": {
+                  "trivia": "Bilgi yarışması",
+                  "math": "Hızlı matematik",
+                  "chest": "Hazine sandığı",
+                  "boss": "Boss savaşı",
+                  "prediction": "Borsa tahmini",
+                  "auction": "Canlı açık artırma",
+                  "wordhunt": "Kelime avı",
+                  "effect": "Global bonus"
+                }
+              }
+            }
+          },
+          "end": {
+            "name": "bitir",
+            "description": "Çalışan etkinliği bitir"
+          }
+        }
+      },
+      "giveaway": {
+        "name": "çekiliş",
+        "description": "Destek sunucusunda çekilişler",
+        "sub": {
+          "start": {
+            "name": "başlat",
+            "description": "Bir çekiliş başlat",
+            "options": {
+              "title": {
+                "name": "başlık",
+                "description": "Çekiliş başlığı"
+              },
+              "coins": {
+                "name": "para",
+                "description": "Kazanan başına ödül (reel değer)"
+              },
+              "winners": {
+                "name": "kazanan",
+                "description": "Kazanan sayısı"
+              },
+              "hours": {
+                "name": "saat",
+                "description": "Saat cinsinden süre"
+              },
+              "level": {
+                "name": "seviye",
+                "description": "En düşük seviye"
+              }
+            }
+          },
+          "end": {
+            "name": "bitir",
+            "description": "Bir çekilişi şimdi bitir",
+            "options": {
+              "id": {
+                "name": "id",
+                "description": "Çekiliş numarası"
+              }
+            }
+          },
+          "reroll": {
+            "name": "yeniden",
+            "description": "Yeni kazanan çek",
+            "options": {
+              "id": {
+                "name": "id",
+                "description": "Çekiliş numarası"
+              },
+              "winners": {
+                "name": "kazanan",
+                "description": "Kaç yeni kazanan"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

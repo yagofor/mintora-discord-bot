@@ -1,0 +1,99 @@
+{
+  "work": {
+    "name": "arbeiten",
+    "description": "Arbeite eine Schicht in deinem Beruf (interaktives Minispiel)"
+  },
+  "job": {
+    "name": "beruf",
+    "description": "Berufe ansehen, dich bewerben und deine Karriere verwalten"
+  },
+  "energy": {
+    "name": "energie",
+    "description": "Prüfe deine Energie und iss etwas"
+  },
+  "market": {
+    "name": "markt",
+    "description": "Stadtmarkt: Rohstoffe verkaufen, Materialien kaufen",
+    "sub": {
+      "view": {
+        "name": "preise",
+        "description": "Preise ansehen",
+        "options": {
+          "category": {
+            "name": "kategorie",
+            "description": "Kategorie",
+            "choices": {
+              "resource": "Rohstoffe",
+              "material": "Materialien",
+              "food": "Essen"
+            }
+          }
+        }
+      },
+      "sell": {
+        "name": "verkaufen",
+        "description": "Einen Gegenstand an die Stadt verkaufen",
+        "options": {
+          "item": {
+            "name": "gegenstand",
+            "description": "Zu verkaufender Gegenstand"
+          },
+          "quantity": {
+            "name": "menge",
+            "description": "Menge oder „alles“ (Standard: alles)"
+          }
+        }
+      },
+      "buy": {
+        "name": "kaufen",
+        "description": "Aus dem Stadtlager kaufen",
+        "options": {
+          "item": {
+            "name": "gegenstand",
+            "description": "Zu kaufender Gegenstand"
+          },
+          "quantity": {
+            "name": "menge",
+            "description": "Menge"
+          }
+        }
+      }
+    }
+  },
+  "craft": {
+    "name": "herstellen",
+    "description": "Stelle Waren aus deinen Rohstoffen her"
+  },
+  "contracts": {
+    "name": "aufträge",
+    "description": "Globale Stadtaufträge, zu denen alle beitragen"
+  },
+  "explore": {
+    "name": "erkunden",
+    "description": "Erlebe ein kurzes Abenteuer mit Entscheidungen"
+  },
+  "inventory": {
+    "name": "inventar",
+    "description": "Deine Gegenstände",
+    "options": {
+      "user": {
+        "name": "nutzer",
+        "description": "Das Inventar von jemand anderem ansehen"
+      }
+    }
+  },
+  "use": {
+    "name": "benutzen",
+    "description": "Einen Gegenstand benutzen, essen oder öffnen",
+    "options": {
+      "item": {
+        "name": "gegenstand",
+        "description": "Zu benutzender Gegenstand"
+      },
+      "quantity": {
+        "name": "menge",
+        "description": "Wie viele (Standard 1)"
+      }
+    }
+  }
+}

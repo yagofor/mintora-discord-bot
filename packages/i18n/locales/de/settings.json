@@ -1,0 +1,33 @@
+{
+  "title": "Einstellungen",
+  "subtitle": "Diese Einstellungen gelten auf jedem Server",
+  "language": "Sprache",
+  "language_placeholder": "Wähle deine Sprache…",
+  "auto": "Automatisch (Discord-Sprache)",
+  "dm_transfers": "Überweisungs-DMs",
+  "reminders": "Erinnerungen",
+  "hide_leaderboard": "In Ranglisten verbergen",
+  "passive": "Passivmodus",
+  "passive_hint": "Der Passivmodus schützt dich vor Überfällen, aber du kannst selbst niemanden ausrauben. Ein Wechsel hat 24 h Abklingzeit.",
+  "passive_locked": "du kannst {{when}} wieder wechseln",
+  "server": {
+    "title": "Server-Einstellungen",
+    "language": "Standardsprache",
+    "language_auto": "Sprache jedes Mitglieds",
+    "modules": "Deaktivierte Funktionen",
+    "modules_placeholder": "Funktionen auf diesem Server deaktivieren…",
+    "all_enabled": "Alles aktiviert",
+    "announcements": "Ankündigungskanal",
+    "announcements_placeholder": "Kanal für Mintora-Ankündigungen…",
+    "leaderboard": "Server-Rangliste",
+    "hint": "Die Wirtschaft ist global: Diese Optionen ändern nur, wie sich Mintora auf diesem Server verhält."
+  },
+  "modules": {
+    "casino": "Casino",
+    "crime": "Verbrechen & Überfälle",
+    "stocks": "Börse",
+    "market": "Markt",
+    "leaderboard": "Ranglisten",
+    "pvp": "PvP-Duelle"
+  }
+}

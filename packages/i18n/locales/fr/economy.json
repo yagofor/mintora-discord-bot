@@ -1,0 +1,189 @@
+{
+  "balance": {
+    "title": "Solde de {{name}}",
+    "subtitle": "Niveau {{level}} · 🔥 série de {{streak}} jours",
+    "wallet": "Portefeuille",
+    "bank": "Banque",
+    "networth": "Patrimoine",
+    "real_value": "Pouvoir d'achat",
+    "real_value_hint": "{{amount}} aux prix de départ",
+    "deposit_all": "Tout déposer",
+    "deposit": "Déposer…",
+    "withdraw": "Retirer…",
+    "wallet_risk": "L'argent du portefeuille peut être volé — à la banque, il est en sécurité.",
+    "breakdown": "Titres {{portfolio}} · Immobilier {{property}} · Entreprises {{business}} · Dettes {{debt}}"
+  },
+  "daily": {
+    "title": "Récompense quotidienne récupérée !",
+    "streak": "🔥 Série : **{{streak}} jours** · bonus +{{bonus}}",
+    "streak_broken": "💔 Ta série de {{previous}} jours est terminée. Une nouvelle commence aujourd'hui !",
+    "freeze_used": "🧊 {{count}} gel(s) de série ont sauvé ta série.",
+    "received": "**+{{amount}}** ajoutés à ton portefeuille",
+    "milestone": "🎉 **Palier de {{streak}} jours !** Récompense ×{{multiplier}} et {{crate}}",
+    "next_milestone": "Prochain palier : {{target}} jours",
+    "next": "⏳ Prochaine récompense {{next}} · garde ta série en la récupérant avant {{expires}}",
+    "rewards": "Centre des récompenses"
+  },
+  "rewards": {
+    "title": "Récompenses",
+    "subtitle": "Reviens chaque jour — les séries font grimper tes récompenses",
+    "daily": "Quotidienne",
+    "weekly": "Hebdomadaire",
+    "monthly": "Mensuelle",
+    "ready": "✅ Prête à récupérer",
+    "locked": "🔒 Niveau {{level}}",
+    "claim_daily": "Récupérer la quotidienne",
+    "claim_weekly": "Récupérer l'hebdo",
+    "claim_monthly": "Récupérer la mensuelle",
+    "streak": "🔥 Série de **{{streak}}** jours · prochain bonus +{{bonus}} · 🧊 {{freezes}} gels",
+    "claimed": "**+{{amount}}** récupérés ! Prochaine {{next}}."
+  },
+  "pay": {
+    "confirm_title": "Confirmer le virement",
+    "to": "Destinataire",
+    "amount": "Montant",
+    "tax": "Taxe de virement ({{rate}})",
+    "total": "Tu paies",
+    "note": "Note",
+    "limit": "Plafond quotidien",
+    "limit_value": "{{used}} sur {{limit}} utilisés",
+    "new_account_hint": "Les nouveaux joueurs paient une taxe de virement plus élevée pendant leurs {{days}} premiers jours (contre le farming par multicomptes).",
+    "send": "Envoyer",
+    "sent_title": "Argent envoyé",
+    "sent": "Tu as envoyé **{{amount}}** à {{user}} (taxe {{tax}}).",
+    "received_dm_title": "Tu as reçu de l'argent",
+    "received_dm": "**{{sender}}** t'a envoyé **{{amount}}**.",
+    "received_dm_note": "Note : {{note}}",
+    "menu_title": "Envoyer de l'argent à {{user}}"
+  },
+  "bank": {
+    "title": "Banque",
+    "subtitle": "À l'abri des voleurs · des intérêts chaque jour",
+    "wallet": "Portefeuille",
+    "balance": "Solde bancaire",
+    "capacity": "Capacité",
+    "rate": "Taux de dépôt",
+    "rate_value": "{{rate}} % par jour",
+    "interest": "Intérêts estimés",
+    "interest_value": "≈ {{amount}} / jour",
+    "term": "Dépôts à terme",
+    "term_value": "{{count}} actifs · {{amount}}",
+    "policy": "Taux directeur de la banque centrale : {{rate}} % / jour",
+    "capacity_hint": "La capacité augmente avec ton niveau, les cartes bancaires et l'immobilier.",
+    "full": "Ta banque est pleine ({{capacity}}). Monte de niveau ou achète une carte bancaire pour l'agrandir.",
+    "deposited": "**{{amount}}** déposés.",
+    "deposited_capped": "**{{amount}}** déposés — ta banque est maintenant pleine.",
+    "withdrawn": "**{{amount}}** retirés.",
+    "modal_deposit": "Déposer",
+    "modal_withdraw": "Retirer",
+    "modal_amount": "Montant",
+    "modal_placeholder": "1500, 2,5k, tout, 50%…",
+    "term_full": "Les dépôts à terme partagent la capacité de ta banque ({{capacity}}). Tu peux encore bloquer jusqu'à {{room}}.",
+    "real_rate": "rendement réel {{rate}} % / jour après inflation"
+  },
+  "tax": {
+    "title": "Centre des impôts",
+    "subtitle": "Chaque taxe retourne au Trésor — et {{burn}} en est détruit",
+    "transfer": "Taxe de virement",
+    "transfer_value": "{{rate}} · {{newRate}} pour les comptes de moins de {{days}} jours",
+    "income": "Impôt sur le revenu (selon le patrimoine)",
+    "vat": "TVA (incluse dans les prix de la boutique)",
+    "capital": "Impôt sur les plus-values",
+    "market": "Frais de marché",
+    "wealth": "Impôt hebdomadaire sur la fortune",
+    "wealth_value": "{{rate}} au-delà de {{threshold}} (joueurs les plus riches uniquement)",
+    "property": "Taxe foncière hebdomadaire",
+    "your_bracket": "Ton taux d'impôt sur le revenu : **{{rate}}**",
+    "paid": "Total des impôts que tu as payés : {{amount}}"
+  },
+  "report": {
+    "title": "Banque centrale de {{bot}}",
+    "subtitle": "{{icon}} {{phase}} · mis à jour {{updated}}",
+    "supply": "Masse monétaire",
+    "treasury": "Trésor",
+    "reserve": "réserve {{pct}} · récompenses ×{{health}}",
+    "circulating": "En circulation",
+    "cpi": "Indice des prix (IPC)",
+    "rate": "Taux directeur",
+    "rate_value": "{{policy}} %/jour · dépôts {{deposit}} % · prêts dès {{loan}} %",
+    "confidence": "Confiance",
+    "gdp": "Production (24 h)",
+    "velocity": "vélocité",
+    "gini": "Inégalités (Gini)",
+    "active": "actifs aujourd'hui",
+    "tab_overview": "Vue d'ensemble",
+    "tab_history": "Registre d'émission",
+    "history_title": "Le registre de la Monnaie",
+    "history_subtitle": "Chaque pièce imprimée ou détruite — entièrement public",
+    "history_hint": "Imprimer de l'argent fait monter les prix pour tout le monde. En détruire fait l'inverse.",
+    "kinds": {
+      "genesis": "Genèse",
+      "mint": "Imprimé",
+      "burn": "Détruit",
+      "auto_burn": "Destruction fiscale",
+      "expansion": "Croissance démographique",
+      "stimulus": "Plan de relance",
+      "gold_backed": "Émission adossée à l'or"
+    },
+    "phase_hint": {
+      "boom": "☀️ Boom : salaires et Bourse en hausse — profites-en tant que ça dure.",
+      "expansion": "🌤️ Expansion : une économie saine avec des salaires un peu plus élevés.",
+      "stable": "☁️ Stable : rien d'inhabituel. Le bon moment pour planifier tes investissements.",
+      "recession": "🌧️ Récession : les salaires baissent et les marchés vacillent. Liquidités et or paraissent plus sûrs.",
+      "crisis": "⛈️ Crise : le Trésor est en difficulté. Les récompenses sont réduites jusqu'à ce qu'il se rétablisse."
+    },
+    "stale": "Données obsolètes : la banque centrale a été mise à jour {{updated}}. L'équipe doit vérifier le worker."
+  },
+  "concepts": {
+    "supply": {
+      "emoji": "🖨️",
+      "title": "Masse monétaire",
+      "body": "La quantité totale de {{currency}} en existence. Elle est **fixe** : les pièces circulent entre les joueurs et le Trésor, mais ne sont jamais créées gratuitement. Elle n'augmente que lorsque la banque centrale imprime de l'argent (avec un coût) ou que la population grandit."
+    },
+    "treasury": {
+      "emoji": "🏛️",
+      "title": "Trésor et santé",
+      "body": "Le Trésor paie chaque salaire et chaque récompense. Sa **santé** correspond à sa part de la masse monétaire. Un Trésor en bonne santé, ce sont des récompenses généreuses ; quand les joueurs thésaurisent et que le Trésor fond, les récompenses baissent jusqu'à ce que les taxes et les dépenses le renflouent."
+    },
+    "cpi": {
+      "emoji": "🛒",
+      "title": "Indice des prix (IPC)",
+      "body": "L'IPC montre combien tout coûte par rapport au premier jour (100). Les prix de la boutique, les réparations et la nourriture le suivent. S'il atteint 120, tout coûte 20 % de plus — et l'argent en banque achète 20 % de moins."
+    },
+    "rate": {
+      "emoji": "📊",
+      "title": "Taux d'intérêt",
+      "body": "La banque centrale fixe un taux directeur quotidien. Quand l'inflation est forte, elle le relève pour que l'épargne rapporte plus et que l'emprunt coûte plus cher — ce qui refroidit l'économie. En récession, elle baisse les taux."
+    },
+    "confidence": {
+      "emoji": "🤝",
+      "title": "Confiance",
+      "body": "À quel point les joueurs font confiance à la monnaie. Imprimer de l'argent et une forte inflation la font baisser ; détruire de l'argent et la stabilité la font monter. Une faible confiance fait chuter les actions et grimper l'or."
+    },
+    "phase": {
+      "emoji": "🌦️",
+      "title": "Météo économique",
+      "body": "Le cycle économique : boom, expansion, stable, récession ou crise. Il est calculé à partir de la production réelle, de l'inflation, de la santé du Trésor et de la confiance, et influence les salaires, les actions et les événements."
+    },
+    "gdp": {
+      "emoji": "🏭",
+      "title": "Production et vélocité",
+      "body": "La production compte les actions productives (services, biens fabriqués, ressources récoltées). La vélocité montre à quelle vitesse l'argent change de mains. Une économie animée affiche des valeurs élevées pour les deux."
+    },
+    "gini": {
+      "emoji": "⚖️",
+      "title": "Inégalités (Gini)",
+      "body": "0 signifie que tout le monde possède autant, 1 qu'un seul joueur possède tout. L'impôt sur la fortune des plus riches garde l'économie jouable pour les nouveaux venus."
+    },
+    "printing": {
+      "emoji": "💸",
+      "title": "Pourquoi imprimer de l'argent a un prix",
+      "body": "Quand de l'argent neuf apparaît, plus de pièces courent après les mêmes biens : les prix bondissent immédiatement, les salaires ne suivent que lentement, l'épargne perd de sa valeur, la confiance baisse, la banque centrale relève ses taux et l'or grimpe. Chaque émission est publique dans le registre d'émission."
+    }
+  },
+  "wealth_tax": {
+    "title": "Impôt hebdomadaire sur la fortune",
+    "body": "Tu as payé **{{amount}}** d'impôt sur la fortune ({{rate}} de ton patrimoine au-delà de {{threshold}}).",
+    "hint": "Seuls les joueurs les plus riches le paient. Il fait circuler l'argent et garde le Trésor en bonne santé."
+  }
+}

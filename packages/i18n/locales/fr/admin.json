@@ -1,0 +1,76 @@
+{
+  "ban": {
+    "done_title": "Utilisateur banni",
+    "done": "{{user}} a été banni (dossier **#{{id}}**, fin {{until}}).\nMP remis : {{dm}}",
+    "dm_failed": "l'utilisateur a fermé ses MP — il verra la raison en utilisant une commande"
+  },
+  "unban": {
+    "done_title": "Bannissement levé",
+    "done": "{{user}} peut de nouveau utiliser le bot. Il a été prévenu par MP."
+  },
+  "freeze": {
+    "title": "Avoirs",
+    "frozen": "Les avoirs de {{user}} sont maintenant gelés.",
+    "unfrozen": "Les avoirs de {{user}} ne sont plus gelés."
+  },
+  "info": {
+    "joined": "arrivé",
+    "wallet": "Portefeuille",
+    "bank": "Banque",
+    "networth": "Patrimoine",
+    "last_active": "Dernière activité",
+    "account_age": "Âge du compte",
+    "staff": "Équipe",
+    "ban": "Bannissement actif",
+    "history": "Historique des bannissements",
+    "frozen": "Gelé"
+  },
+  "mint": {
+    "confirm_title": "Imprimer {{amount}} ?",
+    "confirm_subtitle": "+{{pct}} de la masse monétaire",
+    "warning": "⚠️ Imprimer de l'argent n'est jamais gratuit. Voici les coûts prévus pour tous les joueurs :",
+    "supply": "Masse après",
+    "cpi": "Indice des prix (maintenant → immédiatement → à long terme)",
+    "inflation": "Inflation attendue",
+    "savings": "Pouvoir d'achat de l'épargne",
+    "confidence": "Confiance dans la monnaie",
+    "rate": "Taux directeur",
+    "day": "jour",
+    "gold": "Prix de l'or",
+    "button": "Imprimer de l'argent",
+    "done_title": "Argent imprimé",
+    "done": "{{amount}} ont été ajoutés au Trésor. Les prix sont passés à **{{cpi}}** et une inflation d'environ **{{inflation}}** est attendue. L'information a été publiée."
+  },
+  "burn": {
+    "confirm_title": "Détruire {{amount}} ?",
+    "confirm_body": "L'argent détruit disparaît pour toujours. Moins de pièces en circulation font lentement baisser les prix et monter la confiance.",
+    "button": "Détruire",
+    "done_title": "Argent détruit",
+    "done": "{{amount}} ont été définitivement retirés de la masse monétaire."
+  },
+  "status": {
+    "title": "État de la banque centrale",
+    "ledger": "Grand livre",
+    "balanced": "✅ équilibré",
+    "unbalanced": "🚨 écart de {{diff}}",
+    "supply": "Masse totale",
+    "cpi": "IPC",
+    "rate": "Taux directeur",
+    "confidence": "Confiance",
+    "phase": "Phase"
+  },
+  "guild": {
+    "title": "Liste noire des serveurs",
+    "blacklisted": "Le serveur `{{id}}` a été mis sur liste noire et le bot l'a quitté.",
+    "unblacklisted": "Le serveur `{{id}}` a été retiré de la liste noire."
+  },
+  "maintenance": {
+    "on": "Le mode maintenance est **activé**. Seule l'équipe peut utiliser le bot.",
+    "off": "Le mode maintenance est **désactivé**."
+  },
+  "staff": {
+    "title": "Équipe",
+    "set": "{{user}} est maintenant **{{role}}**.",
+    "removed": "{{user}} ne fait plus partie de l'équipe."
+  }
+}

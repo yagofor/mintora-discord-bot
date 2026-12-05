@@ -1,0 +1,514 @@
+{
+  "stone": {
+    "name": "Stein",
+    "desc": "Gewöhnliches Gestein. Wird zu Glas verarbeitet."
+  },
+  "coal": {
+    "name": "Kohle",
+    "desc": "Brennstoff zum Schmelzen von Erzen."
+  },
+  "copper_ore": {
+    "name": "Kupfererz",
+    "desc": "Wird zu Kupferdraht."
+  },
+  "iron_ore": {
+    "name": "Eisenerz",
+    "desc": "Schmilz es zu Eisenbarren."
+  },
+  "silver_ore": {
+    "name": "Silbererz",
+    "desc": "Ein glänzendes, wertvolles Erz."
+  },
+  "gold_ore": {
+    "name": "Golderz",
+    "desc": "Wird zu Goldbarren veredelt — die Welt hat nur begrenzt davon."
+  },
+  "raw_gem": {
+    "name": "Rohedelstein",
+    "desc": "Schleif ihn, um seinen Wert freizulegen."
+  },
+  "ancient_relic": {
+    "name": "Uraltes Relikt",
+    "desc": "Ein unbezahlbarer Fund aus der Tiefe."
+  },
+  "wheat": {
+    "name": "Weizen",
+    "desc": "Wird zu Mehl gemahlen."
+  },
+  "potato": {
+    "name": "Kartoffel",
+    "desc": "Perfekt für Pommes."
+  },
+  "carrot": {
+    "name": "Karotte",
+    "desc": "Knackig und gesund."
+  },
+  "corn": {
+    "name": "Mais",
+    "desc": "Süße goldene Körner."
+  },
+  "tomato": {
+    "name": "Tomate",
+    "desc": "Unverzichtbar für Pizza und Salat."
+  },
+  "strawberry": {
+    "name": "Erdbeere",
+    "desc": "Süße Beeren für Kuchen."
+  },
+  "coffee_bean": {
+    "name": "Kaffeebohne",
+    "desc": "Röste sie für den besten Kaffee."
+  },
+  "golden_apple": {
+    "name": "Goldener Apfel",
+    "desc": "Eine legendäre Ernte."
+  },
+  "junk": {
+    "name": "Alter Stiefel",
+    "desc": "Jemand hat ihn verloren. Fast nichts wert."
+  },
+  "sardine": {
+    "name": "Sardine",
+    "desc": "Klein, aber lecker."
+  },
+  "trout": {
+    "name": "Forelle",
+    "desc": "Ein Liebling der Flüsse."
+  },
+  "salmon": {
+    "name": "Lachs",
+    "desc": "Perfekt für Sushi."
+  },
+  "tuna": {
+    "name": "Thunfisch",
+    "desc": "Ein kräftiger Hochseefisch."
+  },
+  "octopus": {
+    "name": "Oktopus",
+    "desc": "Acht Arme, hoher Preis."
+  },
+  "pearl": {
+    "name": "Perle",
+    "desc": "Gefunden in einer seltenen Auster."
+  },
+  "golden_fish": {
+    "name": "Goldfisch",
+    "desc": "Der Legende nach erfüllt er Wünsche."
+  },
+  "log": {
+    "name": "Holzstamm",
+    "desc": "Einfaches Holz."
+  },
+  "pine_log": {
+    "name": "Kiefernstamm",
+    "desc": "Leicht und duftend."
+  },
+  "oak_log": {
+    "name": "Eichenstamm",
+    "desc": "Robustes Hartholz."
+  },
+  "birch_log": {
+    "name": "Birkenstamm",
+    "desc": "Hell und elegant."
+  },
+  "resin": {
+    "name": "Harz",
+    "desc": "Klebriger Baumsaft."
+  },
+  "ebony_log": {
+    "name": "Ebenholzstamm",
+    "desc": "Seltenes schwarzes Holz."
+  },
+  "ancient_wood": {
+    "name": "Uraltes Holz",
+    "desc": "Von einem tausendjährigen Baum."
+  },
+  "plank": {
+    "name": "Brett",
+    "desc": "Verarbeitetes Holz zum Bauen."
+  },
+  "glass": {
+    "name": "Glas",
+    "desc": "Geschmolzener Stein, kristallklar."
+  },
+  "iron_ingot": {
+    "name": "Eisenbarren",
+    "desc": "Geschmolzenes Eisen."
+  },
+  "steel": {
+    "name": "Stahl",
+    "desc": "Eisen und Kohle vereint — die Industrie liebt ihn."
+  },
+  "copper_wire": {
+    "name": "Kupferdraht",
+    "desc": "Wird für Elektronik gebraucht."
+  },
+  "silver_ingot": {
+    "name": "Silberbarren",
+    "desc": "Reines Silber."
+  },
+  "gold_bar": {
+    "name": "Goldbarren",
+    "desc": "Lässt sich zu handelbaren Gramm Gold veredeln."
+  },
+  "cut_gem": {
+    "name": "Geschliffener Edelstein",
+    "desc": "Ein brillanter, polierter Stein."
+  },
+  "flour": {
+    "name": "Mehl",
+    "desc": "Für Brot, Pizza und Kuchen."
+  },
+  "roasted_coffee": {
+    "name": "Gerösteter Kaffee",
+    "desc": "Cafés zahlen gut dafür."
+  },
+  "circuit": {
+    "name": "Platine",
+    "desc": "Ein Hightech-Bauteil."
+  },
+  "furniture": {
+    "name": "Möbel",
+    "desc": "Handgefertigt und wertvoll."
+  },
+  "jewelry": {
+    "name": "Schmuck",
+    "desc": "Ein Meisterwerk aus Edelsteinen und Silber."
+  },
+  "apple": {
+    "name": "Apfel",
+    "desc": "Ein schneller Snack. +8 Energie."
+  },
+  "bread": {
+    "name": "Brot",
+    "desc": "Frisch aus dem Ofen. +14 Energie."
+  },
+  "fries": {
+    "name": "Pommes",
+    "desc": "Knusprig. +16 Energie."
+  },
+  "salad": {
+    "name": "Salat",
+    "desc": "Gesund und frisch. +22 Energie."
+  },
+  "coffee_cup": {
+    "name": "Kaffee",
+    "desc": "+18 Energie und ein kleiner XP-Boost."
+  },
+  "fish_sandwich": {
+    "name": "Fischbrötchen",
+    "desc": "+32 Energie."
+  },
+  "pizza": {
+    "name": "Pizza",
+    "desc": "+40 Energie."
+  },
+  "sushi": {
+    "name": "Sushi",
+    "desc": "+55 Energie."
+  },
+  "strawberry_cake": {
+    "name": "Erdbeerkuchen",
+    "desc": "+50 Energie."
+  },
+  "energy_drink": {
+    "name": "Energydrink",
+    "desc": "+60 Energie, kann dein Maximum überschreiten."
+  },
+  "golden_feast": {
+    "name": "Goldenes Festmahl",
+    "desc": "+100 Energie, kann dein Maximum überschreiten."
+  },
+  "certificate_trading": {
+    "name": "Handelszertifikat",
+    "desc": "Schaltet den Beruf Händler frei."
+  },
+  "diploma_cs": {
+    "name": "Informatikdiplom",
+    "desc": "Schaltet den Beruf Entwickler frei."
+  },
+  "diploma_law": {
+    "name": "Jurastudium",
+    "desc": "Schaltet den Beruf Anwalt frei."
+  },
+  "diploma_medicine": {
+    "name": "Medizinstudium",
+    "desc": "Schaltet den Beruf Arzt frei."
+  },
+  "xp_boost": {
+    "name": "XP-Boost",
+    "desc": "Doppelte XP für 1 Stunde."
+  },
+  "work_boost": {
+    "name": "Arbeits-Boost",
+    "desc": "+50 % Arbeitslohn für 1 Stunde."
+  },
+  "luck_potion": {
+    "name": "Glückstrank",
+    "desc": "Bessere seltene Funde und Verbrechenschancen für 30 Minuten."
+  },
+  "energy_potion": {
+    "name": "Energietrank",
+    "desc": "+50 Energie, kann dein Maximum überschreiten."
+  },
+  "streak_freeze": {
+    "name": "Serienschutz",
+    "desc": "Schützt deine Tagesserie für einen verpassten Tag."
+  },
+  "lawyer_card": {
+    "name": "Anwaltskarte",
+    "desc": "Sofort raus aus dem Gefängnis."
+  },
+  "padlock": {
+    "name": "Vorhängeschloss",
+    "desc": "Blockt einen Raubversuch."
+  },
+  "bodyguard": {
+    "name": "Leibwächter",
+    "desc": "Niemand kann dich 24 Stunden lang ausrauben."
+  },
+  "bank_card_silver": {
+    "name": "Silberne Bankkarte",
+    "desc": "Mehr Bankkapazität."
+  },
+  "bank_card_gold": {
+    "name": "Goldene Bankkarte",
+    "desc": "Viel mehr Bankkapazität."
+  },
+  "bank_card_platinum": {
+    "name": "Platin-Bankkarte",
+    "desc": "Riesige Bankkapazität."
+  },
+  "bank_card_black": {
+    "name": "Black Card",
+    "desc": "Für die Superreichen."
+  },
+  "energy_core": {
+    "name": "Energiekern",
+    "desc": "Dauerhaft +20 maximale Energie (bis zu 5)."
+  },
+  "quest_slot": {
+    "name": "Quest-Platz",
+    "desc": "Dauerhaft +1 tägliche Quest (bis zu 2)."
+  },
+  "business_license": {
+    "name": "Gewerbeschein",
+    "desc": "+1 Unternehmensplatz (bis zu 3)."
+  },
+  "auto_manager": {
+    "name": "Auto-Manager",
+    "desc": "Sammelt 7 Tage lang automatisch die Einnahmen deiner Unternehmen ein."
+  },
+  "bg_midnight": {
+    "name": "Hintergrund Mitternacht",
+    "desc": "Profilhintergrund."
+  },
+  "bg_ocean": {
+    "name": "Hintergrund Ozean",
+    "desc": "Profilhintergrund."
+  },
+  "bg_forest": {
+    "name": "Hintergrund Wald",
+    "desc": "Profilhintergrund."
+  },
+  "bg_sunset": {
+    "name": "Hintergrund Sonnenuntergang",
+    "desc": "Profilhintergrund."
+  },
+  "bg_sakura": {
+    "name": "Hintergrund Sakura",
+    "desc": "Profilhintergrund."
+  },
+  "bg_neon": {
+    "name": "Hintergrund Neon",
+    "desc": "Profilhintergrund."
+  },
+  "bg_gold": {
+    "name": "Hintergrund Gold",
+    "desc": "Profilhintergrund."
+  },
+  "bg_galaxy": {
+    "name": "Hintergrund Galaxie",
+    "desc": "Profilhintergrund."
+  },
+  "title_hustler": {
+    "name": "Titel: Macher",
+    "desc": "Profiltitel."
+  },
+  "title_investor": {
+    "name": "Titel: Investor",
+    "desc": "Profiltitel."
+  },
+  "title_gambler": {
+    "name": "Titel: High Roller",
+    "desc": "Profiltitel."
+  },
+  "title_tycoon": {
+    "name": "Titel: Tycoon",
+    "desc": "Profiltitel."
+  },
+  "title_mogul": {
+    "name": "Titel: Mogul",
+    "desc": "Profiltitel."
+  },
+  "bicycle": {
+    "name": "Fahrrad",
+    "desc": "+10 % Kurierlohn. Verliert mit der Zeit an Wert."
+  },
+  "scooter": {
+    "name": "Motorroller",
+    "desc": "+20 % Kurierlohn. Verliert mit der Zeit an Wert."
+  },
+  "sedan": {
+    "name": "Limousine",
+    "desc": "Schnellere Lieferungen und Geschäfte. Verliert mit der Zeit an Wert."
+  },
+  "sports_car": {
+    "name": "Sportwagen",
+    "desc": "Ein Statussymbol, das deine Jobs boostet."
+  },
+  "supercar": {
+    "name": "Supersportwagen",
+    "desc": "Der schnellste Weg, anzugeben."
+  },
+  "yacht": {
+    "name": "Jacht",
+    "desc": "Fischer verdienen mehr. Purer Luxus."
+  },
+  "crate_common": {
+    "name": "Gewöhnliche Kiste",
+    "desc": "Zufällige Leckerbissen."
+  },
+  "crate_rare": {
+    "name": "Seltene Kiste",
+    "desc": "Bessere zufällige Belohnungen."
+  },
+  "crate_epic": {
+    "name": "Epische Kiste",
+    "desc": "Tolle Belohnungen im Inneren."
+  },
+  "crate_legendary": {
+    "name": "Legendäre Kiste",
+    "desc": "Die besten Belohnungen."
+  },
+  "crate_seasonal": {
+    "name": "Saisonkiste",
+    "desc": "Exklusive Saisonbelohnungen."
+  },
+  "egg_common": {
+    "name": "Haustier-Ei",
+    "desc": "Daraus schlüpft ein gewöhnliches Haustier."
+  },
+  "egg_rare": {
+    "name": "Seltenes Haustier-Ei",
+    "desc": "Daraus schlüpft ein seltenes Haustier."
+  },
+  "egg_legendary": {
+    "name": "Drachenei",
+    "desc": "Darin steckt etwas Legendäres."
+  },
+  "pet_food": {
+    "name": "Tierfutter",
+    "desc": "Füttert dein Haustier."
+  },
+  "pet_treat": {
+    "name": "Leckerli",
+    "desc": "Macht dein Haustier glücklich und gibt XP."
+  },
+  "trophy_genesis": {
+    "name": "Genesis-Trophäe",
+    "desc": "Es wird nie mehr als 500 geben."
+  },
+  "crown_founder": {
+    "name": "Gründerkrone",
+    "desc": "Es wird nie mehr als 100 geben."
+  },
+  "statue_mint": {
+    "name": "Mint-Statue",
+    "desc": "Es wird nie mehr als 1.000 geben."
+  },
+  "season_relic": {
+    "name": "Saisonrelikt",
+    "desc": "Der Beweis, dass du eine Saison bezwungen hast."
+  },
+  "pickaxe_t1": {
+    "name": "Holzspitzhacke",
+    "desc": "Nötig für den Bergbau. Stufe 1."
+  },
+  "pickaxe_t2": {
+    "name": "Steinspitzhacke",
+    "desc": "Nötig für den Bergbau. Stufe 2."
+  },
+  "pickaxe_t3": {
+    "name": "Eisenspitzhacke",
+    "desc": "Nötig für den Bergbau. Stufe 3."
+  },
+  "pickaxe_t4": {
+    "name": "Diamantspitzhacke",
+    "desc": "Nötig für den Bergbau. Stufe 4."
+  },
+  "pickaxe_t5": {
+    "name": "Mythische Spitzhacke",
+    "desc": "Nötig für den Bergbau. Stufe 5."
+  },
+  "rod_t1": {
+    "name": "Holzangel",
+    "desc": "Nötig zum Angeln. Stufe 1."
+  },
+  "rod_t2": {
+    "name": "Steinangel",
+    "desc": "Nötig zum Angeln. Stufe 2."
+  },
+  "rod_t3": {
+    "name": "Eisenangel",
+    "desc": "Nötig zum Angeln. Stufe 3."
+  },
+  "rod_t4": {
+    "name": "Diamantangel",
+    "desc": "Nötig zum Angeln. Stufe 4."
+  },
+  "rod_t5": {
+    "name": "Mythische Angel",
+    "desc": "Nötig zum Angeln. Stufe 5."
+  },
+  "axe_t1": {
+    "name": "Holzaxt",
+    "desc": "Nötig zum Holzfällen. Stufe 1."
+  },
+  "axe_t2": {
+    "name": "Steinaxt",
+    "desc": "Nötig zum Holzfällen. Stufe 2."
+  },
+  "axe_t3": {
+    "name": "Eisenaxt",
+    "desc": "Nötig zum Holzfällen. Stufe 3."
+  },
+  "axe_t4": {
+    "name": "Diamantaxt",
+    "desc": "Nötig zum Holzfällen. Stufe 4."
+  },
+  "axe_t5": {
+    "name": "Mythische Axt",
+    "desc": "Nötig zum Holzfällen. Stufe 5."
+  },
+  "hoe_t1": {
+    "name": "Holzhacke",
+    "desc": "Nötig für die Landwirtschaft. Stufe 1."
+  },
+  "hoe_t2": {
+    "name": "Steinhacke",
+    "desc": "Nötig für die Landwirtschaft. Stufe 2."
+  },
+  "hoe_t3": {
+    "name": "Eisenhacke",
+    "desc": "Nötig für die Landwirtschaft. Stufe 3."
+  },
+  "hoe_t4": {
+    "name": "Diamanthacke",
+    "desc": "Nötig für die Landwirtschaft. Stufe 4."
+  },
+  "hoe_t5": {
+    "name": "Mythische Hacke",
+    "desc": "Nötig für die Landwirtschaft. Stufe 5."
+  }
+}

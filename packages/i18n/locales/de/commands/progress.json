@@ -1,0 +1,66 @@
+{
+  "level": {
+    "name": "level",
+    "description": "Dein globales Level und der Belohnungsfahrplan",
+    "options": {
+      "user": {
+        "name": "nutzer",
+        "description": "Einen anderen Spieler anzeigen"
+      }
+    }
+  },
+  "quests": {
+    "name": "quests",
+    "description": "Tägliche und wöchentliche Quests"
+  },
+  "achievements": {
+    "name": "erfolge",
+    "description": "Erfolge und Abzeichen",
+    "options": {
+      "category": {
+        "name": "kategorie",
+        "description": "Kategorie, die geöffnet werden soll",
+        "choices": {
+          "career": "Karriere",
+          "finance": "Finanzen",
+          "casino": "Casino",
+          "crime": "Verbrechen",
+          "progress": "Fortschritt"
+        }
+      }
+    }
+  },
+  "season": {
+    "name": "saison",
+    "description": "Saisonpass"
+  },
+  "leaderboard": {
+    "name": "rangliste",
+    "description": "Server- und globale Ranglisten",
+    "options": {
+      "board": {
+        "name": "liste",
+        "description": "Welche Rangliste",
+        "choices": {
+          "networth": "Nettovermögen",
+          "wallet": "Geldbörse",
+          "level": "Level",
+          "weekly": "Diese Woche verdient",
+          "streak": "Tagesserie",
+          "season": "Saison-XP",
+          "achievements": "Erfolge",
+          "casino": "Casinogewinn",
+          "portfolio": "Aktienportfolio"
+        }
+      },
+      "scope": {
+        "name": "bereich",
+        "description": "Dieser Server oder alle",
+        "choices": {
+          "server": "Server",
+          "global": "Global"
+        }
+      }
+    }
+  }
+}

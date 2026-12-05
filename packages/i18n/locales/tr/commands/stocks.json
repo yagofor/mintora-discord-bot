@@ -1,0 +1,96 @@
+{
+  "stocks": {
+    "name": "borsa",
+    "description": "Menkul kıymetler borsası",
+    "sub": {
+      "market": {
+        "name": "piyasa",
+        "description": "Tüm hisseler"
+      },
+      "view": {
+        "name": "göster",
+        "description": "Bir hissenin grafiği ve detayları",
+        "options": {
+          "ticker": {
+            "name": "kod",
+            "description": "Hisse kodu"
+          }
+        }
+      },
+      "buy": {
+        "name": "al",
+        "description": "Hisse al",
+        "options": {
+          "ticker": {
+            "name": "kod",
+            "description": "Hisse kodu"
+          },
+          "shares": {
+            "name": "adet",
+            "description": "Hisse adedi"
+          }
+        }
+      },
+      "sell": {
+        "name": "sat",
+        "description": "Hisse sat",
+        "options": {
+          "ticker": {
+            "name": "kod",
+            "description": "Hisse kodu"
+          },
+          "shares": {
+            "name": "adet",
+            "description": "Hisse adedi"
+          }
+        }
+      },
+      "portfolio": {
+        "name": "portföy",
+        "description": "Pozisyonların ve kâr/zarar"
+      },
+      "order": {
+        "name": "emir",
+        "description": "Limit veya stop emri ver",
+        "options": {
+          "ticker": {
+            "name": "kod",
+            "description": "Hisse kodu"
+          },
+          "side": {
+            "name": "yön",
+            "description": "Al veya sat",
+            "choices": {
+              "buy": "Al",
+              "sell": "Sat"
+            }
+          },
+          "type": {
+            "name": "tür",
+            "description": "Emir türü",
+            "choices": {
+              "limit": "Limit",
+              "stop": "Stop"
+            }
+          },
+          "shares": {
+            "name": "adet",
+            "description": "Hisse adedi"
+          },
+          "price": {
+            "name": "fiyat",
+            "description": "Tetik fiyatı"
+          }
+        }
+      },
+      "orders": {
+        "name": "emirler",
+        "description": "Açık emirlerin"
+      }
+    }
+  },
+  "gold": {
+    "name": "altın",
+    "description": "Altın al ve sat — enflasyona karşı korunma"
+  }
+}

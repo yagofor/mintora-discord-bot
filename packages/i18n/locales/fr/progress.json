@@ -1,0 +1,362 @@
+{
+  "titles": {
+    "apprentice": "Apprenti",
+    "entrepreneur": "Entrepreneur",
+    "magnate": "Magnat",
+    "legend": "Légende",
+    "immortal": "Immortel",
+    "hustler": "Débrouillard",
+    "investor": "Investisseur",
+    "gambler": "Flambeur",
+    "tycoon": "Tycoon",
+    "mogul": "Nabab",
+    "season_champion": "Champion de saison",
+    "season_finalist": "Finaliste de saison",
+    "season_veteran": "Vétéran de saison",
+    "season_legend": "Légende de saison"
+  },
+  "prestige": {
+    "not_ready": "Le prestige se débloque au niveau {{level}}.",
+    "max": "Tu as atteint le prestige maximal."
+  },
+  "level": {
+    "title": "Ton niveau",
+    "title_of": "Niveau de {{user}}",
+    "max_reached": "Niveau maximal atteint — place au prestige !",
+    "total_xp": "XP totale",
+    "prestige": "Prestige",
+    "next_unlocks": "À venir",
+    "next_crate": "Une caisse t'attend au niveau {{level}}.",
+    "roadmap": "Feuille de route des récompenses",
+    "roadmap_subtitle": "Ce que chaque niveau débloque",
+    "roadmap_hint": "Chaque niveau rapporte des pièces, tous les 5 niveaux une caisse, et les paliers ajoutent des titres.",
+    "prestige_button": "Prestige",
+    "prestige_title": "Prestige {{next}} ?",
+    "prestige_body": "Tu repars au niveau 1, mais tu gardes ton argent, tes objets et tes déblocages, et tu gagnes un bonus permanent de **+{{bonus}}** d'XP et de travail. C'est irréversible.",
+    "prestige_confirm": "Passer au prestige"
+  },
+  "quests": {
+    "title": "Quêtes",
+    "subtitle": "Termine des quêtes pour gagner des pièces, de l'XP et de l'XP de saison",
+    "daily": "Quêtes quotidiennes",
+    "weekly": "Quête hebdomadaire",
+    "resets": "nouvelles {{when}}",
+    "older": "{{count}} quête(s) terminée(s) des périodes précédentes attendent d'être récupérée(s).",
+    "claim_all": "Récupérer les récompenses",
+    "claim_count": "Récupérer {{count}} récompense(s)",
+    "reroll_placeholder": "Échanger une quête (1 gratuite par période)…",
+    "reroll_hint": "Un échange gratuit par jour et par semaine",
+    "claimed_title": "{{count}} récompense(s) de quête récupérée(s) !",
+    "nothing_to_claim": "Tu n'as aucune quête terminée à récupérer.",
+    "not_found": "Cette quête n'est plus active.",
+    "already_done": "Cette quête est déjà terminée.",
+    "reroll_used": "Tu as déjà utilisé l'échange gratuit de cette période.",
+    "no_alternative": "Aucune autre quête n'est disponible pour le moment.",
+    "names": {
+      "shifts": "Fais {{target}} services de travail",
+      "perfect_shifts": "Termine {{target}} service(s) avec un score parfait",
+      "earn_work": "Gagne {{target}} au travail",
+      "earn": "Gagne {{target}} au travail",
+      "explore": "Pars en {{target}} aventure(s)",
+      "sell": "Vends {{target}} objets au marché",
+      "market": "Gagne {{target}} au marché",
+      "craft": "Fabrique {{target}} objets",
+      "contracts": "Livre {{target}} marchandises aux contrats de la ville",
+      "casino": "Joue {{target}} manches au casino",
+      "trade": "Passe {{target}} ordre(s) en Bourse",
+      "eat": "Prends {{target}} repas",
+      "crime": "Réussis {{target}} crime(s)",
+      "save": "Dépose {{target}} à la banque",
+      "daily": "Récupère ta récompense quotidienne {{target}} fois"
+    }
+  },
+  "achievements": {
+    "title": "Succès",
+    "subtitle": "{{unlocked}} / {{total}} paliers débloqués",
+    "hint": "Les récompenses sont versées automatiquement. Le dernier palier de chaque succès donne son badge.",
+    "completed": "terminé",
+    "categories": {
+      "career": "Carrière",
+      "finance": "Finance",
+      "casino": "Casino",
+      "crime": "Crime",
+      "progress": "Progression"
+    },
+    "worker": {
+      "name": "Bourreau de travail",
+      "desc": "Termine des services de travail"
+    },
+    "perfectionist": {
+      "name": "Perfectionniste",
+      "desc": "Termine des services avec un score parfait"
+    },
+    "breadwinner": {
+      "name": "Soutien de famille",
+      "desc": "Gagne de l'argent au travail"
+    },
+    "artisan": {
+      "name": "Artisan",
+      "desc": "Fabrique des objets"
+    },
+    "explorer": {
+      "name": "Explorateur",
+      "desc": "Pars à l'aventure"
+    },
+    "contractor": {
+      "name": "Prestataire",
+      "desc": "Livre des marchandises aux contrats de la ville"
+    },
+    "foodie": {
+      "name": "Gourmet",
+      "desc": "Mange"
+    },
+    "goldsmith": {
+      "name": "Orfèvre",
+      "desc": "Raffine des lingots d'or"
+    },
+    "merchant": {
+      "name": "Marchand",
+      "desc": "Gagne de l'argent au marché de la ville"
+    },
+    "investor": {
+      "name": "Investisseur",
+      "desc": "Négocie des actions"
+    },
+    "shareholder": {
+      "name": "Actionnaire",
+      "desc": "Touche des dividendes"
+    },
+    "banker": {
+      "name": "Banquier",
+      "desc": "Gagne des intérêts à la banque"
+    },
+    "saver": {
+      "name": "Épargnant",
+      "desc": "Ouvre des dépôts à terme"
+    },
+    "creditworthy": {
+      "name": "Solvable",
+      "desc": "Rembourse tes prêts à temps"
+    },
+    "taxpayer": {
+      "name": "Contribuable",
+      "desc": "Paie des impôts"
+    },
+    "generous": {
+      "name": "Généreux",
+      "desc": "Envoie de l'argent à d'autres joueurs"
+    },
+    "gambler": {
+      "name": "Joueur",
+      "desc": "Joue des manches au casino"
+    },
+    "lucky": {
+      "name": "Chanceux",
+      "desc": "Gagne des manches au casino"
+    },
+    "high_roller": {
+      "name": "Flambeur",
+      "desc": "Plus gros gain unique au casino"
+    },
+    "duelist": {
+      "name": "Duelliste",
+      "desc": "Gagne des duels"
+    },
+    "jockey": {
+      "name": "Jockey",
+      "desc": "Gagne des paris sur les courses hippiques"
+    },
+    "ticket_holder": {
+      "name": "Détenteur de ticket",
+      "desc": "Achète des tickets de loterie"
+    },
+    "jackpot": {
+      "name": "Jackpot !",
+      "desc": "Gagne la loterie hebdomadaire"
+    },
+    "criminal": {
+      "name": "Malfrat",
+      "desc": "Réussis des crimes"
+    },
+    "robber": {
+      "name": "Voleur",
+      "desc": "Vole d'autres joueurs"
+    },
+    "mastermind": {
+      "name": "Cerveau",
+      "desc": "Réussis des casses"
+    },
+    "survivor": {
+      "name": "Survivant",
+      "desc": "Fais-toi voler (et continue)"
+    },
+    "dedicated": {
+      "name": "Assidu",
+      "desc": "Récupère des récompenses quotidiennes"
+    },
+    "streaker": {
+      "name": "En feu",
+      "desc": "Atteins une série quotidienne"
+    },
+    "climber": {
+      "name": "Grimpeur",
+      "desc": "Atteins des niveaux"
+    },
+    "reborn": {
+      "name": "Renaissance",
+      "desc": "Passe au prestige"
+    },
+    "collector": {
+      "name": "Collectionneur",
+      "desc": "Utilise des objets"
+    },
+    "season_pass": {
+      "name": "Habitué de la saison",
+      "desc": "Récupère des paliers du passe de saison"
+    }
+  },
+  "badges": {
+    "worker": "Bourreau de travail",
+    "perfectionist": "Perfectionniste",
+    "breadwinner": "Soutien de famille",
+    "artisan": "Artisan",
+    "explorer": "Explorateur",
+    "contractor": "Prestataire",
+    "foodie": "Gourmet",
+    "goldsmith": "Orfèvre",
+    "merchant": "Marchand",
+    "investor": "Investisseur",
+    "shareholder": "Actionnaire",
+    "banker": "Banquier",
+    "saver": "Épargnant",
+    "creditworthy": "Solvable",
+    "taxpayer": "Contribuable",
+    "generous": "Généreux",
+    "gambler": "Joueur",
+    "lucky": "Chanceux",
+    "high_roller": "Flambeur",
+    "duelist": "Duelliste",
+    "jockey": "Jockey",
+    "ticket_holder": "Détenteur de ticket",
+    "jackpot": "Jackpot !",
+    "criminal": "Malfrat",
+    "robber": "Voleur",
+    "mastermind": "Cerveau",
+    "survivor": "Survivant",
+    "dedicated": "Assidu",
+    "streaker": "En feu",
+    "climber": "Grimpeur",
+    "reborn": "Renaissance",
+    "collector": "Collectionneur",
+    "season_pass": "Habitué de la saison",
+    "season": "Légende de saison",
+    "statue": "Statue Mint",
+    "genesis": "Trophée Genèse",
+    "founder": "Couronne du fondateur"
+  },
+  "unlocks": {
+    "explore": "Aventures (/explore)",
+    "pay": "Envoi d'argent (/pay)",
+    "craft": "Fabrication",
+    "market": "Marché de la ville",
+    "contracts": "Contrats de la ville",
+    "stocks": "Bourse",
+    "gold": "Commerce de l'or",
+    "monthly": "Récompense mensuelle",
+    "lottery": "Loterie hebdomadaire",
+    "auction": "Hôtel des ventes",
+    "trade": "Échanges entre joueurs",
+    "pets": "Compagnons",
+    "loans": "Prêts bancaires",
+    "insurance": "Assurances",
+    "crime": "Crime",
+    "rob": "Voler des joueurs",
+    "title_apprentice": "Titre : Apprenti",
+    "business": "Entreprises",
+    "deposits": "Dépôts à terme",
+    "property": "Immobilier",
+    "vip1": "VIP I du casino",
+    "business_slot": "+1 emplacement d'entreprise",
+    "title_entrepreneur": "Titre : Entrepreneur",
+    "heist": "Casses",
+    "advanced_jobs": "Carrières avancées",
+    "limitOrders": "Ordres limite et stop",
+    "vip2": "VIP II du casino",
+    "title_magnate": "Titre : Magnat",
+    "island": "Îles privées",
+    "title_legend": "Titre : Légende",
+    "prestige": "Prestige",
+    "title_immortal": "Titre : Immortel"
+  },
+  "notices": {
+    "title": "Progression",
+    "achievement": "Succès débloqué : **{{name}}**",
+    "badge": "Nouveau badge : {{badge}}",
+    "quest": "Quête terminée : **{{quest}}**",
+    "level_up": "Niveau {{level}} atteint !"
+  },
+  "season": {
+    "title": "Saison {{number}} · {{theme}}",
+    "ends": "Fin {{when}}",
+    "tier": "Palier {{tier}} / {{max}}",
+    "maxed": "Tous les paliers sont atteints !",
+    "pass": "Passe",
+    "premium": "Premium",
+    "free": "Gratuit",
+    "season_xp": "XP de saison",
+    "next_tiers": "Prochains paliers (gratuit ┃ premium)",
+    "hint": "Toute l'XP que tu gagnes compte aussi comme XP de saison. Les quêtes donnent de gros bonus.",
+    "claim_count": "Récupérer {{count}}",
+    "buy": "Premium · {{price}}",
+    "all_tiers": "Tous les paliers",
+    "top": "Top 10 de la saison",
+    "columns": "Gratuit ┃ Premium · ✅ récupéré · 🎁 prêt · 🔒 premium uniquement",
+    "prizes_hint": "Les 25 premiers gagnent des prix à la fin de la saison ; le n° 1 devient Champion de saison.",
+    "claimed": "{{count}} récompense(s) récupérée(s) !",
+    "bought": "Passe premium débloqué pour {{price}}.",
+    "confirm_title": "Débloquer le passe premium ?",
+    "confirm_body": "Pour **{{price}}**, tu débloques la piste premium de cette saison, y compris les paliers déjà atteints. La moitié du prix est détruite, l'autre moitié va au Trésor.",
+    "already_premium": "Tu as déjà le passe premium.",
+    "nothing_to_claim": "Il n'y a encore rien à récupérer.",
+    "prize_title": "La saison {{season}} est terminée !",
+    "prize": "Tu as fini **n° {{rank}}** et gagné **{{amount}}**. Une nouvelle saison a commencé !",
+    "themes": {
+      "genesis": "Genèse",
+      "gold_rush": "Ruée vers l'or",
+      "neon_city": "Ville néon",
+      "frontier": "Frontière",
+      "deep_sea": "Grands fonds",
+      "skyline": "Gratte-ciel",
+      "harvest": "Moisson"
+    }
+  },
+  "leaderboard": {
+    "boards": {
+      "networth": "Patrimoine",
+      "wallet": "Portefeuille",
+      "level": "Niveau",
+      "weekly": "Gagné cette semaine",
+      "streak": "Série quotidienne",
+      "season": "XP de saison",
+      "achievements": "Succès",
+      "casino": "Profit au casino",
+      "portfolio": "Portefeuille d'actions"
+    },
+    "server": "Classement du serveur · {{server}}",
+    "global": "Classement mondial",
+    "you": "Tu es **#{{rank}}** · {{value}}",
+    "unranked": "Tu n'apparais pas encore dans ce classement.",
+    "updated": "mis à jour {{when}}",
+    "server_hint": "Joueurs ayant utilisé le bot sur ce serveur",
+    "privacy": "masque-toi dans /settings",
+    "choose": "Choisis un classement…",
+    "empty": "Personne ici pour l'instant."
+  },
+  "reminders": {
+    "daily_title": "Ta récompense quotidienne est prête",
+    "daily": "Récupère-la avec /daily pour garder ta série.",
+    "energy_title": "Ton énergie est au maximum",
+    "energy": "C'est l'heure d'un nouveau service — /work.",
+    "footer": "Tu peux désactiver les rappels dans /settings."
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "botinfo": {
+    "name": "botinfo",
+    "description": "Bot-Statistiken, Shards und nützliche Links"
+  },
+  "admin": {
+    "name": "admin",
+    "description": "Werkzeuge für das Mintora-Team",
+    "group": {
+      "user": {
+        "name": "user",
+        "description": "Einen Nutzer verwalten",
+        "sub": {
+          "ban": {
+            "name": "ban",
+            "description": "Nutzer vom Bot sperren (er erhält eine DM mit dem Grund)",
+            "options": {
+              "user": {
+                "name": "user",
+                "description": "Zu sperrender Nutzer"
+              },
+              "reason": {
+                "name": "reason",
+                "description": "Grund, der dem Nutzer angezeigt wird"
+              },
+              "duration": {
+                "name": "duration",
+                "description": "z. B. 12h, 7d, 30d — leer bedeutet dauerhaft"
+              },
+              "evidence": {
+                "name": "evidence",
+                "description": "Interne Notiz / Link zum Beweis (für den Nutzer unsichtbar)"
+              },
+              "appealable": {
+                "name": "appealable",
+                "description": "Einspruch erlauben (Standard: ja)"
+              }
+            }
+          },
+          "unban": {
+            "name": "unban",
+            "description": "Eine Sperre aufheben",
+            "options": {
+              "user": {
+                "name": "user",
+                "description": "Zu entsperrender Nutzer"
+              },
+              "reason": {
+                "name": "reason",
+                "description": "Notiz an den Nutzer"
+              }
+            }
+          },
+          "info": {
+            "name": "info",
+            "description": "Vollständiges Profil, Kontostände und Moderationsverlauf",
+            "options": {
+              "user": {
+                "name": "user",
+                "description": "Zu prüfender Nutzer"
+              }
+            }
+          },
+          "freeze": {
+            "name": "freeze",
+            "description": "Vermögen eines Nutzers einfrieren oder freigeben",
+            "options": {
+              "user": {
+                "name": "user",
+                "description": "Zielnutzer"
+              },
+              "frozen": {
+                "name": "frozen",
+                "description": "Einfrieren (true) oder freigeben (false)"
+              }
+            }
+          }
+        }
+      },
+      "economy": {
+        "name": "economy",
+        "description": "Geldpolitik",
+        "sub": {
+          "mint": {
+            "name": "mint",
+            "description": "Neues Geld in die Staatskasse drucken (zeigt zuerst die Inflationskosten)",
+            "options": {
+              "amount": {
+                "name": "amount",
+                "description": "Zu druckender Betrag, z. B. 50m"
+              },
+              "reason": {
+                "name": "reason",
+                "description": "Öffentlicher Grund (erscheint in den Nachrichten)"
+              }
+            }
+          },
+          "burn": {
+            "name": "burn",
+            "description": "Geld aus der Staatskasse vernichten",
+            "options": {
+              "amount": {
+                "name": "amount",
+                "description": "Zu vernichtender Betrag"
+              },
+              "reason": {
+                "name": "reason",
+                "description": "Öffentlicher Grund"
+              }
+            }
+          },
+          "status": {
+            "name": "status",
+            "description": "Ledger-Prüfung und Status der Zentralbank"
+          }
+        }
+      },
+      "guild": {
+        "name": "guild",
+        "description": "Server-Sperrliste",
+        "sub": {
+          "blacklist": {
+            "name": "blacklist",
+            "description": "Einen Server sperren (der Bot verlässt ihn)",
+            "options": {
+              "id": {
+                "name": "id",
+                "description": "Server-ID"
+              },
+              "reason": {
+                "name": "reason",
+                "description": "Grund"
+              }
+            }
+          },
+          "unblacklist": {
+            "name": "unblacklist",
+            "description": "Einen Server von der Sperrliste nehmen",
+            "options": {
+              "id": {
+                "name": "id",
+                "description": "Server-ID"
+              }
+            }
+          }
+        }
+      },
+      "system": {
+        "name": "system",
+        "description": "Botweite Schalter",
+        "sub": {
+          "maintenance": {
+            "name": "maintenance",
+            "description": "Wartungsmodus ein- oder ausschalten",
+            "options": {
+              "enabled": {
+                "name": "enabled",
+                "description": "An oder aus"
+              },
+              "message": {
+                "name": "message",
+                "description": "Nachricht für die Nutzer"
+              }
+            }
+          }
+        }
+      },
+      "staff": {
+        "name": "staff",
+        "description": "Teamrollen",
+        "sub": {
+          "set": {
+            "name": "set",
+            "description": "Eine Teamrolle vergeben",
+            "options": {
+              "user": {
+                "name": "user",
+                "description": "Nutzer"
+              },
+              "role": {
+                "name": "role",
+                "description": "Rolle",
+                "choices": {
+                  "admin": "Admin",
+                  "economist": "Ökonom",
+                  "moderator": "Moderator",
+                  "support": "Support",
+                  "viewer": "Beobachter"
+                }
+              }
+            }
+          },
+          "remove": {
+            "name": "remove",
+            "description": "Ein Teammitglied entfernen",
+            "options": {
+              "user": {
+                "name": "user",
+                "description": "Nutzer"
+              }
+            }
+          },
+          "list": {
+            "name": "list",
+            "description": "Teammitglieder auflisten"
+          }
+        }
+      },
+      "support": {
+        "name": "support",
+        "description": "Automatisierung des Support-Servers",
+        "sub": {
+          "setup": {
+            "name": "setup",
+            "description": "Kanäle, Rollen und Panels erstellen oder reparieren"
+          },
+          "automod": {
+            "name": "automod",
+            "description": "Die nativen AutoMod-Regeln installieren"
+          },
+          "status": {
+            "name": "status",
+            "description": "Was eingerichtet ist und was fehlt"
+          }
+        }
+      },
+      "event": {
+        "name": "event",
+        "description": "Live-Events auf dem Support-Server",
+        "sub": {
+          "start": {
+            "name": "start",
+            "description": "Jetzt ein Live-Event starten",
+            "options": {
+              "type": {
+                "name": "type",
+                "description": "Event-Typ",
+                "choices": {
+                  "trivia": "Quiz",
+                  "math": "Kopfrechnen",
+                  "chest": "Schatztruhe",
+                  "boss": "Bosskampf",
+                  "prediction": "Marktprognose",
+                  "auction": "Live-Auktion",
+                  "wordhunt": "Wortjagd",
+                  "effect": "Globaler Bonus"
+                }
+              }
+            }
+          },
+          "end": {
+            "name": "end",
+            "description": "Das laufende Event beenden"
+          }
+        }
+      },
+      "giveaway": {
+        "name": "giveaway",
+        "description": "Gewinnspiele auf dem Support-Server",
+        "sub": {
+          "start": {
+            "name": "start",
+            "description": "Ein Gewinnspiel starten",
+            "options": {
+              "title": {
+                "name": "title",
+                "description": "Titel des Gewinnspiels"
+              },
+              "coins": {
+                "name": "coins",
+                "description": "Preis pro Gewinner (realer Wert)"
+              },
+              "winners": {
+                "name": "winners",
+                "description": "Anzahl der Gewinner"
+              },
+              "hours": {
+                "name": "hours",
+                "description": "Dauer in Stunden"
+              },
+              "level": {
+                "name": "level",
+                "description": "Mindestlevel"
+              }
+            }
+          },
+          "end": {
+            "name": "end",
+            "description": "Ein Gewinnspiel sofort beenden",
+            "options": {
+              "id": {
+                "name": "id",
+                "description": "Nummer des Gewinnspiels"
+              }
+            }
+          },
+          "reroll": {
+            "name": "reroll",
+            "description": "Neue Gewinner ziehen",
+            "options": {
+              "id": {
+                "name": "id",
+                "description": "Nummer des Gewinnspiels"
+              },
+              "winners": {
+                "name": "winners",
+                "description": "Wie viele neue Gewinner"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

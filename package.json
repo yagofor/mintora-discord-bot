@@ -1,0 +1,49 @@
+{
+  "name": "mintora",
+  "version": "1.1.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "description": "Mintora — global Discord economy bot with a limited money supply",
+  "homepage": "https://github.com/yagofor/mintora-discord-bot#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yagofor/mintora-discord-bot.git"
+  },
+  "bugs": "https://github.com/yagofor/mintora-discord-bot/issues",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter \"./apps/**\" dev",
+    "dev:bot": "pnpm --filter @mintora/bot dev",
+    "dev:worker": "pnpm --filter @mintora/worker dev",
+    "dev:web": "pnpm --filter @mintora/web dev",
+    "start:bot": "pnpm --filter @mintora/bot start",
+    "start:worker": "pnpm --filter @mintora/worker start",
+    "start:web": "pnpm --filter @mintora/web start",
+    "build:web": "pnpm --filter @mintora/web build",
+    "db:generate": "pnpm --filter @mintora/db generate",
+    "db:migrate": "pnpm --filter @mintora/db migrate",
+    "db:seed": "pnpm --filter @mintora/core seed",
+    "db:demo": "pnpm --filter @mintora/core demo",
+    "db:local": "bash scripts/dev-db.sh",
+    "commands:deploy": "pnpm --filter @mintora/bot deploy-commands",
+    "emojis:generate": "pnpm --filter @mintora/discord-ui emojis:generate",
+    "emojis:sync": "pnpm --filter @mintora/discord-ui emojis:sync",
+    "check:bot": "pnpm --filter @mintora/bot check",
+    "sim": "node scripts/simulate.js",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "test": "vitest run",
+    "test:emojis": "MINTORA_TEST_CUSTOM_EMOJIS=1 vitest run apps/bot/test packages/discord-ui/test",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.6",
+    "vitest": "5.1.0",
+    "@mintora/db": "workspace:*",
+    "drizzle-orm": "0.45.4"
+  }
+}

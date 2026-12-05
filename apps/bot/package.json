@@ -1,0 +1,23 @@
+{
+  "name": "@mintora/bot",
+  "version": "1.0.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "deploy-commands": "node scripts/deploy-commands.js",
+    "check": "node scripts/check.js"
+  },
+  "dependencies": {
+    "@mintora/config": "workspace:*",
+    "@mintora/core": "workspace:*",
+    "@mintora/db": "workspace:*",
+    "@mintora/discord-ui": "workspace:*",
+    "@mintora/i18n": "workspace:*",
+    "discord.js": "14.28.1",
+    "drizzle-orm": "0.45.4",
+    "nanoid": "6.0.2"
+  }
+}

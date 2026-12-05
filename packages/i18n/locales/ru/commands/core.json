@@ -1,0 +1,315 @@
+{
+  "botinfo": {
+    "name": "о-боте",
+    "description": "Статистика бота, шарды и полезные ссылки"
+  },
+  "admin": {
+    "name": "admin",
+    "description": "Инструменты команды Mintora",
+    "group": {
+      "user": {
+        "name": "user",
+        "description": "Управление пользователем",
+        "sub": {
+          "ban": {
+            "name": "ban",
+            "description": "Забанить пользователя в боте (он получит ЛС с причиной)",
+            "options": {
+              "user": {
+                "name": "user",
+                "description": "Кого забанить"
+              },
+              "reason": {
+                "name": "reason",
+                "description": "Причина, которую увидит пользователь"
+              },
+              "duration": {
+                "name": "duration",
+                "description": "например, 12h, 7d, 30d — пусто значит навсегда"
+              },
+              "evidence": {
+                "name": "evidence",
+                "description": "Внутренняя заметка / ссылка на доказательства (пользователь не видит)"
+              },
+              "appealable": {
+                "name": "appealable",
+                "description": "Разрешить апелляцию (по умолчанию: да)"
+              }
+            }
+          },
+          "unban": {
+            "name": "unban",
+            "description": "Снять бан",
+            "options": {
+              "user": {
+                "name": "user",
+                "description": "Кого разбанить"
+              },
+              "reason": {
+                "name": "reason",
+                "description": "Заметка для пользователя"
+              }
+            }
+          },
+          "info": {
+            "name": "info",
+            "description": "Полный профиль, балансы и история модерации",
+            "options": {
+              "user": {
+                "name": "user",
+                "description": "Кого проверить"
+              }
+            }
+          },
+          "freeze": {
+            "name": "freeze",
+            "description": "Заморозить или разморозить активы пользователя",
+            "options": {
+              "user": {
+                "name": "user",
+                "description": "Пользователь"
+              },
+              "frozen": {
+                "name": "frozen",
+                "description": "Заморозить (true) или разморозить (false)"
+              }
+            }
+          }
+        }
+      },
+      "economy": {
+        "name": "economy",
+        "description": "Денежно-кредитная политика",
+        "sub": {
+          "mint": {
+            "name": "mint",
+            "description": "Напечатать деньги в казну (сначала покажет цену в инфляции)",
+            "options": {
+              "amount": {
+                "name": "amount",
+                "description": "Сколько напечатать, например 50m"
+              },
+              "reason": {
+                "name": "reason",
+                "description": "Публичная причина (попадёт в новости)"
+              }
+            }
+          },
+          "burn": {
+            "name": "burn",
+            "description": "Уничтожить деньги из казны",
+            "options": {
+              "amount": {
+                "name": "amount",
+                "description": "Сколько уничтожить"
+              },
+              "reason": {
+                "name": "reason",
+                "description": "Публичная причина"
+              }
+            }
+          },
+          "status": {
+            "name": "status",
+            "description": "Аудит реестра и состояние ЦБ"
+          }
+        }
+      },
+      "guild": {
+        "name": "guild",
+        "description": "Чёрный список серверов",
+        "sub": {
+          "blacklist": {
+            "name": "blacklist",
+            "description": "Внести сервер в чёрный список (бот покинет его)",
+            "options": {
+              "id": {
+                "name": "id",
+                "description": "ID сервера"
+              },
+              "reason": {
+                "name": "reason",
+                "description": "Причина"
+              }
+            }
+          },
+          "unblacklist": {
+            "name": "unblacklist",
+            "description": "Убрать сервер из чёрного списка",
+            "options": {
+              "id": {
+                "name": "id",
+                "description": "ID сервера"
+              }
+            }
+          }
+        }
+      },
+      "system": {
+        "name": "system",
+        "description": "Глобальные переключатели бота",
+        "sub": {
+          "maintenance": {
+            "name": "maintenance",
+            "description": "Включить или выключить режим обслуживания",
+            "options": {
+              "enabled": {
+                "name": "enabled",
+                "description": "Вкл. или выкл."
+              },
+              "message": {
+                "name": "message",
+                "description": "Сообщение для пользователей"
+              }
+            }
+          }
+        }
+      },
+      "staff": {
+        "name": "staff",
+        "description": "Роли команды",
+        "sub": {
+          "set": {
+            "name": "set",
+            "description": "Выдать роль команды",
+            "options": {
+              "user": {
+                "name": "user",
+                "description": "Пользователь"
+              },
+              "role": {
+                "name": "role",
+                "description": "Роль",
+                "choices": {
+                  "admin": "Администратор",
+                  "economist": "Экономист",
+                  "moderator": "Модератор",
+                  "support": "Поддержка",
+                  "viewer": "Наблюдатель"
+                }
+              }
+            }
+          },
+          "remove": {
+            "name": "remove",
+            "description": "Убрать участника команды",
+            "options": {
+              "user": {
+                "name": "user",
+                "description": "Пользователь"
+              }
+            }
+          },
+          "list": {
+            "name": "list",
+            "description": "Список участников команды"
+          }
+        }
+      },
+      "support": {
+        "name": "support",
+        "description": "Автоматизация сервера поддержки",
+        "sub": {
+          "setup": {
+            "name": "setup",
+            "description": "Создать или починить каналы, роли и панели"
+          },
+          "automod": {
+            "name": "automod",
+            "description": "Установить встроенные правила AutoMod"
+          },
+          "status": {
+            "name": "status",
+            "description": "Что настроено и чего не хватает"
+          }
+        }
+      },
+      "event": {
+        "name": "event",
+        "description": "Живые события на сервере поддержки",
+        "sub": {
+          "start": {
+            "name": "start",
+            "description": "Запустить живое событие прямо сейчас",
+            "options": {
+              "type": {
+                "name": "type",
+                "description": "Тип события",
+                "choices": {
+                  "trivia": "Викторина",
+                  "math": "Быстрый счёт",
+                  "chest": "Сундук с сокровищами",
+                  "boss": "Битва с боссом",
+                  "prediction": "Прогноз рынка",
+                  "auction": "Живой аукцион",
+                  "wordhunt": "Охота за словами",
+                  "effect": "Глобальный бонус"
+                }
+              }
+            }
+          },
+          "end": {
+            "name": "end",
+            "description": "Завершить текущее событие"
+          }
+        }
+      },
+      "giveaway": {
+        "name": "giveaway",
+        "description": "Розыгрыши на сервере поддержки",
+        "sub": {
+          "start": {
+            "name": "start",
+            "description": "Начать розыгрыш",
+            "options": {
+              "title": {
+                "name": "title",
+                "description": "Название розыгрыша"
+              },
+              "coins": {
+                "name": "coins",
+                "description": "Приз на победителя (реальная стоимость)"
+              },
+              "winners": {
+                "name": "winners",
+                "description": "Количество победителей"
+              },
+              "hours": {
+                "name": "hours",
+                "description": "Длительность в часах"
+              },
+              "level": {
+                "name": "level",
+                "description": "Минимальный уровень"
+              }
+            }
+          },
+          "end": {
+            "name": "end",
+            "description": "Завершить розыгрыш сейчас",
+            "options": {
+              "id": {
+                "name": "id",
+                "description": "Номер розыгрыша"
+              }
+            }
+          },
+          "reroll": {
+            "name": "reroll",
+            "description": "Выбрать новых победителей",
+            "options": {
+              "id": {
+                "name": "id",
+                "description": "Номер розыгрыша"
+              },
+              "winners": {
+                "name": "winners",
+                "description": "Сколько новых победителей"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

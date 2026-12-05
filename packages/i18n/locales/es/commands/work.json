@@ -1,0 +1,99 @@
+{
+  "work": {
+    "name": "trabajar",
+    "description": "Haz un turno en tu trabajo (minijuego interactivo)"
+  },
+  "job": {
+    "name": "empleo",
+    "description": "Explora trabajos, preséntate y gestiona tu carrera"
+  },
+  "energy": {
+    "name": "energía",
+    "description": "Consulta tu energía y come algo"
+  },
+  "market": {
+    "name": "mercado",
+    "description": "Mercado de la ciudad: vende recursos y compra materiales",
+    "sub": {
+      "view": {
+        "name": "precios",
+        "description": "Consultar precios",
+        "options": {
+          "category": {
+            "name": "categoría",
+            "description": "Categoría",
+            "choices": {
+              "resource": "Recursos",
+              "material": "Materiales",
+              "food": "Comida"
+            }
+          }
+        }
+      },
+      "sell": {
+        "name": "vender",
+        "description": "Vende un objeto a la ciudad",
+        "options": {
+          "item": {
+            "name": "objeto",
+            "description": "Objeto que vender"
+          },
+          "quantity": {
+            "name": "cantidad",
+            "description": "Cantidad o «todo» (por defecto: todo)"
+          }
+        }
+      },
+      "buy": {
+        "name": "comprar",
+        "description": "Compra en el almacén de la ciudad",
+        "options": {
+          "item": {
+            "name": "objeto",
+            "description": "Objeto que comprar"
+          },
+          "quantity": {
+            "name": "cantidad",
+            "description": "Cantidad"
+          }
+        }
+      }
+    }
+  },
+  "craft": {
+    "name": "fabricar",
+    "description": "Fabrica bienes con tus recursos"
+  },
+  "contracts": {
+    "name": "contratos",
+    "description": "Contratos globales de la ciudad en los que todos colaboran"
+  },
+  "explore": {
+    "name": "explorar",
+    "description": "Vive una aventura corta con decisiones"
+  },
+  "inventory": {
+    "name": "inventario",
+    "description": "Tus objetos",
+    "options": {
+      "user": {
+        "name": "usuario",
+        "description": "Ver el inventario de otra persona"
+      }
+    }
+  },
+  "use": {
+    "name": "usar",
+    "description": "Usa, come o abre un objeto",
+    "options": {
+      "item": {
+        "name": "objeto",
+        "description": "Objeto que usar"
+      },
+      "quantity": {
+        "name": "cantidad",
+        "description": "Cuántos (por defecto 1)"
+      }
+    }
+  }
+}

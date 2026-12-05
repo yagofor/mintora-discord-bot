@@ -1,0 +1,14 @@
+{
+  "botinfo": {
+    "subtitle": "Version {{version}} · une économie mondiale à masse monétaire limitée",
+    "servers": "Serveurs",
+    "users": "Utilisateurs",
+    "shard": "Shard",
+    "ping": "Ping",
+    "uptime": "Disponibilité",
+    "memory": "Mémoire",
+    "supply": "Masse monétaire",
+    "cpi": "Indice des prix",
+    "footer": "Chaque pièce en circulation n'existe qu'une seule fois. Rien n'est imprimé gratuitement."
+  }
+}

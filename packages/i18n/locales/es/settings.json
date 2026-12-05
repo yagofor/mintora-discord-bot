@@ -1,0 +1,33 @@
+{
+  "title": "Ajustes",
+  "subtitle": "Estos ajustes te acompañan en todos los servidores",
+  "language": "Idioma",
+  "language_placeholder": "Elige tu idioma…",
+  "auto": "Automático (idioma de Discord)",
+  "dm_transfers": "MD de transferencias",
+  "reminders": "Recordatorios",
+  "hide_leaderboard": "Ocultarme en las clasificaciones",
+  "passive": "Modo pasivo",
+  "passive_hint": "El modo pasivo te protege de los robos, pero tampoco puedes robar a otros. Cambiarlo tiene una espera de 24 h.",
+  "passive_locked": "podrás cambiarlo de nuevo {{when}}",
+  "server": {
+    "title": "Ajustes del servidor",
+    "language": "Idioma predeterminado",
+    "language_auto": "El idioma de cada miembro",
+    "modules": "Funciones desactivadas",
+    "modules_placeholder": "Desactivar funciones en este servidor…",
+    "all_enabled": "Todo activado",
+    "announcements": "Canal de anuncios",
+    "announcements_placeholder": "Canal para los anuncios de Mintora…",
+    "leaderboard": "Clasificación del servidor",
+    "hint": "La economía es global: estas opciones solo cambian cómo se comporta Mintora en este servidor."
+  },
+  "modules": {
+    "casino": "Casino",
+    "crime": "Crimen y robos",
+    "stocks": "Bolsa",
+    "market": "Mercado",
+    "leaderboard": "Clasificaciones",
+    "pvp": "Duelos PvP"
+  }
+}

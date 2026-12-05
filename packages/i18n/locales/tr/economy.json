@@ -1,0 +1,189 @@
+{
+  "balance": {
+    "title": "{{name}} bakiyesi",
+    "subtitle": "Seviye {{level}} · 🔥 {{streak}} günlük seri",
+    "wallet": "Cüzdan",
+    "bank": "Banka",
+    "networth": "Net servet",
+    "real_value": "Alım gücü",
+    "real_value_hint": "genesis fiyatlarıyla {{amount}}",
+    "deposit_all": "Hepsini yatır",
+    "deposit": "Yatır…",
+    "withdraw": "Çek…",
+    "wallet_risk": "Cüzdandaki para çalınabilir — banka onu güvende tutar.",
+    "breakdown": "Portföy {{portfolio}} · Emlak {{property}} · İşletme {{business}} · Borç {{debt}}"
+  },
+  "daily": {
+    "title": "Günlük ödül alındı!",
+    "streak": "🔥 Seri: **{{streak}} gün** · bonus +{{bonus}}",
+    "streak_broken": "💔 {{previous}} günlük serin sona erdi. Bugün yeni bir seri başlıyor!",
+    "freeze_used": "🧊 {{count}} seri dondurucu serini kurtardı.",
+    "received": "Cüzdanına **+{{amount}}** eklendi",
+    "milestone": "🎉 **{{streak}} günlük dönüm noktası!** Ödül ×{{multiplier}} ve {{crate}}",
+    "next_milestone": "Sonraki dönüm noktası: {{target}} gün",
+    "next": "⏳ Sonraki ödül {{next}} · seriyi korumak için {{expires}} önce al",
+    "rewards": "Ödül merkezi"
+  },
+  "rewards": {
+    "title": "Ödüller",
+    "subtitle": "Her gün geri gel — seriler ödüllerini büyütür",
+    "daily": "Günlük",
+    "weekly": "Haftalık",
+    "monthly": "Aylık",
+    "ready": "✅ Almaya hazır",
+    "locked": "🔒 Seviye {{level}}",
+    "claim_daily": "Günlüğü al",
+    "claim_weekly": "Haftalığı al",
+    "claim_monthly": "Aylığı al",
+    "streak": "🔥 Seri **{{streak}}** gün · sonraki bonus +{{bonus}} · 🧊 {{freezes}} dondurucu",
+    "claimed": "**+{{amount}}** alındı! Sonraki {{next}}."
+  },
+  "pay": {
+    "confirm_title": "Transferi onayla",
+    "to": "Alıcı",
+    "amount": "Miktar",
+    "tax": "Transfer vergisi ({{rate}})",
+    "total": "Ödeyeceğin",
+    "note": "Not",
+    "limit": "Günlük limit",
+    "limit_value": "{{limit}} limitin {{used}} kadarı kullanıldı",
+    "new_account_hint": "Yeni oyuncular ilk {{days}} gün daha yüksek transfer vergisi öder (yan hesap kötüye kullanımına karşı).",
+    "send": "Gönder",
+    "sent_title": "Para gönderildi",
+    "sent": "{{user}} kullanıcısına **{{amount}}** gönderdin (vergi {{tax}}).",
+    "received_dm_title": "Para aldın",
+    "received_dm": "**{{sender}}** sana **{{amount}}** gönderdi.",
+    "received_dm_note": "Not: {{note}}",
+    "menu_title": "{{user}} kullanıcısına para gönder"
+  },
+  "bank": {
+    "title": "Banka",
+    "subtitle": "Hırsızlardan güvende · her gün faiz",
+    "wallet": "Cüzdan",
+    "balance": "Banka bakiyesi",
+    "capacity": "Kapasite",
+    "rate": "Mevduat faizi",
+    "rate_value": "Günlük %{{rate}}",
+    "interest": "Tahmini faiz",
+    "interest_value": "≈ {{amount}} / gün",
+    "term": "Vadeli mevduatlar",
+    "term_value": "{{count}} aktif · {{amount}}",
+    "policy": "Merkez bankası politika faizi: günlük %{{rate}}",
+    "capacity_hint": "Kapasite seviyen, banka kartların ve gayrimenkullerinle büyür.",
+    "full": "Bankan dolu ({{capacity}}). Büyütmek için seviye atla veya banka kartı al.",
+    "deposited": "**{{amount}}** yatırıldı.",
+    "deposited_capped": "**{{amount}}** yatırıldı — bankan artık dolu.",
+    "withdrawn": "**{{amount}}** çekildi.",
+    "modal_deposit": "Para yatır",
+    "modal_withdraw": "Para çek",
+    "modal_amount": "Miktar",
+    "modal_placeholder": "1500, 2.5k, hepsi, %50…",
+    "term_full": "Vadeli mevduatlar banka kapasiteni ({{capacity}}) paylaşır. En fazla {{room}} daha bağlayabilirsin.",
+    "real_rate": "enflasyon sonrası reel getiri günlük %{{rate}}"
+  },
+  "tax": {
+    "title": "Vergi dairesi",
+    "subtitle": "Her vergi hazineye döner — ve {{burn}} kadarı yok edilir",
+    "transfer": "Transfer vergisi",
+    "transfer_value": "{{rate}} · {{days}} günden genç hesaplar için {{newRate}}",
+    "income": "Gelir vergisi (net servete göre)",
+    "vat": "KDV (mağaza fiyatlarına dahil)",
+    "capital": "Sermaye kazancı vergisi",
+    "market": "Pazar komisyonu",
+    "wealth": "Haftalık servet vergisi",
+    "wealth_value": "{{threshold}} üzerine {{rate}} (sadece en zenginler)",
+    "property": "Haftalık emlak vergisi",
+    "your_bracket": "Gelir vergisi oranın: **{{rate}}**",
+    "paid": "Toplam ödediğin vergi: {{amount}}"
+  },
+  "report": {
+    "title": "{{bot}} Merkez Bankası",
+    "subtitle": "{{icon}} {{phase}} · güncelleme {{updated}}",
+    "supply": "Para arzı",
+    "treasury": "Hazine",
+    "reserve": "rezerv {{pct}} · ödüller ×{{health}}",
+    "circulating": "Dolaşımdaki",
+    "cpi": "Fiyat endeksi (TÜFE)",
+    "rate": "Politika faizi",
+    "rate_value": "günlük %{{policy}} · mevduat %{{deposit}} · kredi %{{loan}}'den",
+    "confidence": "Güven",
+    "gdp": "Üretim (24s)",
+    "velocity": "para hızı",
+    "gini": "Eşitsizlik (Gini)",
+    "active": "bugün aktif",
+    "tab_overview": "Genel bakış",
+    "tab_history": "Darphane kaydı",
+    "history_title": "Darphane defteri",
+    "history_subtitle": "Basılan veya yok edilen her coin — tamamen herkese açık",
+    "history_hint": "Para basmak herkes için fiyatları artırır. Para yakmak tam tersini yapar.",
+    "kinds": {
+      "genesis": "Genesis",
+      "mint": "Basıldı",
+      "burn": "Yakıldı",
+      "auto_burn": "Vergi yakımı",
+      "expansion": "Nüfus genişlemesi",
+      "stimulus": "Kriz teşviki",
+      "gold_backed": "Altın destekli ihraç"
+    },
+    "phase_hint": {
+      "boom": "☀️ Patlama: maaşlar ve borsa yükselişte — tadını çıkar.",
+      "expansion": "🌤️ Büyüme: biraz daha yüksek maaşlarla sağlıklı bir ekonomi.",
+      "stable": "☁️ Durgun: olağandışı bir şey yok. Yatırım planlamak için iyi bir zaman.",
+      "recession": "🌧️ Resesyon: maaşlar küçülüyor, piyasalar sallanıyor. Nakit ve altın daha güvenli.",
+      "crisis": "⛈️ Kriz: hazine zorlanıyor. Toparlanana kadar ödüller azaltıldı."
+    },
+    "stale": "Veriler eski: merkez bankası en son {{updated}} güncellendi. Ekip worker'ı kontrol etmeli."
+  },
+  "concepts": {
+    "supply": {
+      "emoji": "🖨️",
+      "title": "Para arzı",
+      "body": "Var olan toplam {{currency}} miktarı. **Sabittir**: coinler oyuncular ve hazine arasında dolaşır ama asla bedavaya üretilmez. Sadece merkez bankası (bedeliyle) para bastığında veya nüfus büyüdüğünde artar."
+    },
+    "treasury": {
+      "emoji": "🏛️",
+      "title": "Hazine ve sağlığı",
+      "body": "Hazine tüm maaşları ve ödülleri öder. **Sağlık**, hazinenin arzdaki payıdır. Sağlıklı hazine cömert ödüller demektir; oyuncular para biriktirip hazine küçüldükçe ödüller, vergiler ve harcamalar onu doldurana kadar azalır."
+    },
+    "cpi": {
+      "emoji": "🛒",
+      "title": "Fiyat endeksi (TÜFE)",
+      "body": "TÜFE, her şeyin ilk güne (100) göre ne kadar pahalı olduğunu gösterir. Mağaza fiyatları, tamir ve yemek onu takip eder. 120'ye ulaşırsa her şey %20 daha pahalıdır — bankandaki para da %20 daha az şey alır."
+    },
+    "rate": {
+      "emoji": "📊",
+      "title": "Faiz oranı",
+      "body": "Merkez bankası günlük bir politika faizi belirler. Enflasyon yüksekken faizi artırır; böylece birikim daha çok kazandırır, borçlanma pahalanır ve ekonomi soğur. Resesyonda faizi düşürür."
+    },
+    "confidence": {
+      "emoji": "🤝",
+      "title": "Güven",
+      "body": "Oyuncuların para birimine ne kadar güvendiği. Para basmak ve yüksek enflasyon güveni düşürür; para yakmak ve istikrar artırır. Düşük güven hisseleri aşağı, altını yukarı iter."
+    },
+    "phase": {
+      "emoji": "🌦️",
+      "title": "Ekonomi hava durumu",
+      "body": "Ekonomik döngü: patlama, büyüme, durgun, resesyon veya kriz. Gerçek üretim, enflasyon, hazine sağlığı ve güvenden hesaplanır; maaşları, hisseleri ve etkinlikleri değiştirir."
+    },
+    "gdp": {
+      "emoji": "🏭",
+      "title": "Üretim ve para hızı",
+      "body": "Üretim, verimli eylemleri sayar (vardiyalar, üretilen mallar, toplanan kaynaklar). Para hızı, paranın ne kadar hızlı el değiştirdiğini gösterir. Hareketli ekonomilerde ikisi de yüksektir."
+    },
+    "gini": {
+      "emoji": "⚖️",
+      "title": "Eşitsizlik (Gini)",
+      "body": "0 herkesin eşit sahip olduğu, 1 tek bir oyuncunun her şeye sahip olduğu anlamına gelir. En zenginlere uygulanan servet vergisi ekonomiyi yeni gelenler için oynanabilir tutar."
+    },
+    "printing": {
+      "emoji": "💸",
+      "title": "Para basmak neden bedelli",
+      "body": "Yeni para ortaya çıktığında aynı mallar için daha fazla coin yarışır: fiyatlar hemen sıçrar, maaşlar ancak yavaşça takip eder, birikimler değer kaybeder, güven düşer, merkez bankası faizi artırır ve altın yükselir. Her basım darphane kaydında herkese açıktır."
+    }
+  },
+  "wealth_tax": {
+    "title": "Haftalık servet vergisi",
+    "body": "**{{amount}}** servet vergisi ödedin ({{threshold}} üzerindeki net servetinin {{rate}} kadarı).",
+    "hint": "Sadece en zengin oyuncular öder. Paranın dolaşımda kalmasını ve hazinenin sağlıklı olmasını sağlar."
+  }
+}

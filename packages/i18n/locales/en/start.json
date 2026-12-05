@@ -1,0 +1,19 @@
+{
+  "title": "Welcome to {{bot}}!",
+  "subtitle": "Complete these steps to earn a starter bonus",
+  "intro": "You just joined a global economy with a **limited money supply** of {{currency}}. Earn, save, invest and trade — but remember: what you hold is real, scarce money that other players compete for.",
+  "steps": {
+    "daily": "Claim your daily reward",
+    "work": "Work your first shift",
+    "bank": "Put money in the bank",
+    "economy": "Read the central bank report",
+    "shop": "Buy something in the shop"
+  },
+  "reward_hint": "Finish every step to claim coins, a crate and an energy potion.",
+  "claim": "Claim reward",
+  "claimed": "Tutorial reward claimed — have fun!",
+  "done_title": "Tutorial complete!",
+  "done": "You received **{{amount}}**, a 📦 crate and a 🧪 energy potion.",
+  "already_claimed": "You already claimed the tutorial reward.",
+  "not_finished": "Finish all steps first."
+}

@@ -1,0 +1,72 @@
+{
+  "shop": {
+    "name": "loja",
+    "description": "Compre itens, melhorias e cosméticos",
+    "options": {
+      "category": {
+        "name": "categoria",
+        "description": "Abrir uma categoria diretamente",
+        "choices": {
+          "food": "Comida",
+          "tool": "Ferramentas",
+          "consumable": "Consumíveis",
+          "security": "Segurança",
+          "diploma": "Diplomas",
+          "upgrade": "Melhorias",
+          "vehicle": "Veículos",
+          "crate": "Caixas",
+          "pet_egg": "Ovos de mascote",
+          "pet_food": "Comida de mascote",
+          "cosmetic": "Cosméticos",
+          "collectible": "Colecionáveis"
+        }
+      }
+    }
+  },
+  "profile": {
+    "name": "perfil",
+    "description": "Seu cartão de perfil",
+    "options": {
+      "user": {
+        "name": "usuário",
+        "description": "Ver outro jogador"
+      }
+    }
+  },
+  "View profile": {
+    "name": "Ver perfil"
+  },
+  "Send money": {
+    "name": "Enviar dinheiro"
+  },
+  "pet": {
+    "name": "mascote",
+    "description": "Adote e cuide de mascotes"
+  },
+  "property": {
+    "name": "imóveis",
+    "description": "Imóveis com oferta limitada"
+  },
+  "business": {
+    "name": "negócios",
+    "description": "Toque negócios que lucram enquanto você está fora"
+  },
+  "auction": {
+    "name": "leilão",
+    "description": "Casa de leilões entre jogadores"
+  },
+  "trade": {
+    "name": "troca",
+    "description": "Troque itens e moedas com um jogador",
+    "options": {
+      "user": {
+        "name": "usuário",
+        "description": "Com quem trocar"
+      }
+    }
+  },
+  "referral": {
+    "name": "convite",
+    "description": "Convide amigos e ganhe recompensas"
+  }
+}

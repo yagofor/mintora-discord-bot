@@ -1,0 +1,66 @@
+{
+  "level": {
+    "name": "уровень",
+    "description": "Твой глобальный уровень и карта наград",
+    "options": {
+      "user": {
+        "name": "игрок",
+        "description": "Показать другого игрока"
+      }
+    }
+  },
+  "quests": {
+    "name": "задания",
+    "description": "Ежедневные и еженедельные задания"
+  },
+  "achievements": {
+    "name": "достижения",
+    "description": "Достижения и значки",
+    "options": {
+      "category": {
+        "name": "категория",
+        "description": "Какую категорию открыть",
+        "choices": {
+          "career": "Карьера",
+          "finance": "Финансы",
+          "casino": "Казино",
+          "crime": "Преступность",
+          "progress": "Прогресс"
+        }
+      }
+    }
+  },
+  "season": {
+    "name": "сезон",
+    "description": "Сезонный пропуск"
+  },
+  "leaderboard": {
+    "name": "рейтинг",
+    "description": "Рейтинги сервера и глобальные рейтинги",
+    "options": {
+      "board": {
+        "name": "таблица",
+        "description": "Какой рейтинг",
+        "choices": {
+          "networth": "Капитал",
+          "wallet": "Кошелёк",
+          "level": "Уровень",
+          "weekly": "Заработано за неделю",
+          "streak": "Ежедневная серия",
+          "season": "Сезонный опыт",
+          "achievements": "Достижения",
+          "casino": "Прибыль в казино",
+          "portfolio": "Портфель акций"
+        }
+      },
+      "scope": {
+        "name": "охват",
+        "description": "Этот сервер или все",
+        "choices": {
+          "server": "Сервер",
+          "global": "Глобально"
+        }
+      }
+    }
+  }
+}

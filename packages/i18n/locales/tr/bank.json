@@ -1,0 +1,63 @@
+{
+  "loan": {
+    "title": "Krediler",
+    "subtitle": "Merkez bankasından borç al — zamanında öde, kredi notun yükselsin",
+    "score": "Kredi notu",
+    "limit": "Kredi limiti",
+    "rate": "günlük %{{rate}}",
+    "current": "Kredin",
+    "outstanding": "Kalan borç",
+    "principal": "anapara",
+    "due": "Vade",
+    "status": {
+      "active": "🟢 aktif",
+      "overdue": "🔴 gecikmede"
+    },
+    "overdue_hint": "Gecikmede! Ödenene kadar her gelirinin %30'u kesilir. Temerrüt haciz ve iflas demek.",
+    "repay_all": "Tamamını öde",
+    "repay": "Öde…",
+    "offer": "Teklif",
+    "offer_line": "Faiz ≈ {{interest}} · toplam ≈ {{total}}",
+    "hint": "Faiz kalan borç üzerinden günlük işler. Geciken krediler notunu düşürür.",
+    "choose_term": "Vade seç…",
+    "take": "Kredi çek",
+    "already": "Zaten aktif bir kredin var.",
+    "over_limit": "Limitin {{limit}}.",
+    "none": "Aktif bir kredin yok."
+  },
+  "term": {
+    "title": "Vadeli mevduat",
+    "subtitle": "Parayı sabit ve daha yüksek bir faizle kilitle",
+    "none": "Aktif vadeli mevduatın yok.",
+    "hint": "Vadeyi erken bozmak %5'e mal olur ve faiz ödenmez.",
+    "open": "{{days}} gün kilitle",
+    "break": "Bir mevduatı erken boz…",
+    "opened": "{{amount}} kilitlendi — beklenen faiz {{expected}}.",
+    "broken": "Mevduat bozuldu: {{payout}} iade edildi (ceza {{penalty}})."
+  },
+  "insurance": {
+    "title": "Sigorta",
+    "active_until": "{{until}} kadar aktif",
+    "inactive": "sigortasız",
+    "extend": "7 gün uzat",
+    "buy": "7 gün satın al",
+    "types": {
+      "theft": {
+        "name": "Hırsızlık sigortası",
+        "desc": "Her soygunun bir kısmını geri öder"
+      },
+      "business": {
+        "name": "İşletme sigortası",
+        "desc": "İşletmelerindeki yangın, denetim ve hırsızlığı karşılar"
+      }
+    }
+  },
+  "notify": {
+    "overdue_title": "Kredinin vadesi geçti",
+    "overdue": "Hâlâ **{{amount}}** borcun var. Artık gelirinin %30'u kesiliyor. Temerrütten kaçınmak için {{days}} gün içinde öde.",
+    "default_title": "Kredi temerrüde düştü",
+    "default": "Banka hesaplarından **{{seized}}** haczetti ve {{written}} sildi. 7 gün boyunca iflas durumundasın.",
+    "matured_title": "Vadeli mevduat vadesi doldu",
+    "matured": "{{principal}} + **{{interest}}** faiz bankana yatırıldı."
+  }
+}

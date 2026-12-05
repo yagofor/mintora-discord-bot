@@ -1,0 +1,66 @@
+{
+  "level": {
+    "name": "nível",
+    "description": "Seu nível global e o mapa de recompensas",
+    "options": {
+      "user": {
+        "name": "usuário",
+        "description": "Ver outro jogador"
+      }
+    }
+  },
+  "quests": {
+    "name": "missões",
+    "description": "Missões diárias e semanais"
+  },
+  "achievements": {
+    "name": "conquistas",
+    "description": "Conquistas e emblemas",
+    "options": {
+      "category": {
+        "name": "categoria",
+        "description": "Categoria a abrir",
+        "choices": {
+          "career": "Carreira",
+          "finance": "Finanças",
+          "casino": "Cassino",
+          "crime": "Crime",
+          "progress": "Progresso"
+        }
+      }
+    }
+  },
+  "season": {
+    "name": "temporada",
+    "description": "Passe da temporada"
+  },
+  "leaderboard": {
+    "name": "ranking",
+    "description": "Rankings do servidor e globais",
+    "options": {
+      "board": {
+        "name": "tabela",
+        "description": "Qual ranking",
+        "choices": {
+          "networth": "Patrimônio",
+          "wallet": "Carteira",
+          "level": "Nível",
+          "weekly": "Ganhos da semana",
+          "streak": "Sequência diária",
+          "season": "XP da temporada",
+          "achievements": "Conquistas",
+          "casino": "Lucro no cassino",
+          "portfolio": "Carteira de ações"
+        }
+      },
+      "scope": {
+        "name": "alcance",
+        "description": "Este servidor ou todos",
+        "choices": {
+          "server": "Servidor",
+          "global": "Global"
+        }
+      }
+    }
+  }
+}

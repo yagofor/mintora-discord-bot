@@ -1,0 +1,230 @@
+{
+  "types": {
+    "trivia": "Bilgi yarışması",
+    "math": "Hızlı matematik",
+    "chest": "Hazine sandığı",
+    "boss": "Boss savaşı",
+    "prediction": "Borsa tahmini",
+    "auction": "Canlı açık artırma",
+    "wordhunt": "Kelime avı",
+    "effect": "Global bonus"
+  },
+  "trivia": {
+    "cpi": {
+      "q": "TÜFE neyi ölçer?",
+      "a0": "Hisse fiyatlarını",
+      "a1": "Genel fiyat seviyesini",
+      "a2": "Faiz oranlarını",
+      "a3": "İşsizliği"
+    },
+    "inflation": {
+      "q": "Çok fazla para basmak genellikle neye yol açar?",
+      "a0": "Enflasyona",
+      "a1": "Deflasyona",
+      "a2": "Fiyatların düşmesine",
+      "a3": "Paranın güçlenmesine"
+    },
+    "interest": {
+      "q": "Merkez bankası faizi artırınca borçlanma nasıl olur?",
+      "a0": "Ücretsiz",
+      "a1": "Daha ucuz",
+      "a2": "Daha pahalı",
+      "a3": "Yasak"
+    },
+    "dividend": {
+      "q": "Temettü nedir?",
+      "a0": "Bir kredi",
+      "a1": "Bir vergi",
+      "a2": "Hisse bölünmesi",
+      "a3": "Şirket kârından hissedarlara ödenen pay"
+    },
+    "burn": {
+      "q": "Mintora’da yakılan paraya ne olur?",
+      "a0": "Hazineye gider",
+      "a1": "Yok edilir ve arzdan çıkar",
+      "a2": "Kumarhaneye ödenir",
+      "a3": "Gelecek hafta geri gelir"
+    },
+    "treasury": {
+      "q": "Mintora’da maaşları ve günlük ödülleri hangi hesap öder?",
+      "a0": "Hazine",
+      "a1": "Kumarhane",
+      "a2": "Emanet",
+      "a3": "Piyango"
+    },
+    "vat": {
+      "q": "KDV neyin üzerinden alınan bir vergidir?",
+      "a0": "Gelirin",
+      "a1": "Servetin",
+      "a2": "Alışverişin",
+      "a3": "Hediyelerin"
+    },
+    "gold": {
+      "q": "Yüksek enflasyonda insanlar neden altın alır?",
+      "a0": "Temettü öder",
+      "a1": "Kanunen zorunlu",
+      "a2": "Fiyatı hiç değişmez",
+      "a3": "Değerini korumaya eğilimlidir"
+    },
+    "ipo": {
+      "q": "Halka arz (IPO) nedir?",
+      "a0": "Bir şirketin hisselerini ilk kez halka satması",
+      "a1": "Bir banka kredisi",
+      "a2": "Vergi iadesi",
+      "a3": "Piyango çekilişi"
+    },
+    "bear": {
+      "q": "\"Ayı piyasası\" fiyatların ne yaptığı anlamına gelir?",
+      "a0": "Yükseldiğini",
+      "a1": "Düştüğünü",
+      "a2": "Donduğunu",
+      "a3": "İkiye katlandığını"
+    },
+    "gdp": {
+      "q": "GSYH neyi ölçer?",
+      "a0": "Devlet borcunu",
+      "a1": "Bankalardaki parayı",
+      "a2": "Bir ekonominin ürettiği her şeyin değerini",
+      "a3": "Altın rezervlerini"
+    },
+    "gini": {
+      "q": "Gini katsayısı neyi ölçer?",
+      "a0": "Eşitsizliği",
+      "a1": "Enflasyonu",
+      "a2": "Faizi",
+      "a3": "İhracatı"
+    },
+    "diversify": {
+      "q": "\"Bütün yumurtaları aynı sepete koyma\" sözü neyi tavsiye eder?",
+      "a0": "Daha az biriktirmeyi",
+      "a1": "Daha çok borçlanmayı",
+      "a2": "Kumar oynamayı",
+      "a3": "Çeşitlendirmeyi"
+    },
+    "collateral": {
+      "q": "Teminat nedir?",
+      "a0": "Bir ikramiye",
+      "a1": "Bir krediyi güvenceye almak için gösterilen değer",
+      "a2": "Bir vergi",
+      "a3": "Bir hisse türü"
+    },
+    "circuit": {
+      "q": "Borsadaki \"devre kesici\" ne yapar?",
+      "a0": "Elektriği keser",
+      "a1": "Para basar",
+      "a2": "Büyük bir hareketten sonra işlemleri durdurur",
+      "a3": "Temettü öder"
+    },
+    "payout": {
+      "q": "Yazı turada 1,96× ödeyen bir oyunda kasa avantajı ne kadardır?",
+      "a0": "%2",
+      "a1": "%4",
+      "a2": "%0",
+      "a3": "%50"
+    },
+    "planets": {
+      "q": "Güneş sisteminde kaç gezegen vardır?",
+      "a0": "7",
+      "a1": "9",
+      "a2": "8",
+      "a3": "10"
+    },
+    "ocean": {
+      "q": "En büyük okyanus hangisidir?",
+      "a0": "Atlas",
+      "a1": "Büyük (Pasifik)",
+      "a2": "Hint",
+      "a3": "Arktik"
+    },
+    "element": {
+      "q": "\"Au\" simgesi hangi elemente aittir?",
+      "a0": "Gümüş",
+      "a1": "Alüminyum",
+      "a2": "Argon",
+      "a3": "Altın"
+    },
+    "continent": {
+      "q": "En büyük kıta hangisidir?",
+      "a0": "Asya",
+      "a1": "Afrika",
+      "a2": "Avrupa",
+      "a3": "Güney Amerika"
+    },
+    "speed": {
+      "q": "Hangisi en hızlı hareket eder?",
+      "a0": "Ses",
+      "a1": "Işık",
+      "a2": "Çita",
+      "a3": "Roket"
+    },
+    "bones": {
+      "q": "Yetişkin bir insanda yaklaşık kaç kemik vardır?",
+      "a0": "106",
+      "a1": "156",
+      "a2": "206",
+      "a3": "306"
+    },
+    "piano": {
+      "q": "Standart bir piyanoda kaç tuş vardır?",
+      "a0": "66",
+      "a1": "76",
+      "a2": "78",
+      "a3": "88"
+    },
+    "honey": {
+      "q": "Balı hangi böcek yapar?",
+      "a0": "Arı",
+      "a1": "Karınca",
+      "a2": "Kelebek",
+      "a3": "Yaban arısı"
+    }
+  },
+  "bosses": {
+    "tax_golem": "Vergi Golemi",
+    "inflation_dragon": "Enflasyon Ejderhası",
+    "market_kraken": "Piyasa Krakeni",
+    "debt_titan": "Borç Titanı"
+  },
+  "effects": {
+    "double_xp": "Herkese çift XP!",
+    "happy_hour": "Mutlu saat: vardiyalar ×{{multiplier}} öder!",
+    "gold_rush": "Altına hücum: madencilik ×{{multiplier}} verir!"
+  },
+  "effect_until": "{{when}} bitiyor.",
+  "prizes": "Ödüller: {{prizes}}",
+  "nobody": "Bu sefer kazanan yok.",
+  "math_hint": "İlk üç doğru cevap kazanır. Herkesin tek hakkı var!",
+  "word_hint": "Kelimeyi çöz ({{letters}} harf). Herkesin tek hakkı var!",
+  "answer": "Cevapla",
+  "chest_body": "Bir hazine sandığı belirdi! İlk açan ganimeti alır.",
+  "chest_open": "Sandığı aç",
+  "chest_opened": "{{user}} sandığı açtı ve {{amount}} buldu!",
+  "chest_won": "{{amount}} buldun!",
+  "boss_hint": "Boss’a birlikte saldırın — {{pool}} ödül havuzu verilen hasara göre paylaşılır",
+  "attack": "Saldır",
+  "boss_defeated": "Boss yenildi! Ödüller ödendi.",
+  "boss_escaped": "Boss kaçtı… küçük bir teselli ödülü ödendi.",
+  "hit": "{{damage}} hasar verdin.",
+  "hit_crit": "Kritik vuruş! {{damage}} hasar!",
+  "prediction_body": "Tur {{when}} bittiğinde fiyat daha yüksek mi olacak, daha düşük mü?",
+  "higher": "Yüksek ({{count}})",
+  "lower": "Düşük ({{count}})",
+  "voted": "Oyun kaydedildi — bol şans!",
+  "prediction_up": "{{price}} ile yükselişle kapandı.",
+  "prediction_down": "{{price}} ile düşüşle kapandı.",
+  "prediction_flat": "Değişim yok ({{price}}) — kimse kazanamadı.",
+  "prediction_winners": "{{count}} oyuncu doğru tahmin etti.",
+  "auction_start": "Başlangıç teklifi: {{amount}}",
+  "auction_highest": "En yüksek teklif: {{user}} · {{amount}}",
+  "auction_hint": "Her teklif bir öncekini %5 geçmeli. Son dakika teklifleri süreyi uzatır. Para hazineye gider.",
+  "auction_won": "{{user}} lotu {{amount}} karşılığında kazandı!",
+  "bid": "Teklif ver",
+  "bid_label": "Teklifin",
+  "bid_placed": "{{amount}} teklifin en yüksek teklif!",
+  "bid_extended": "{{amount}} teklifin önde — açık artırma uzatıldı.",
+  "wrong": "Yanlış cevap — bir dahaki sefere!",
+  "correct_rank": "Doğru! {{rank}}. oldun ve {{amount}} kazandın.",
+  "correct_late": "Doğru — ama tüm ödüller dağıtılmıştı.",
+  "over": "Bu etkinlik sona erdi.",
+  "ends": "{{when}} bitiyor"
+}

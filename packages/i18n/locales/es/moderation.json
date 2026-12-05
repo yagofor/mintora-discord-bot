@@ -1,0 +1,52 @@
+{
+  "ban_dm": {
+    "title": "Has sido baneado de {{bot}}",
+    "description": "Ya no puedes usar los comandos de {{bot}}. Tus datos se conservan y volverán a estar disponibles si se levanta el baneo.",
+    "reason": "Motivo",
+    "duration": "Duración",
+    "until": "{{date}} ({{relative}})",
+    "permanent": "Permanente",
+    "case": "Caso",
+    "appeal_hint": "Si crees que es un error, puedes apelar una vez. El equipo lo revisará.",
+    "appeal": "Apelar",
+    "no_appeal": "Este baneo no se puede apelar."
+  },
+  "unban_dm": {
+    "title": "Se levantó tu baneo de {{bot}}",
+    "description": "¡Bienvenido de nuevo! Ya puedes usar todos los comandos.",
+    "reason": "Nota"
+  },
+  "ban_expired_dm": {
+    "title": "Tu baneo de {{bot}} ha terminado",
+    "description": "Ya puedes volver a usar el bot. Por favor, respeta las normas. 💚"
+  },
+  "appeal_result_dm": {
+    "accepted_title": "Tu apelación fue aceptada",
+    "accepted": "Se levantó tu baneo. ¡Bienvenido de nuevo!",
+    "rejected_title": "Tu apelación fue rechazada",
+    "rejected": "El equipo revisó tu apelación y decidió mantener el baneo.",
+    "response": "Respuesta del equipo"
+  },
+  "banned_card": {
+    "title": "Estás baneado",
+    "description": "No puedes usar {{bot}} mientras estés baneado.",
+    "appeal_hint": "Busca el botón de apelación en tus MD o únete al servidor de soporte."
+  },
+  "appeal_modal": {
+    "title": "Apelar el baneo #{{id}}",
+    "label": "¿Por qué debería levantarse el baneo?",
+    "placeholder": "Explica con sinceridad lo que pasó…"
+  },
+  "appeal_sent": "Tu apelación se envió al equipo. Recibirás la decisión por MD.",
+  "staff": {
+    "ban_title": "Usuario baneado",
+    "unban_title": "Usuario desbaneado",
+    "appeal_title": "Nueva apelación",
+    "user": "Usuario",
+    "moderator": "Moderador",
+    "dm": "MD entregado",
+    "accept": "Aceptar",
+    "reject": "Rechazar",
+    "decided": "{{decision}} por {{moderator}}"
+  }
+}

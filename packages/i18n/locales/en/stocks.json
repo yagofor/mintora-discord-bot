@@ -1,0 +1,89 @@
+{
+  "sectors": {
+    "finance": "Finance",
+    "mining": "Mining",
+    "farming": "Agriculture",
+    "fishing": "Fishing",
+    "forestry": "Forestry",
+    "food": "Food",
+    "tech": "Technology",
+    "energy": "Energy",
+    "realestate": "Real estate",
+    "entertainment": "Entertainment",
+    "logistics": "Logistics",
+    "gaming": "Gaming",
+    "commodity": "Commodity"
+  },
+  "market": {
+    "title": "Stock Exchange",
+    "subtitle": "Prices react to news, the business cycle and real player activity",
+    "choose": "Open a stock…",
+    "hint": "Mining stocks rise when players mine a lot, food stocks when they eat — the market reflects the real economy."
+  },
+  "view": {
+    "chart_24h": "Last 24 hours",
+    "chart_7d": "Last 7 days",
+    "price": "Price",
+    "market_cap": "Market cap",
+    "float": "Available",
+    "dividend": "Dividend yield",
+    "sector": "Sector",
+    "position": "Your position",
+    "shares_unit": "shares",
+    "halted": "Trading halted until {{until}} (circuit breaker)",
+    "fees": "0.5% fee · 0.2% spread · 10% capital gains tax"
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "subtitle": "Value {{value}} · {{pnl}}",
+    "empty": "You don't own any shares yet.",
+    "recent": "Recent trades"
+  },
+  "orders": {
+    "title": "Orders",
+    "none": "No open orders.",
+    "hint": "Limit and stop orders execute automatically when the price is reached (level 30).",
+    "cancel": "Cancel an order…",
+    "placed": "Order #{{id}} placed.",
+    "types": {
+      "limit": "limit",
+      "stop": "stop"
+    }
+  },
+  "ipo": {
+    "title": "IPO",
+    "banner": "IPO open: {{names}}",
+    "none": "No IPO right now.",
+    "hint": "If an IPO is oversubscribed, shares are allocated pro rata and the rest is refunded.",
+    "subscribe": "Subscribe {{ticker}}",
+    "subscribed": "You subscribed {{amount}} to the {{ticker}} IPO."
+  },
+  "trade": {
+    "title": "Trade executed",
+    "quantity": "Quantity",
+    "bought": "Bought {{shares}} {{ticker}} for **{{total}}** (fee {{fee}}).",
+    "sold": "Sold {{shares}} {{ticker}} for **{{net}}** (tax {{tax}}, profit {{profit}})."
+  },
+  "gold": {
+    "reserves": "Gold reserves",
+    "underground": "⛏️ **{{grams}} g** still underground · {{mined}} g mined so far",
+    "hint": "Gold is finite. When money is printed or confidence drops, gold tends to rise.",
+    "refine": "Refine {{bars}} bars → {{grams}} g",
+    "refined": "Refined into {{grams}} g of gold."
+  },
+  "notify": {
+    "ipo_title": "IPO allocation",
+    "ipo": "You received **{{shares}}** shares of {{name}} ({{ticker}}). Refunded: {{refund}}."
+  },
+  "errors": {
+    "unknown": "Unknown ticker.",
+    "not_listed": "This company isn't listed yet.",
+    "halted": "Trading is halted until {{until}}.",
+    "float": "Only {{available}} shares are available.",
+    "position": "Max position per player: {{limit}} shares.",
+    "not_enough": "You only have {{have}}.",
+    "liquidity": "The exchange can't pay out right now. Try a smaller amount.",
+    "no_ipo": "There is no open IPO for this company.",
+    "trade_size": "A single order can be at most {{limit}} shares. Split it into smaller orders."
+  }
+}

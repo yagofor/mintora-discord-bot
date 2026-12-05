@@ -1,0 +1,66 @@
+{
+  "level": {
+    "name": "nivel",
+    "description": "Tu nivel global y la hoja de ruta de recompensas",
+    "options": {
+      "user": {
+        "name": "usuario",
+        "description": "Ver a otro jugador"
+      }
+    }
+  },
+  "quests": {
+    "name": "misiones",
+    "description": "Misiones diarias y semanales"
+  },
+  "achievements": {
+    "name": "logros",
+    "description": "Logros e insignias",
+    "options": {
+      "category": {
+        "name": "categoría",
+        "description": "Categoría que abrir",
+        "choices": {
+          "career": "Carrera",
+          "finance": "Finanzas",
+          "casino": "Casino",
+          "crime": "Delincuencia",
+          "progress": "Progreso"
+        }
+      }
+    }
+  },
+  "season": {
+    "name": "temporada",
+    "description": "Pase de temporada"
+  },
+  "leaderboard": {
+    "name": "clasificación",
+    "description": "Clasificaciones del servidor y globales",
+    "options": {
+      "board": {
+        "name": "tabla",
+        "description": "Qué clasificación",
+        "choices": {
+          "networth": "Patrimonio",
+          "wallet": "Cartera",
+          "level": "Nivel",
+          "weekly": "Ganado esta semana",
+          "streak": "Racha diaria",
+          "season": "XP de temporada",
+          "achievements": "Logros",
+          "casino": "Beneficio en el casino",
+          "portfolio": "Cartera de acciones"
+        }
+      },
+      "scope": {
+        "name": "alcance",
+        "description": "Este servidor o todos",
+        "choices": {
+          "server": "Servidor",
+          "global": "Global"
+        }
+      }
+    }
+  }
+}

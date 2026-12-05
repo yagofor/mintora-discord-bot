@@ -1,0 +1,248 @@
+{
+  "games": {
+    "coinflip": "Yazı tura",
+    "dice": "Zar",
+    "slots": "Slot",
+    "roulette": "Rulet",
+    "wheel": "Şans çarkı",
+    "scratch": "Kazı kazan",
+    "blackjack": "Blackjack",
+    "mines": "Mayın",
+    "highlow": "Büyük mü küçük mü",
+    "crash": "Crash",
+    "race": "At yarışı",
+    "duel": "Düello",
+    "lottery": "Piyango"
+  },
+  "jackpot": "Jackpot",
+  "bankroll": "Kasa bankrolü",
+  "max_win": "Maks. kazanç",
+  "again": "Tekrar · {{bet}}",
+  "cashout": "Çek {{amount}}",
+  "expired_note": "Bu oyun zaman aşımına uğradı ve otomatik sonuçlandırıldı.",
+  "result": {
+    "won": "{{amount}} kazandın!",
+    "lost": "{{amount}} kaybettin",
+    "push": "Berabere — bahis iade edildi",
+    "bet": "Bahis",
+    "payout": "Ödeme"
+  },
+  "lobby": {
+    "title": "{{bot}} Kumarhanesi",
+    "subtitle": "Kanıtlanabilir adil oyunlar · tüm RTP oranları açık",
+    "up_to": "{{max}} kata kadar",
+    "hint": "/casino <oyun> <bahis> ile oyna. Bahis olarak 1.5k, yarım, hepsi ya da %10 yazabilirsin. Kişisel limitlerini istediğin zaman koy.",
+    "desc": {
+      "coinflip": "Yazı mı tura mı — ya ikiye katla ya hiç.",
+      "dice": "Kazanma şansını seç (%2–95): şans düştükçe ödeme büyür.",
+      "slots": "Üç makara, sekiz sembol. 💎💎💎 ilerleyen jackpotu da kazandırır.",
+      "roulette": "Tek sıfırlı Avrupa ruleti.",
+      "wheel": "0× ile 10× arası bir çarpan için çevir.",
+      "blackjack": "21'de krupiyeyi yen. Blackjack 3:2 öder, ilk iki kartta katlama var.",
+      "mines": "5×5 alanda elmasları bul, mayına basmadan parayı çek.",
+      "highlow": "Sıradaki kart büyük mü küçük mü? Eşitlik kaybettirir.",
+      "crash": "Çarpan çakılana kadar yükselir — zamanında çek.",
+      "race": "Altı ata sabit oranlı bahis; kanaldaki herkes katılabilir.",
+      "duel": "Bir oyuncuya meydan oku: kazanan potu alır (%3 komisyon).",
+      "lottery": "Haftalık potu tek kişi kazanır — /lottery."
+    }
+  },
+  "coinflip": {
+    "heads": "Yazı",
+    "tails": "Tura",
+    "picked": "Seçimin: **{{side}}**."
+  },
+  "dice": {
+    "target_under": "Gereken: **{{value}} altı** · şans {{chance}} · ödeme {{multiplier}}",
+    "target_over": "Gereken: **{{value}} üstü** · şans {{chance}} · ödeme {{multiplier}}"
+  },
+  "slots": {
+    "jackpot_won": "JACKPOT! {{amount}} kazandın"
+  },
+  "roulette": {
+    "your_bet": "Bahsin: **{{bet}}**",
+    "number_required": "Tek sayı bahsi için 0–36 arası bir sayı seç.",
+    "bets": {
+      "red": "Kırmızı",
+      "black": "Siyah",
+      "odd": "Tek",
+      "even": "Çift",
+      "low": "1–18",
+      "high": "19–36",
+      "dozen1": "1. düzine",
+      "dozen2": "2. düzine",
+      "dozen3": "3. düzine",
+      "number": "Tek sayı"
+    }
+  },
+  "scratch": {
+    "title": "{{tier}} kazı kazan",
+    "subtitle": "Kazımak için alanlara dokun — üç aynı sembol kazandırır!",
+    "won": "🎉 {{amount}} kazandın!",
+    "lost": "Bu sefer olmadı.",
+    "another": "Bir tane daha · {{price}}",
+    "tiers": {
+      "bronze": "Bronz",
+      "silver": "Gümüş",
+      "gold": "Altın"
+    }
+  },
+  "blackjack": {
+    "subtitle": "Bahis {{bet}}",
+    "dealer": "Krupiye",
+    "you": "Sen",
+    "soft": "yumuşak",
+    "hit": "Kart çek",
+    "stand": "Dur",
+    "double": "Katla (+{{bet}})",
+    "rules": "Krupiye yumuşak 17'de durur · Blackjack 3:2 öder · Yarım bırakılan eller otomatik durur",
+    "outcomes": {
+      "blackjack": "Blackjack! 🃏",
+      "win": "Kazandın!",
+      "lose": "Krupiye kazandı",
+      "push": "Berabere",
+      "bust": "Battın!"
+    }
+  },
+  "mines": {
+    "subtitle": "{{mines}} mayın · bahis {{bet}}",
+    "status": "Şu an {{current}} · sonraki elmas {{next}} · {{safe}} güvenli alan kaldı",
+    "boom": "💥 Mayına bastın!",
+    "cashed": "**{{multiplier}}** ile parayı çektin."
+  },
+  "highlow": {
+    "subtitle": "Bahis {{bet}} · çarpan {{multiplier}}",
+    "rules": "As en küçük, Papaz en büyük. Eşit kart kaybettirir.",
+    "higher": "Büyük {{multiplier}} · {{chance}}",
+    "lower": "Küçük {{multiplier}} · {{chance}}",
+    "wrong": "Yanlış tahmin!",
+    "cashed": "**{{multiplier}}** ile parayı çektin."
+  },
+  "crash": {
+    "subtitle": "Bahis {{bet}}",
+    "auto": "{{at}} olunca otomatik çek",
+    "hint": "Eğri her an çakılabilir — çakılmadan önce çek.",
+    "crashed": "Roket **{{at}}** seviyesinde çakıldı.",
+    "cashed": "**{{at}}** seviyesinde atladın — roket {{crash}} seviyesinde çakıldı."
+  },
+  "race": {
+    "title": "At yarışı",
+    "subtitle": "Bahisler {{when}} kapanıyor",
+    "running": "Ve start verildi!",
+    "finished": "Yarış bitti",
+    "form": "form {{form}}",
+    "pool": "{{total}} bahis · 👥 {{bettors}}",
+    "hint": "Bahis için bir ata dokun. Sabit oranlar: formu iyi olan at daha sık kazanır ama daha az öder",
+    "start": "Şimdi başlat",
+    "bet_title": "{{horse}} numaralı ata bahis",
+    "bet_placed": "{{horse}} numaralı ata ×{{odds}} oranla {{amount}} yatırdın.",
+    "winner": "Kazanan: **{{horse}}** · oran {{odds}}",
+    "no_winners": "Bu sefer kazanan ata kimse oynamamış.",
+    "seed": "Seed (sonucu doğrula): `{{seed}}`",
+    "already_running": "Bu kanalda zaten açık bir yarış var.",
+    "closed": "Bu yarışın bahisleri kapandı.",
+    "max_bets": "Bir yarışta en fazla {{max}} bahis yapabilirsin.",
+    "horse_full": "Kasa bu ata daha fazla bahis kabul edemiyor.",
+    "no_bets": "Henüz kimse bahis yapmadı.",
+    "not_yet": "Bahisler hâlâ açık."
+  },
+  "duel": {
+    "title": "Düello daveti",
+    "expires": "Süre: {{when}}",
+    "challenge": "{{a}}, {{b}} kullanıcısını **{{amount}}** değerinde bir **{{game}}** düellosuna davet ediyor!",
+    "terms": "Kazanan {{prize}} alır",
+    "accept": "Kabul et",
+    "decline": "Reddet",
+    "finished": "Düello bitti",
+    "rolls": "🎲 {{a}} **{{ra}}** attı · {{b}} **{{rb}}** attı",
+    "flip": "🪙 Para **{{side}}** geldi (yazı = {{a}})",
+    "prize": "Ödül {{amount}} · kasa komisyonu {{rake}}",
+    "declined": "Düello reddedildi",
+    "cancelled": "Düello geri çekildi",
+    "refunded": "{{user}} kullanıcısının {{amount}} bahsi iade edildi."
+  },
+  "limits": {
+    "title": "Sorumlu oyun",
+    "subtitle": "Limitler senin, kurallar senin",
+    "bets": "Bahis aralığı",
+    "loss_today": "Bugünkü net kayıp",
+    "no_limit": "günlük limit yok",
+    "pending": "Bekleyen değişiklik: {{value}} {{when}}",
+    "break": "Mola",
+    "no_break": "molada değilsin",
+    "break_until": "kumarhane {{when}} kilitli",
+    "hint": "Limiti düşürmek hemen geçerli olur; yükseltmek veya kaldırmak 24 saat sürer. Molalar kısaltılamaz.",
+    "set": "Kayıp limiti koy",
+    "remove": "Limiti kaldır",
+    "modal_label": "Günlük en fazla net kayıp",
+    "break_choose": "Kumarhaneye mola ver…",
+    "break_days": "{{days}} gün",
+    "break_confirm_title": "Kumarhane {{days}} gün kilitlensin mi?",
+    "break_confirm": "Mola boyunca hiçbir kumarhane oyununu, kazı kazanı ve piyangoyu oynayamazsın. Mola iptal edilemez ve kısaltılamaz.",
+    "break_confirm_button": "{{days}} gün kilitle",
+    "saved": "Günlük kayıp limitin güncellendi.",
+    "removed": "Günlük kayıp limitin kaldırıldı.",
+    "cooling_off": "Limiti yükseltmek veya kaldırmak {{when}} geçerli olacak (24 saat bekleme)."
+  },
+  "stats": {
+    "title": "Kumarhane istatistikleri",
+    "subtitle": "Son {{days}} günün",
+    "line": "{{wins}} kazanç · geri dönüş {{rtp}}",
+    "empty": "Henüz oynamadın.",
+    "total": "Toplam"
+  },
+  "lottery": {
+    "title": "Haftalık piyango",
+    "draw": "Çekiliş {{date}} · {{when}}",
+    "ticket": "Bilet",
+    "sold": "{{count}} satıldı",
+    "yours": "Biletlerin",
+    "chance": "{{pct}} şans",
+    "split": "Her bilet: %70 pota, %20 hazineye, %10 yakılır. Kazanan çıkmazsa pot devreder.",
+    "last": "Son çekilişler",
+    "no_draws": "Henüz çekiliş yok.",
+    "rolled_over": "bilet yok — devretti",
+    "buy": "{{count}}× · {{price}}",
+    "custom": "Başka adet",
+    "count_label": "Bilet sayısı",
+    "bought": "{{total}} karşılığında {{count}} bilet aldın — şu an {{owned}} biletin var.",
+    "closed": "Bu çekiliş kapandı. Birazdan tekrar dene.",
+    "max": "Bir çekilişte en fazla {{max}} biletin olabilir (şu an {{owned}}).",
+    "notify_title": "Piyangoyu kazandın!",
+    "notify": "Biletin çekildi — **{{amount}}** cüzdanına eklendi.",
+    "notify_odds": "{{total}} biletin {{tickets}} tanesi senindi."
+  },
+  "fair": {
+    "title": "Kanıtlanabilir adalet",
+    "subtitle": "Hiçbir turun hileli olmadığını kendin kontrol et",
+    "server_hash": "Sunucu seed'i (SHA-256 hash)",
+    "server_seed": "Sunucu seed'i",
+    "client_seed": "İstemci seed'i",
+    "nonce": "Sıradaki nonce",
+    "previous": "Önceki çift (açıklandı)",
+    "rounds": "{{count}} tur",
+    "no_previous": "Mevcut sunucu seed'ini açıklamak ve turlarını doğrulamak için seed çiftini yenile.",
+    "formula": "Her turun sayıları = HMAC-SHA256(sunucu seed'i, \"istemci:nonce:imleç\"), her sayı için 4 bayt.",
+    "rotate": "Yeni seed çifti",
+    "set_client": "İstemci seed'i belirle",
+    "verify": "Tur doğrula",
+    "game": "Oyun",
+    "rotated": "Yeni seed çifti aktif — önceki sunucu seed'i artık açık.",
+    "invalid_client": "1–32 harf, rakam, - veya _ kullan.",
+    "verified_title": "{{game}} · nonce {{nonce}}",
+    "hash_ok": "Sunucu seed'i sana gösterilen hash ile eşleşiyor.",
+    "hash_mismatch": "Bu sunucu seed'i önceki hash'inle eşleşmiyor.",
+    "hash_of": "Bu seed'in SHA-256 değeri: `{{hash}}`",
+    "mines_order": "Hücre sırası (0–24, mayınlar ilk N hücre): {{order}}"
+  },
+  "errors": {
+    "max_bet": "En fazla {{max}} bahis yapabilirsin (VIP limitleri seviyenle artar).",
+    "excluded": "{{until}} kadar kumarhane molasındasın.",
+    "loss_limit": "Bu, {{limit}} olan günlük kayıp limitini aşar (bugün {{left}} kaldı).",
+    "bankroll": "Kasa şu an bu bahsi karşılayamıyor — en fazla {{max}}.",
+    "already_playing": "Bu türde zaten açık bir oyunun var.",
+    "cannot_double": "Sadece ilk iki kartında katlayabilirsin.",
+    "reveal_first": "Parayı çekmeden önce en az bir hamle yap.",
+    "impossible_guess": "Bu tahmin asla kazanamaz."
+  }
+}

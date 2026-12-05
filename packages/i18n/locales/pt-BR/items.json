@@ -1,0 +1,514 @@
+{
+  "stone": {
+    "name": "Pedra",
+    "desc": "Rocha comum. Usada para fazer vidro."
+  },
+  "coal": {
+    "name": "Carvão",
+    "desc": "Combustível para fundir minérios."
+  },
+  "copper_ore": {
+    "name": "Minério de cobre",
+    "desc": "Vira fio de cobre."
+  },
+  "iron_ore": {
+    "name": "Minério de ferro",
+    "desc": "Funda em lingotes de ferro."
+  },
+  "silver_ore": {
+    "name": "Minério de prata",
+    "desc": "Um minério brilhante e valioso."
+  },
+  "gold_ore": {
+    "name": "Minério de ouro",
+    "desc": "É refinado em barras de ouro — o mundo tem uma quantidade limitada."
+  },
+  "raw_gem": {
+    "name": "Gema bruta",
+    "desc": "Lapide para revelar o valor dela."
+  },
+  "ancient_relic": {
+    "name": "Relíquia antiga",
+    "desc": "Um achado inestimável das profundezas."
+  },
+  "wheat": {
+    "name": "Trigo",
+    "desc": "Moído para virar farinha."
+  },
+  "potato": {
+    "name": "Batata",
+    "desc": "Ótima para batata frita."
+  },
+  "carrot": {
+    "name": "Cenoura",
+    "desc": "Crocante e saudável."
+  },
+  "corn": {
+    "name": "Milho",
+    "desc": "Grãos dourados e doces."
+  },
+  "tomato": {
+    "name": "Tomate",
+    "desc": "Essencial para pizza e salada."
+  },
+  "strawberry": {
+    "name": "Morango",
+    "desc": "Frutinhas doces para bolos."
+  },
+  "coffee_bean": {
+    "name": "Grão de café",
+    "desc": "Torre para fazer o melhor café."
+  },
+  "golden_apple": {
+    "name": "Maçã dourada",
+    "desc": "Uma colheita lendária."
+  },
+  "junk": {
+    "name": "Bota velha",
+    "desc": "Alguém perdeu isso. Não vale quase nada."
+  },
+  "sardine": {
+    "name": "Sardinha",
+    "desc": "Pequena, mas gostosa."
+  },
+  "trout": {
+    "name": "Truta",
+    "desc": "A favorita dos rios."
+  },
+  "salmon": {
+    "name": "Salmão",
+    "desc": "Perfeito para sushi."
+  },
+  "tuna": {
+    "name": "Atum",
+    "desc": "Um peixe forte de alto-mar."
+  },
+  "octopus": {
+    "name": "Polvo",
+    "desc": "Oito braços, preço alto."
+  },
+  "pearl": {
+    "name": "Pérola",
+    "desc": "Encontrada dentro de uma ostra rara."
+  },
+  "golden_fish": {
+    "name": "Peixe dourado",
+    "desc": "Dizem que realiza desejos."
+  },
+  "log": {
+    "name": "Tora",
+    "desc": "Madeira básica."
+  },
+  "pine_log": {
+    "name": "Tora de pinho",
+    "desc": "Leve e perfumada."
+  },
+  "oak_log": {
+    "name": "Tora de carvalho",
+    "desc": "Madeira de lei resistente."
+  },
+  "birch_log": {
+    "name": "Tora de bétula",
+    "desc": "Clara e elegante."
+  },
+  "resin": {
+    "name": "Resina",
+    "desc": "Seiva grudenta de árvore."
+  },
+  "ebony_log": {
+    "name": "Tora de ébano",
+    "desc": "Madeira preta e rara."
+  },
+  "ancient_wood": {
+    "name": "Madeira ancestral",
+    "desc": "De uma árvore de mil anos."
+  },
+  "plank": {
+    "name": "Tábua",
+    "desc": "Madeira processada para construção."
+  },
+  "glass": {
+    "name": "Vidro",
+    "desc": "Pedra derretida, transparente como cristal."
+  },
+  "iron_ingot": {
+    "name": "Lingote de ferro",
+    "desc": "Ferro fundido."
+  },
+  "steel": {
+    "name": "Aço",
+    "desc": "Ferro e carvão combinados — a indústria adora."
+  },
+  "copper_wire": {
+    "name": "Fio de cobre",
+    "desc": "Necessário para eletrônicos."
+  },
+  "silver_ingot": {
+    "name": "Lingote de prata",
+    "desc": "Prata pura."
+  },
+  "gold_bar": {
+    "name": "Barra de ouro",
+    "desc": "Pode ser refinada em gramas de ouro negociáveis."
+  },
+  "cut_gem": {
+    "name": "Gema lapidada",
+    "desc": "Uma pedra polida e brilhante."
+  },
+  "flour": {
+    "name": "Farinha",
+    "desc": "Para pão, pizza e bolos."
+  },
+  "roasted_coffee": {
+    "name": "Café torrado",
+    "desc": "As cafeterias pagam bem por ele."
+  },
+  "circuit": {
+    "name": "Placa de circuito",
+    "desc": "Componente de alta tecnologia."
+  },
+  "furniture": {
+    "name": "Móveis",
+    "desc": "Feitos à mão e valiosos."
+  },
+  "jewelry": {
+    "name": "Joias",
+    "desc": "Uma obra-prima de gemas e prata."
+  },
+  "apple": {
+    "name": "Maçã",
+    "desc": "Um lanche rápido. +8 de energia."
+  },
+  "bread": {
+    "name": "Pão",
+    "desc": "Saído do forno. +14 de energia."
+  },
+  "fries": {
+    "name": "Batata frita",
+    "desc": "Crocante. +16 de energia."
+  },
+  "salad": {
+    "name": "Salada",
+    "desc": "Saudável e fresca. +22 de energia."
+  },
+  "coffee_cup": {
+    "name": "Café",
+    "desc": "+18 de energia e um pequeno bônus de XP."
+  },
+  "fish_sandwich": {
+    "name": "Sanduíche de peixe",
+    "desc": "+32 de energia."
+  },
+  "pizza": {
+    "name": "Pizza",
+    "desc": "+40 de energia."
+  },
+  "sushi": {
+    "name": "Sushi",
+    "desc": "+55 de energia."
+  },
+  "strawberry_cake": {
+    "name": "Bolo de morango",
+    "desc": "+50 de energia."
+  },
+  "energy_drink": {
+    "name": "Energético",
+    "desc": "+60 de energia, pode passar do seu máximo."
+  },
+  "golden_feast": {
+    "name": "Banquete dourado",
+    "desc": "+100 de energia, pode passar do seu máximo."
+  },
+  "certificate_trading": {
+    "name": "Certificado de comércio",
+    "desc": "Libera a profissão de Comerciante."
+  },
+  "diploma_cs": {
+    "name": "Diploma de Ciência da Computação",
+    "desc": "Libera a profissão de Desenvolvedor."
+  },
+  "diploma_law": {
+    "name": "Diploma de Direito",
+    "desc": "Libera a profissão de Advogado."
+  },
+  "diploma_medicine": {
+    "name": "Diploma de Medicina",
+    "desc": "Libera a profissão de Médico."
+  },
+  "xp_boost": {
+    "name": "Bônus de XP",
+    "desc": "XP em dobro por 1 hora."
+  },
+  "work_boost": {
+    "name": "Bônus de trabalho",
+    "desc": "+50% de pagamento no trabalho por 1 hora."
+  },
+  "luck_potion": {
+    "name": "Poção da sorte",
+    "desc": "Achados raros melhores e mais chances nos crimes por 30 minutos."
+  },
+  "energy_potion": {
+    "name": "Poção de energia",
+    "desc": "+50 de energia, pode passar do seu máximo."
+  },
+  "streak_freeze": {
+    "name": "Congelador de sequência",
+    "desc": "Protege sua sequência diária por um dia perdido."
+  },
+  "lawyer_card": {
+    "name": "Cartão de advogado",
+    "desc": "Saia da prisão na hora."
+  },
+  "padlock": {
+    "name": "Cadeado",
+    "desc": "Bloqueia uma tentativa de roubo."
+  },
+  "bodyguard": {
+    "name": "Guarda-costas",
+    "desc": "Ninguém pode roubar você por 24 horas."
+  },
+  "bank_card_silver": {
+    "name": "Cartão bancário prata",
+    "desc": "Mais capacidade no banco."
+  },
+  "bank_card_gold": {
+    "name": "Cartão bancário ouro",
+    "desc": "Muito mais capacidade no banco."
+  },
+  "bank_card_platinum": {
+    "name": "Cartão bancário platina",
+    "desc": "Capacidade enorme no banco."
+  },
+  "bank_card_black": {
+    "name": "Cartão Black",
+    "desc": "Para os ultrarricos."
+  },
+  "energy_core": {
+    "name": "Núcleo de energia",
+    "desc": "+20 de energia máxima para sempre (até 5)."
+  },
+  "quest_slot": {
+    "name": "Espaço de missão",
+    "desc": "+1 missão diária para sempre (até 2)."
+  },
+  "business_license": {
+    "name": "Alvará comercial",
+    "desc": "+1 espaço de negócio (até 3)."
+  },
+  "auto_manager": {
+    "name": "Gerente automático",
+    "desc": "Coleta a renda dos seus negócios automaticamente por 7 dias."
+  },
+  "bg_midnight": {
+    "name": "Fundo Meia-noite",
+    "desc": "Fundo de perfil."
+  },
+  "bg_ocean": {
+    "name": "Fundo Oceano",
+    "desc": "Fundo de perfil."
+  },
+  "bg_forest": {
+    "name": "Fundo Floresta",
+    "desc": "Fundo de perfil."
+  },
+  "bg_sunset": {
+    "name": "Fundo Pôr do sol",
+    "desc": "Fundo de perfil."
+  },
+  "bg_sakura": {
+    "name": "Fundo Sakura",
+    "desc": "Fundo de perfil."
+  },
+  "bg_neon": {
+    "name": "Fundo Neon",
+    "desc": "Fundo de perfil."
+  },
+  "bg_gold": {
+    "name": "Fundo Dourado",
+    "desc": "Fundo de perfil."
+  },
+  "bg_galaxy": {
+    "name": "Fundo Galáxia",
+    "desc": "Fundo de perfil."
+  },
+  "title_hustler": {
+    "name": "Título: Batalhador",
+    "desc": "Título de perfil."
+  },
+  "title_investor": {
+    "name": "Título: Investidor",
+    "desc": "Título de perfil."
+  },
+  "title_gambler": {
+    "name": "Título: Apostador VIP",
+    "desc": "Título de perfil."
+  },
+  "title_tycoon": {
+    "name": "Título: Empresário",
+    "desc": "Título de perfil."
+  },
+  "title_mogul": {
+    "name": "Título: Potentado",
+    "desc": "Título de perfil."
+  },
+  "bicycle": {
+    "name": "Bicicleta",
+    "desc": "+10% no pagamento de entregador. Perde valor com o tempo."
+  },
+  "scooter": {
+    "name": "Scooter",
+    "desc": "+20% no pagamento de entregador. Perde valor com o tempo."
+  },
+  "sedan": {
+    "name": "Sedã",
+    "desc": "Entregas e negócios mais rápidos. Perde valor com o tempo."
+  },
+  "sports_car": {
+    "name": "Carro esportivo",
+    "desc": "Um símbolo de status que turbina seus trabalhos."
+  },
+  "supercar": {
+    "name": "Supercarro",
+    "desc": "O jeito mais rápido de ostentar."
+  },
+  "yacht": {
+    "name": "Iate",
+    "desc": "Pescadores ganham mais. Puro luxo."
+  },
+  "crate_common": {
+    "name": "Caixa comum",
+    "desc": "Prêmios aleatórios."
+  },
+  "crate_rare": {
+    "name": "Caixa rara",
+    "desc": "Recompensas aleatórias melhores."
+  },
+  "crate_epic": {
+    "name": "Caixa épica",
+    "desc": "Ótimas recompensas dentro."
+  },
+  "crate_legendary": {
+    "name": "Caixa lendária",
+    "desc": "As melhores recompensas."
+  },
+  "crate_seasonal": {
+    "name": "Caixa da temporada",
+    "desc": "Recompensas exclusivas da temporada."
+  },
+  "egg_common": {
+    "name": "Ovo de mascote",
+    "desc": "Choca um mascote comum."
+  },
+  "egg_rare": {
+    "name": "Ovo de mascote raro",
+    "desc": "Choca um mascote raro."
+  },
+  "egg_legendary": {
+    "name": "Ovo de dragão",
+    "desc": "Há algo lendário aqui dentro."
+  },
+  "pet_food": {
+    "name": "Ração",
+    "desc": "Alimenta seu mascote."
+  },
+  "pet_treat": {
+    "name": "Petisco",
+    "desc": "Deixa seu mascote feliz e dá XP."
+  },
+  "trophy_genesis": {
+    "name": "Troféu Gênese",
+    "desc": "Só vão existir 500."
+  },
+  "crown_founder": {
+    "name": "Coroa do fundador",
+    "desc": "Só vão existir 100."
+  },
+  "statue_mint": {
+    "name": "Estátua Mint",
+    "desc": "Só vão existir 1.000."
+  },
+  "season_relic": {
+    "name": "Relíquia da temporada",
+    "desc": "A prova de que você conquistou uma temporada."
+  },
+  "pickaxe_t1": {
+    "name": "Picareta de madeira",
+    "desc": "Necessária para minerar. Nível 1."
+  },
+  "pickaxe_t2": {
+    "name": "Picareta de pedra",
+    "desc": "Necessária para minerar. Nível 2."
+  },
+  "pickaxe_t3": {
+    "name": "Picareta de ferro",
+    "desc": "Necessária para minerar. Nível 3."
+  },
+  "pickaxe_t4": {
+    "name": "Picareta de diamante",
+    "desc": "Necessária para minerar. Nível 4."
+  },
+  "pickaxe_t5": {
+    "name": "Picareta mítica",
+    "desc": "Necessária para minerar. Nível 5."
+  },
+  "rod_t1": {
+    "name": "Vara de pesca de madeira",
+    "desc": "Necessária para pescar. Nível 1."
+  },
+  "rod_t2": {
+    "name": "Vara de pesca de pedra",
+    "desc": "Necessária para pescar. Nível 2."
+  },
+  "rod_t3": {
+    "name": "Vara de pesca de ferro",
+    "desc": "Necessária para pescar. Nível 3."
+  },
+  "rod_t4": {
+    "name": "Vara de pesca de diamante",
+    "desc": "Necessária para pescar. Nível 4."
+  },
+  "rod_t5": {
+    "name": "Vara de pesca mítica",
+    "desc": "Necessária para pescar. Nível 5."
+  },
+  "axe_t1": {
+    "name": "Machado de madeira",
+    "desc": "Necessário para lenhar. Nível 1."
+  },
+  "axe_t2": {
+    "name": "Machado de pedra",
+    "desc": "Necessário para lenhar. Nível 2."
+  },
+  "axe_t3": {
+    "name": "Machado de ferro",
+    "desc": "Necessário para lenhar. Nível 3."
+  },
+  "axe_t4": {
+    "name": "Machado de diamante",
+    "desc": "Necessário para lenhar. Nível 4."
+  },
+  "axe_t5": {
+    "name": "Machado mítico",
+    "desc": "Necessário para lenhar. Nível 5."
+  },
+  "hoe_t1": {
+    "name": "Enxada de madeira",
+    "desc": "Necessária para plantar. Nível 1."
+  },
+  "hoe_t2": {
+    "name": "Enxada de pedra",
+    "desc": "Necessária para plantar. Nível 2."
+  },
+  "hoe_t3": {
+    "name": "Enxada de ferro",
+    "desc": "Necessária para plantar. Nível 3."
+  },
+  "hoe_t4": {
+    "name": "Enxada de diamante",
+    "desc": "Necessária para plantar. Nível 4."
+  },
+  "hoe_t5": {
+    "name": "Enxada mítica",
+    "desc": "Necessária para plantar. Nível 5."
+  }
+}

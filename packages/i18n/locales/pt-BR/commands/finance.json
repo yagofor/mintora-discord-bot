@@ -1,0 +1,44 @@
+{
+  "loan": {
+    "name": "empréstimo",
+    "description": "Pegue dinheiro emprestado no banco"
+  },
+  "insurance": {
+    "name": "seguro",
+    "description": "Proteja-se contra roubos e desastres"
+  },
+  "deposits": {
+    "name": "depósitos",
+    "description": "Depósitos a prazo com juros fixos maiores"
+  },
+  "crime": {
+    "name": "crime",
+    "description": "Crimes arriscados — grande recompensa ou prisão"
+  },
+  "rob": {
+    "name": "roubar",
+    "description": "Tente roubar a carteira de outro jogador",
+    "options": {
+      "user": {
+        "name": "usuário",
+        "description": "Seu alvo"
+      }
+    }
+  },
+  "heist": {
+    "name": "assalto",
+    "description": "Planeje um assalto cooperativo com sua equipe",
+    "options": {
+      "role": {
+        "name": "papel",
+        "description": "Seu papel na equipe",
+        "choices": {
+          "hacker": "Hacker",
+          "driver": "Motorista",
+          "muscle": "Brutamontes",
+          "lookout": "Vigia"
+        }
+      }
+    }
+  }
+}

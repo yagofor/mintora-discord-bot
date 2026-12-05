@@ -1,0 +1,248 @@
+{
+  "games": {
+    "coinflip": "Cara ou coroa",
+    "dice": "Dados",
+    "slots": "Caça-níqueis",
+    "roulette": "Roleta",
+    "wheel": "Roda da fortuna",
+    "scratch": "Raspadinha",
+    "blackjack": "Blackjack",
+    "mines": "Minas",
+    "highlow": "Maior ou menor",
+    "crash": "Crash",
+    "race": "Corrida de cavalos",
+    "duel": "Duelo",
+    "lottery": "Loteria"
+  },
+  "jackpot": "Jackpot",
+  "bankroll": "Caixa da casa",
+  "max_win": "Prêmio máximo",
+  "again": "De novo · {{bet}}",
+  "cashout": "Sacar {{amount}}",
+  "expired_note": "Este jogo expirou e foi encerrado automaticamente.",
+  "result": {
+    "won": "Você ganhou {{amount}}!",
+    "lost": "Você perdeu {{amount}}",
+    "push": "Empate — aposta devolvida",
+    "bet": "Aposta",
+    "payout": "Prêmio"
+  },
+  "lobby": {
+    "title": "Cassino {{bot}}",
+    "subtitle": "Jogos comprovadamente justos · todo RTP é público",
+    "up_to": "até {{max}}",
+    "hint": "Jogue com /casino <jogo> <aposta>. A aposta aceita 1,5k, metade, tudo ou 10%. Defina limites pessoais quando quiser.",
+    "desc": {
+      "coinflip": "Cara ou coroa, dobro ou nada.",
+      "dice": "Escolha sua chance de vitória (2–95%) — chance menor, prêmio maior.",
+      "slots": "Três rolos, oito símbolos. 💎💎💎 também leva o jackpot progressivo.",
+      "roulette": "Roleta europeia com um único zero.",
+      "wheel": "Gire para ganhar um multiplicador entre 0× e 10×.",
+      "blackjack": "Vença o dealer chegando a 21. Blackjack paga 3:2, dobre com duas cartas.",
+      "mines": "Ache diamantes numa grade 5×5 e saque antes de pisar numa mina.",
+      "highlow": "Adivinhe se a próxima carta é maior ou menor. Empate perde.",
+      "crash": "O multiplicador sobe até explodir — saque a tempo.",
+      "race": "Aposte em seis cavalos com odds fixas; todo mundo no canal pode entrar.",
+      "duel": "Desafie um jogador: o vencedor leva o pote (3% de taxa).",
+      "lottery": "Um vencedor leva o pote da semana — /lottery."
+    }
+  },
+  "coinflip": {
+    "heads": "Cara",
+    "tails": "Coroa",
+    "picked": "Você escolheu **{{side}}**."
+  },
+  "dice": {
+    "target_under": "Precisava de **menos de {{value}}** · chance {{chance}} · paga {{multiplier}}",
+    "target_over": "Precisava de **mais de {{value}}** · chance {{chance}} · paga {{multiplier}}"
+  },
+  "slots": {
+    "jackpot_won": "JACKPOT! Você ganhou {{amount}}"
+  },
+  "roulette": {
+    "your_bet": "Sua aposta: **{{bet}}**",
+    "number_required": "Escolha um número (0–36) para uma aposta direta.",
+    "bets": {
+      "red": "Vermelho",
+      "black": "Preto",
+      "odd": "Ímpar",
+      "even": "Par",
+      "low": "1–18",
+      "high": "19–36",
+      "dozen1": "1ª dúzia",
+      "dozen2": "2ª dúzia",
+      "dozen3": "3ª dúzia",
+      "number": "Número único"
+    }
+  },
+  "scratch": {
+    "title": "Raspadinha {{tier}}",
+    "subtitle": "Toque nos campos para raspar — três símbolos iguais ganham!",
+    "won": "🎉 Você ganhou {{amount}}!",
+    "lost": "Não foi dessa vez.",
+    "another": "Outra · {{price}}",
+    "tiers": {
+      "bronze": "Bronze",
+      "silver": "Prata",
+      "gold": "Ouro"
+    }
+  },
+  "blackjack": {
+    "subtitle": "Aposta {{bet}}",
+    "dealer": "Dealer",
+    "you": "Você",
+    "soft": "soft",
+    "hit": "Pedir",
+    "stand": "Parar",
+    "double": "Dobrar (+{{bet}})",
+    "rules": "O dealer para no soft 17 · Blackjack paga 3:2 · Mãos abandonadas param automaticamente",
+    "outcomes": {
+      "blackjack": "Blackjack! 🃏",
+      "win": "Você venceu!",
+      "lose": "O dealer venceu",
+      "push": "Empate",
+      "bust": "Estourou!"
+    }
+  },
+  "mines": {
+    "subtitle": "{{mines}} minas · aposta {{bet}}",
+    "status": "Atual {{current}} · próximo diamante {{next}} · restam {{safe}} campos seguros",
+    "boom": "💥 Você pisou numa mina!",
+    "cashed": "Você sacou em **{{multiplier}}**."
+  },
+  "highlow": {
+    "subtitle": "Aposta {{bet}} · multiplicador {{multiplier}}",
+    "rules": "O Ás é a mais baixa e o Rei a mais alta. Cartas iguais perdem.",
+    "higher": "Maior {{multiplier}} · {{chance}}",
+    "lower": "Menor {{multiplier}} · {{chance}}",
+    "wrong": "Errou!",
+    "cashed": "Você sacou em **{{multiplier}}**."
+  },
+  "crash": {
+    "subtitle": "Aposta {{bet}}",
+    "auto": "Saque automático em {{at}}",
+    "hint": "A curva pode cair a qualquer momento — saque antes disso.",
+    "crashed": "O foguete explodiu em **{{at}}**.",
+    "cashed": "Você pulou fora em **{{at}}** — explodiu em {{crash}}."
+  },
+  "race": {
+    "title": "Corrida de cavalos",
+    "subtitle": "Apostas fecham {{when}}",
+    "running": "E foi dada a largada!",
+    "finished": "Corrida encerrada",
+    "form": "forma {{form}}",
+    "pool": "{{total}} apostados · 👥 {{bettors}}",
+    "hint": "Toque num cavalo para apostar. Odds fixas: cavalos em melhor forma vencem mais, mas pagam menos",
+    "start": "Começar agora",
+    "bet_title": "Apostar no cavalo #{{horse}}",
+    "bet_placed": "Você apostou {{amount}} no cavalo #{{horse}} a ×{{odds}}.",
+    "winner": "Vencedor: **{{horse}}** a {{odds}}",
+    "no_winners": "Ninguém apostou no vencedor desta vez.",
+    "seed": "Seed (para verificar o resultado): `{{seed}}`",
+    "already_running": "Já existe uma corrida aberta neste canal.",
+    "closed": "As apostas desta corrida estão encerradas.",
+    "max_bets": "Você pode fazer no máximo {{max}} apostas por corrida.",
+    "horse_full": "A casa não aceita mais apostas neste cavalo.",
+    "no_bets": "Ninguém apostou ainda.",
+    "not_yet": "As apostas ainda estão abertas."
+  },
+  "duel": {
+    "title": "Desafio de duelo",
+    "expires": "Expira {{when}}",
+    "challenge": "{{a}} desafia {{b}} para um duelo de **{{game}}** valendo **{{amount}}**!",
+    "terms": "O vencedor leva {{prize}}",
+    "accept": "Aceitar",
+    "decline": "Recusar",
+    "finished": "Duelo encerrado",
+    "rolls": "🎲 {{a}} tirou **{{ra}}** · {{b}} tirou **{{rb}}**",
+    "flip": "🪙 A moeda deu **{{side}}** (cara = {{a}})",
+    "prize": "Prêmio {{amount}} · taxa da casa {{rake}}",
+    "declined": "Duelo recusado",
+    "cancelled": "Duelo retirado",
+    "refunded": "{{user}} recebeu de volta a aposta de {{amount}}."
+  },
+  "limits": {
+    "title": "Jogo responsável",
+    "subtitle": "Seus limites, suas regras",
+    "bets": "Faixa de apostas",
+    "loss_today": "Perda líquida hoje",
+    "no_limit": "sem limite diário",
+    "pending": "Mudança pendente: {{value}} {{when}}",
+    "break": "Pausa",
+    "no_break": "sem pausa",
+    "break_until": "cassino bloqueado até {{when}}",
+    "hint": "Baixar um limite vale na hora; aumentar ou remover leva 24 horas. As pausas não podem ser encurtadas.",
+    "set": "Definir limite de perda",
+    "remove": "Remover limite",
+    "modal_label": "Perda líquida máxima por dia",
+    "break_choose": "Dar uma pausa no cassino…",
+    "break_days": "{{days}} dia(s)",
+    "break_confirm_title": "Bloquear o cassino por {{days}} dia(s)?",
+    "break_confirm": "Durante a pausa você não pode jogar nenhum jogo do cassino, raspadinhas nem a loteria. Uma pausa não pode ser cancelada nem encurtada.",
+    "break_confirm_button": "Bloquear por {{days}} dia(s)",
+    "saved": "Seu limite diário de perda foi atualizado.",
+    "removed": "Seu limite diário de perda foi removido.",
+    "cooling_off": "Aumentar ou remover um limite passa a valer {{when}} (24 h de espera)."
+  },
+  "stats": {
+    "title": "Estatísticas do cassino",
+    "subtitle": "Seus últimos {{days}} dias",
+    "line": "{{wins}} vitórias · retorno {{rtp}}",
+    "empty": "Você ainda não jogou.",
+    "total": "Total"
+  },
+  "lottery": {
+    "title": "Loteria semanal",
+    "draw": "Sorteio {{date}} · {{when}}",
+    "ticket": "Bilhete",
+    "sold": "{{count}} vendidos",
+    "yours": "Seus bilhetes",
+    "chance": "{{pct}} de chance",
+    "split": "Cada bilhete: 70% vai para o pote, 20% para o Tesouro e 10% é queimado. Sem vencedor → o pote acumula.",
+    "last": "Últimos sorteios",
+    "no_draws": "Nenhum sorteio ainda.",
+    "rolled_over": "sem bilhetes — acumulou",
+    "buy": "{{count}}× · {{price}}",
+    "custom": "Outra quantidade",
+    "count_label": "Quantidade de bilhetes",
+    "bought": "Você comprou {{count}} bilhete(s) por {{total}} — agora tem {{owned}}.",
+    "closed": "Este sorteio está fechado. Tente de novo daqui a pouco.",
+    "max": "Você pode ter no máximo {{max}} bilhetes por sorteio (você tem {{owned}}).",
+    "notify_title": "Você ganhou na loteria!",
+    "notify": "Seu bilhete foi sorteado — **{{amount}}** foram adicionados à sua carteira.",
+    "notify_odds": "Você tinha {{tickets}} de {{total}} bilhetes."
+  },
+  "fair": {
+    "title": "Comprovadamente justo",
+    "subtitle": "Confira que nenhuma rodada foi manipulada",
+    "server_hash": "Seed do servidor (hash SHA-256)",
+    "server_seed": "Seed do servidor",
+    "client_seed": "Seed do cliente",
+    "nonce": "Próximo nonce",
+    "previous": "Par anterior (revelado)",
+    "rounds": "{{count}} rodadas",
+    "no_previous": "Troque seu par de seeds para revelar a seed atual do servidor e verificar as rodadas dela.",
+    "formula": "Os números de cada rodada = HMAC-SHA256(seed do servidor, \"client:nonce:cursor\"), 4 bytes por número decimal.",
+    "rotate": "Novo par de seeds",
+    "set_client": "Definir seed do cliente",
+    "verify": "Verificar uma rodada",
+    "game": "Jogo",
+    "rotated": "Novo par de seeds ativo — a seed anterior do servidor agora está revelada.",
+    "invalid_client": "Use de 1 a 32 letras, dígitos, - ou _.",
+    "verified_title": "{{game}} · nonce {{nonce}}",
+    "hash_ok": "A seed do servidor bate com o hash que foi mostrado a você.",
+    "hash_mismatch": "Esta seed do servidor não bate com o seu hash anterior.",
+    "hash_of": "SHA-256 desta seed: `{{hash}}`",
+    "mines_order": "Ordem dos campos (0–24, os N primeiros são minas): {{order}}"
+  },
+  "errors": {
+    "max_bet": "Sua aposta máxima é {{max}} (os limites VIP crescem com o seu nível).",
+    "excluded": "Você está em pausa do cassino até {{until}}.",
+    "loss_limit": "Isso passaria do seu limite diário de perda de {{limit}} (restam {{left}} hoje).",
+    "bankroll": "A casa não consegue cobrir essa aposta agora — o máximo é {{max}}.",
+    "already_playing": "Você já tem um jogo desse tipo aberto.",
+    "cannot_double": "Você só pode dobrar nas duas primeiras cartas.",
+    "reveal_first": "Faça pelo menos uma jogada antes de sacar.",
+    "impossible_guess": "Esse palpite nunca pode ganhar."
+  }
+}

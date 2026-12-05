@@ -1,0 +1,362 @@
+{
+  "titles": {
+    "apprentice": "Aprendiz",
+    "entrepreneur": "Emprendedor",
+    "magnate": "Magnate",
+    "legend": "Leyenda",
+    "immortal": "Inmortal",
+    "hustler": "Buscavidas",
+    "investor": "Inversor",
+    "gambler": "Gran apostador",
+    "tycoon": "Empresario",
+    "mogul": "Potentado",
+    "season_champion": "Campeón de temporada",
+    "season_finalist": "Finalista de temporada",
+    "season_veteran": "Veterano de temporada",
+    "season_legend": "Leyenda de temporada"
+  },
+  "prestige": {
+    "not_ready": "El prestigio se desbloquea en el nivel {{level}}.",
+    "max": "Has alcanzado el prestigio máximo."
+  },
+  "level": {
+    "title": "Tu nivel",
+    "title_of": "Nivel de {{user}}",
+    "max_reached": "Nivel máximo alcanzado: ¡hora del prestigio!",
+    "total_xp": "XP total",
+    "prestige": "Prestigio",
+    "next_unlocks": "Próximamente",
+    "next_crate": "Te espera una caja en el nivel {{level}}.",
+    "roadmap": "Hoja de ruta de recompensas",
+    "roadmap_subtitle": "Lo que desbloquea cada nivel",
+    "roadmap_hint": "Cada nivel da monedas, cada 5 niveles una caja y los hitos añaden títulos.",
+    "prestige_button": "Prestigio",
+    "prestige_title": "¿Prestigio {{next}}?",
+    "prestige_body": "Vuelves al nivel 1, pero conservas tu dinero, tus objetos y tus desbloqueos, y ganas un bonus permanente de **+{{bonus}}** de XP y trabajo. No se puede deshacer.",
+    "prestige_confirm": "Subir de prestigio"
+  },
+  "quests": {
+    "title": "Misiones",
+    "subtitle": "Completa misiones para ganar monedas, XP y XP de temporada",
+    "daily": "Misiones diarias",
+    "weekly": "Misión semanal",
+    "resets": "nuevas {{when}}",
+    "older": "{{count}} misión(es) completada(s) de periodos anteriores esperan a que reclames la recompensa.",
+    "claim_all": "Reclamar recompensas",
+    "claim_count": "Reclamar {{count}} recompensa(s)",
+    "reroll_placeholder": "Cambiar una misión (1 gratis por periodo)…",
+    "reroll_hint": "Un cambio gratis al día y otro a la semana",
+    "claimed_title": "¡{{count}} recompensa(s) de misión reclamada(s)!",
+    "nothing_to_claim": "No tienes misiones completadas que reclamar.",
+    "not_found": "Esa misión ya no está activa.",
+    "already_done": "Esa misión ya está completada.",
+    "reroll_used": "Ya usaste el cambio gratis de este periodo.",
+    "no_alternative": "Ahora mismo no hay otra misión disponible.",
+    "names": {
+      "shifts": "Trabaja {{target}} turnos",
+      "perfect_shifts": "Termina {{target}} turno(s) con puntuación perfecta",
+      "earn_work": "Gana {{target}} trabajando",
+      "earn": "Gana {{target}} trabajando",
+      "explore": "Vive {{target}} aventura(s)",
+      "sell": "Vende {{target}} objetos en el mercado",
+      "market": "Gana {{target}} en el mercado",
+      "craft": "Fabrica {{target}} objetos",
+      "contracts": "Entrega {{target}} bienes a contratos de la ciudad",
+      "casino": "Juega {{target}} rondas en el casino",
+      "trade": "Haz {{target}} operación(es) en bolsa",
+      "eat": "Come {{target}} vez/veces",
+      "crime": "Comete {{target}} delito(s) con éxito",
+      "save": "Deposita {{target}} en el banco",
+      "daily": "Reclama tu recompensa diaria {{target}} veces"
+    }
+  },
+  "achievements": {
+    "title": "Logros",
+    "subtitle": "{{unlocked}} / {{total}} niveles desbloqueados",
+    "hint": "Las recompensas se pagan automáticamente. El último nivel de cada logro otorga su insignia.",
+    "completed": "completado",
+    "categories": {
+      "career": "Carrera",
+      "finance": "Finanzas",
+      "casino": "Casino",
+      "crime": "Delincuencia",
+      "progress": "Progreso"
+    },
+    "worker": {
+      "name": "Trabajador incansable",
+      "desc": "Completa turnos de trabajo"
+    },
+    "perfectionist": {
+      "name": "Perfeccionista",
+      "desc": "Termina turnos con puntuación perfecta"
+    },
+    "breadwinner": {
+      "name": "Sustento de la casa",
+      "desc": "Gana dinero trabajando"
+    },
+    "artisan": {
+      "name": "Artesano",
+      "desc": "Fabrica objetos"
+    },
+    "explorer": {
+      "name": "Explorador",
+      "desc": "Vive aventuras"
+    },
+    "contractor": {
+      "name": "Contratista",
+      "desc": "Entrega bienes a contratos de la ciudad"
+    },
+    "foodie": {
+      "name": "Sibarita",
+      "desc": "Come"
+    },
+    "goldsmith": {
+      "name": "Orfebre",
+      "desc": "Refina barras de oro"
+    },
+    "merchant": {
+      "name": "Mercader",
+      "desc": "Gana dinero en el mercado de la ciudad"
+    },
+    "investor": {
+      "name": "Inversor",
+      "desc": "Opera en bolsa"
+    },
+    "shareholder": {
+      "name": "Accionista",
+      "desc": "Cobra dividendos"
+    },
+    "banker": {
+      "name": "Banquero",
+      "desc": "Gana intereses en el banco"
+    },
+    "saver": {
+      "name": "Ahorrador",
+      "desc": "Abre depósitos a plazo"
+    },
+    "creditworthy": {
+      "name": "Solvente",
+      "desc": "Devuelve préstamos a tiempo"
+    },
+    "taxpayer": {
+      "name": "Contribuyente",
+      "desc": "Paga impuestos"
+    },
+    "generous": {
+      "name": "Generoso",
+      "desc": "Envía dinero a otros jugadores"
+    },
+    "gambler": {
+      "name": "Apostador",
+      "desc": "Juega rondas en el casino"
+    },
+    "lucky": {
+      "name": "Afortunado",
+      "desc": "Gana rondas en el casino"
+    },
+    "high_roller": {
+      "name": "Gran apostador",
+      "desc": "Mayor premio individual en el casino"
+    },
+    "duelist": {
+      "name": "Duelista",
+      "desc": "Gana duelos"
+    },
+    "jockey": {
+      "name": "Jinete",
+      "desc": "Gana apuestas en carreras de caballos"
+    },
+    "ticket_holder": {
+      "name": "Con boleto",
+      "desc": "Compra boletos de lotería"
+    },
+    "jackpot": {
+      "name": "¡Bote!",
+      "desc": "Gana la lotería semanal"
+    },
+    "criminal": {
+      "name": "Delincuente",
+      "desc": "Comete delitos con éxito"
+    },
+    "robber": {
+      "name": "Ladrón",
+      "desc": "Roba a otros jugadores"
+    },
+    "mastermind": {
+      "name": "Cerebro",
+      "desc": "Da golpes con éxito"
+    },
+    "survivor": {
+      "name": "Superviviente",
+      "desc": "Sufre robos (y sigue adelante)"
+    },
+    "dedicated": {
+      "name": "Constante",
+      "desc": "Reclama recompensas diarias"
+    },
+    "streaker": {
+      "name": "En racha",
+      "desc": "Alcanza una racha diaria"
+    },
+    "climber": {
+      "name": "Escalador",
+      "desc": "Alcanza niveles"
+    },
+    "reborn": {
+      "name": "Renacido",
+      "desc": "Sube de prestigio"
+    },
+    "collector": {
+      "name": "Coleccionista",
+      "desc": "Usa objetos"
+    },
+    "season_pass": {
+      "name": "Fiel de temporada",
+      "desc": "Reclama niveles del pase de temporada"
+    }
+  },
+  "badges": {
+    "worker": "Trabajador incansable",
+    "perfectionist": "Perfeccionista",
+    "breadwinner": "Sustento de la casa",
+    "artisan": "Artesano",
+    "explorer": "Explorador",
+    "contractor": "Contratista",
+    "foodie": "Sibarita",
+    "goldsmith": "Orfebre",
+    "merchant": "Mercader",
+    "investor": "Inversor",
+    "shareholder": "Accionista",
+    "banker": "Banquero",
+    "saver": "Ahorrador",
+    "creditworthy": "Solvente",
+    "taxpayer": "Contribuyente",
+    "generous": "Generoso",
+    "gambler": "Apostador",
+    "lucky": "Afortunado",
+    "high_roller": "Gran apostador",
+    "duelist": "Duelista",
+    "jockey": "Jinete",
+    "ticket_holder": "Con boleto",
+    "jackpot": "¡Bote!",
+    "criminal": "Delincuente",
+    "robber": "Ladrón",
+    "mastermind": "Cerebro",
+    "survivor": "Superviviente",
+    "dedicated": "Constante",
+    "streaker": "En racha",
+    "climber": "Escalador",
+    "reborn": "Renacido",
+    "collector": "Coleccionista",
+    "season_pass": "Fiel de temporada",
+    "season": "Leyenda de temporada",
+    "statue": "Estatua de Mint",
+    "genesis": "Trofeo Génesis",
+    "founder": "Corona del fundador"
+  },
+  "unlocks": {
+    "explore": "Aventuras (/explore)",
+    "pay": "Enviar dinero (/pay)",
+    "craft": "Fabricación",
+    "market": "Mercado de la ciudad",
+    "contracts": "Contratos de la ciudad",
+    "stocks": "Bolsa de valores",
+    "gold": "Comercio de oro",
+    "monthly": "Recompensa mensual",
+    "lottery": "Lotería semanal",
+    "auction": "Casa de subastas",
+    "trade": "Intercambios entre jugadores",
+    "pets": "Mascotas",
+    "loans": "Préstamos bancarios",
+    "insurance": "Seguros",
+    "crime": "Delincuencia",
+    "rob": "Robar a jugadores",
+    "title_apprentice": "Título: Aprendiz",
+    "business": "Negocios",
+    "deposits": "Depósitos a plazo",
+    "property": "Inmuebles",
+    "vip1": "VIP I del casino",
+    "business_slot": "+1 hueco de negocio",
+    "title_entrepreneur": "Título: Emprendedor",
+    "heist": "Golpes",
+    "advanced_jobs": "Carreras avanzadas",
+    "limitOrders": "Órdenes limitadas y stop",
+    "vip2": "VIP II del casino",
+    "title_magnate": "Título: Magnate",
+    "island": "Islas privadas",
+    "title_legend": "Título: Leyenda",
+    "prestige": "Prestigio",
+    "title_immortal": "Título: Inmortal"
+  },
+  "notices": {
+    "title": "Progreso",
+    "achievement": "Logro desbloqueado: **{{name}}**",
+    "badge": "Nueva insignia: {{badge}}",
+    "quest": "Misión completada: **{{quest}}**",
+    "level_up": "¡Has llegado al nivel {{level}}!"
+  },
+  "season": {
+    "title": "Temporada {{number}} · {{theme}}",
+    "ends": "Termina {{when}}",
+    "tier": "Nivel {{tier}} / {{max}}",
+    "maxed": "¡Todos los niveles alcanzados!",
+    "pass": "Pase",
+    "premium": "Premium",
+    "free": "Gratis",
+    "season_xp": "XP de temporada",
+    "next_tiers": "Próximos niveles (gratis ┃ premium)",
+    "hint": "Toda la XP que ganas también cuenta como XP de temporada. Las misiones dan grandes bonus.",
+    "claim_count": "Reclamar {{count}}",
+    "buy": "Premium · {{price}}",
+    "all_tiers": "Todos los niveles",
+    "top": "Top 10 de la temporada",
+    "columns": "Gratis ┃ Premium · ✅ reclamado · 🎁 listo · 🔒 solo premium",
+    "prizes_hint": "Los 25 mejores ganan premios al terminar la temporada; el n.º 1 se convierte en Campeón de temporada.",
+    "claimed": "¡{{count}} recompensa(s) reclamada(s)!",
+    "bought": "Pase premium desbloqueado por {{price}}.",
+    "confirm_title": "¿Desbloquear el pase premium?",
+    "confirm_body": "Por **{{price}}** desbloqueas la vía premium de esta temporada, incluidos los niveles que ya alcanzaste. La mitad del precio se destruye y la otra mitad va al tesoro.",
+    "already_premium": "Ya tienes el pase premium.",
+    "nothing_to_claim": "Todavía no hay nada que reclamar.",
+    "prize_title": "¡La temporada {{season}} ha terminado!",
+    "prize": "Terminaste en el puesto **#{{rank}}** y ganaste **{{amount}}**. ¡Ha empezado una nueva temporada!",
+    "themes": {
+      "genesis": "Génesis",
+      "gold_rush": "Fiebre del oro",
+      "neon_city": "Ciudad neón",
+      "frontier": "La frontera",
+      "deep_sea": "Mar profundo",
+      "skyline": "Rascacielos",
+      "harvest": "Cosecha"
+    }
+  },
+  "leaderboard": {
+    "boards": {
+      "networth": "Patrimonio",
+      "wallet": "Cartera",
+      "level": "Nivel",
+      "weekly": "Ganado esta semana",
+      "streak": "Racha diaria",
+      "season": "XP de temporada",
+      "achievements": "Logros",
+      "casino": "Beneficio en el casino",
+      "portfolio": "Cartera de acciones"
+    },
+    "server": "Clasificación del servidor · {{server}}",
+    "global": "Clasificación global",
+    "you": "Eres el **#{{rank}}** · {{value}}",
+    "unranked": "Todavía no apareces en esta clasificación.",
+    "updated": "actualizado {{when}}",
+    "server_hint": "Jugadores que usaron el bot en este servidor",
+    "privacy": "ocúltate en /settings",
+    "choose": "Elige una clasificación…",
+    "empty": "Aquí no hay nadie todavía."
+  },
+  "reminders": {
+    "daily_title": "Tu recompensa diaria está lista",
+    "daily": "Reclámala con /daily para mantener tu racha.",
+    "energy_title": "Tienes la energía al máximo",
+    "energy": "Hora de otro turno: /work.",
+    "footer": "Puedes desactivar los recordatorios en /settings."
+  }
+}

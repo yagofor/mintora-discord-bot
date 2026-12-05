@@ -1,0 +1,30 @@
+{
+  "balance": {
+    "name": "bakiye",
+    "description": "Cüzdan, banka ve net servet",
+    "options": { "user": { "name": "kullanıcı", "description": "Başka birinin bakiyesini göster" } }
+  },
+  "daily": { "name": "günlük", "description": "Günlük ödülünü al ve serini büyüt" },
+  "rewards": { "name": "ödüller", "description": "Günlük, haftalık ve aylık ödüller" },
+  "pay": {
+    "name": "gönder",
+    "description": "Başka bir oyuncuya para gönder (transfer vergisi uygulanır)",
+    "options": {
+      "user": { "name": "kullanıcı", "description": "Alıcı" },
+      "amount": { "name": "miktar", "description": "Miktar, ör. 5000, 2.5k, yarı" },
+      "note": { "name": "not", "description": "Alıcıya isteğe bağlı not" }
+    }
+  },
+  "bank": { "name": "banka", "description": "Banka hesabın, kapasite ve faiz" },
+  "deposit": {
+    "name": "yatır",
+    "description": "Cüzdandan bankaya para aktar",
+    "options": { "amount": { "name": "miktar", "description": "Miktar, ör. 5000, hepsi, %50" } }
+  },
+  "withdraw": {
+    "name": "çek",
+    "description": "Bankadan cüzdana para aktar",
+    "options": { "amount": { "name": "miktar", "description": "Miktar, ör. 5000, hepsi, %50" } }
+  },
+  "tax": { "name": "vergi", "description": "Vergi oranları ve vergi dilimin" }
+}

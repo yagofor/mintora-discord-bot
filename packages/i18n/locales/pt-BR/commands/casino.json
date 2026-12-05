@@ -1,0 +1,207 @@
+{
+  "casino": {
+    "name": "cassino",
+    "description": "Jogos de cassino com resultados comprovadamente justos",
+    "sub": {
+      "lobby": {
+        "name": "salão",
+        "description": "Todos os jogos, as odds e o jackpot"
+      },
+      "coinflip": {
+        "name": "cara-ou-coroa",
+        "description": "Cara ou coroa — paga ×1,96",
+        "options": {
+          "bet": {
+            "name": "aposta",
+            "description": "Sua aposta (ex.: 500, 1,5k, metade, tudo)"
+          },
+          "side": {
+            "name": "lado",
+            "description": "Cara ou coroa",
+            "choices": {
+              "heads": "Cara",
+              "tails": "Coroa"
+            }
+          }
+        }
+      },
+      "dice": {
+        "name": "dados",
+        "description": "Tire menos (ou mais) que a chance escolhida",
+        "options": {
+          "bet": {
+            "name": "aposta",
+            "description": "Sua aposta (ex.: 500, 1,5k, metade, tudo)"
+          },
+          "chance": {
+            "name": "chance",
+            "description": "Chance de vitória em % (2–95, padrão 50)"
+          },
+          "direction": {
+            "name": "direção",
+            "description": "Menos ou mais",
+            "choices": {
+              "under": "Menos",
+              "over": "Mais"
+            }
+          }
+        }
+      },
+      "slots": {
+        "name": "caça-níqueis",
+        "description": "Gire o caça-níqueis (jackpot progressivo)",
+        "options": {
+          "bet": {
+            "name": "aposta",
+            "description": "Sua aposta (ex.: 500, 1,5k, metade, tudo)"
+          }
+        }
+      },
+      "roulette": {
+        "name": "roleta",
+        "description": "Roleta europeia",
+        "options": {
+          "bet": {
+            "name": "aposta",
+            "description": "Sua aposta (ex.: 500, 1,5k, metade, tudo)"
+          },
+          "on": {
+            "name": "em",
+            "description": "Em que apostar",
+            "choices": {
+              "red": "Vermelho ×2",
+              "black": "Preto ×2",
+              "odd": "Ímpar ×2",
+              "even": "Par ×2",
+              "low": "1–18 ×2",
+              "high": "19–36 ×2",
+              "dozen1": "1ª dúzia ×3",
+              "dozen2": "2ª dúzia ×3",
+              "dozen3": "3ª dúzia ×3",
+              "number": "Número único ×36"
+            }
+          },
+          "number": {
+            "name": "número",
+            "description": "Número para uma aposta direta (0–36)"
+          }
+        }
+      },
+      "wheel": {
+        "name": "roda",
+        "description": "Gire a roda da fortuna",
+        "options": {
+          "bet": {
+            "name": "aposta",
+            "description": "Sua aposta (ex.: 500, 1,5k, metade, tudo)"
+          }
+        }
+      },
+      "blackjack": {
+        "name": "blackjack",
+        "description": "Jogue uma mão de blackjack",
+        "options": {
+          "bet": {
+            "name": "aposta",
+            "description": "Sua aposta (ex.: 500, 1,5k, metade, tudo)"
+          }
+        }
+      },
+      "mines": {
+        "name": "minas",
+        "description": "Ache diamantes e evite as minas",
+        "options": {
+          "bet": {
+            "name": "aposta",
+            "description": "Sua aposta (ex.: 500, 1,5k, metade, tudo)"
+          },
+          "mines": {
+            "name": "minas",
+            "description": "Número de minas (1–20, padrão 3)"
+          }
+        }
+      },
+      "highlow": {
+        "name": "maior-ou-menor",
+        "description": "Adivinhe se é maior ou menor",
+        "options": {
+          "bet": {
+            "name": "aposta",
+            "description": "Sua aposta (ex.: 500, 1,5k, metade, tudo)"
+          }
+        }
+      },
+      "crash": {
+        "name": "crash",
+        "description": "Saque antes que o foguete exploda",
+        "options": {
+          "bet": {
+            "name": "aposta",
+            "description": "Sua aposta (ex.: 500, 1,5k, metade, tudo)"
+          },
+          "auto": {
+            "name": "auto",
+            "description": "Multiplicador de saque automático (ex.: 2)"
+          }
+        }
+      },
+      "race": {
+        "name": "corrida",
+        "description": "Abra uma corrida de cavalos neste canal"
+      },
+      "duel": {
+        "name": "duelo",
+        "description": "Desafie um jogador para um duelo",
+        "options": {
+          "user": {
+            "name": "oponente",
+            "description": "Seu oponente"
+          },
+          "bet": {
+            "name": "aposta",
+            "description": "Sua aposta (ex.: 500, 1,5k, metade, tudo)"
+          },
+          "game": {
+            "name": "jogo",
+            "description": "Jogo do duelo (padrão: cara ou coroa)",
+            "choices": {
+              "coinflip": "Cara ou coroa",
+              "dice": "Dados"
+            }
+          }
+        }
+      },
+      "limits": {
+        "name": "limites",
+        "description": "Limites de perda e pausas do cassino"
+      },
+      "stats": {
+        "name": "estatísticas",
+        "description": "Suas estatísticas no cassino"
+      }
+    }
+  },
+  "lottery": {
+    "name": "loteria",
+    "description": "Loteria semanal"
+  },
+  "scratch": {
+    "name": "raspadinha",
+    "description": "Raspadinhas",
+    "options": {
+      "card": {
+        "name": "cartela",
+        "description": "Tipo de cartela (padrão: bronze)",
+        "choices": {
+          "bronze": "Bronze",
+          "silver": "Prata",
+          "gold": "Ouro"
+        }
+      }
+    }
+  },
+  "fair": {
+    "name": "justo",
+    "description": "Seeds e verificação de jogo justo"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "stocks": {
+    "name": "börse",
+    "description": "Die Börse",
+    "sub": {
+      "market": {
+        "name": "markt",
+        "description": "Alle gelisteten Aktien"
+      },
+      "view": {
+        "name": "ansehen",
+        "description": "Chart und Details einer Aktie",
+        "options": {
+          "ticker": {
+            "name": "kürzel",
+            "description": "Börsenkürzel"
+          }
+        }
+      },
+      "buy": {
+        "name": "kaufen",
+        "description": "Aktien kaufen",
+        "options": {
+          "ticker": {
+            "name": "kürzel",
+            "description": "Börsenkürzel"
+          },
+          "shares": {
+            "name": "anzahl",
+            "description": "Anzahl der Aktien"
+          }
+        }
+      },
+      "sell": {
+        "name": "verkaufen",
+        "description": "Aktien verkaufen",
+        "options": {
+          "ticker": {
+            "name": "kürzel",
+            "description": "Börsenkürzel"
+          },
+          "shares": {
+            "name": "anzahl",
+            "description": "Anzahl der Aktien"
+          }
+        }
+      },
+      "portfolio": {
+        "name": "portfolio",
+        "description": "Deine Positionen sowie Gewinn und Verlust"
+      },
+      "order": {
+        "name": "order",
+        "description": "Eine Limit- oder Stop-Order platzieren",
+        "options": {
+          "ticker": {
+            "name": "kürzel",
+            "description": "Börsenkürzel"
+          },
+          "side": {
+            "name": "richtung",
+            "description": "Kaufen oder verkaufen",
+            "choices": {
+              "buy": "Kaufen",
+              "sell": "Verkaufen"
+            }
+          },
+          "type": {
+            "name": "typ",
+            "description": "Ordertyp",
+            "choices": {
+              "limit": "Limit",
+              "stop": "Stop"
+            }
+          },
+          "shares": {
+            "name": "anzahl",
+            "description": "Anzahl der Aktien"
+          },
+          "price": {
+            "name": "preis",
+            "description": "Auslösepreis"
+          }
+        }
+      },
+      "orders": {
+        "name": "orders",
+        "description": "Deine offenen Orders"
+      }
+    }
+  },
+  "gold": {
+    "name": "gold",
+    "description": "Gold kaufen und verkaufen — ein Schutz vor Inflation"
+  }
+}

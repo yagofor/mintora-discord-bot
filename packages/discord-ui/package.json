@@ -1,0 +1,27 @@
+{
+  "name": "@mintora/discord-ui",
+  "version": "1.0.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./src/*"
+  },
+  "dependencies": {
+    "@expo-google-fonts/inter": "0.4.2",
+    "@mintora/config": "workspace:*",
+    "@mintora/core": "workspace:*",
+    "@mintora/db": "workspace:*",
+    "@mintora/i18n": "workspace:*",
+    "@napi-rs/canvas": "1.1.0",
+    "discord.js": "14.28.1"
+  },
+  "devDependencies": {
+    "@iconify-json/fluent-emoji": "1.2.4"
+  },
+  "scripts": {
+    "emojis:generate": "node scripts/emojis/generate.js",
+    "emojis:sync": "node scripts/sync-emojis.js"
+  }
+}

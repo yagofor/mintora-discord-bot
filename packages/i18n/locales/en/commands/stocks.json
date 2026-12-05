@@ -1,0 +1,96 @@
+{
+  "stocks": {
+    "name": "stocks",
+    "description": "The stock exchange",
+    "sub": {
+      "market": {
+        "name": "market",
+        "description": "All listed stocks"
+      },
+      "view": {
+        "name": "view",
+        "description": "Chart and details of a stock",
+        "options": {
+          "ticker": {
+            "name": "ticker",
+            "description": "Ticker symbol"
+          }
+        }
+      },
+      "buy": {
+        "name": "buy",
+        "description": "Buy shares",
+        "options": {
+          "ticker": {
+            "name": "ticker",
+            "description": "Ticker symbol"
+          },
+          "shares": {
+            "name": "shares",
+            "description": "Number of shares"
+          }
+        }
+      },
+      "sell": {
+        "name": "sell",
+        "description": "Sell shares",
+        "options": {
+          "ticker": {
+            "name": "ticker",
+            "description": "Ticker symbol"
+          },
+          "shares": {
+            "name": "shares",
+            "description": "Number of shares"
+          }
+        }
+      },
+      "portfolio": {
+        "name": "portfolio",
+        "description": "Your positions and profit/loss"
+      },
+      "order": {
+        "name": "order",
+        "description": "Place a limit or stop order",
+        "options": {
+          "ticker": {
+            "name": "ticker",
+            "description": "Ticker symbol"
+          },
+          "side": {
+            "name": "side",
+            "description": "Buy or sell",
+            "choices": {
+              "buy": "Buy",
+              "sell": "Sell"
+            }
+          },
+          "type": {
+            "name": "type",
+            "description": "Order type",
+            "choices": {
+              "limit": "Limit",
+              "stop": "Stop"
+            }
+          },
+          "shares": {
+            "name": "shares",
+            "description": "Number of shares"
+          },
+          "price": {
+            "name": "price",
+            "description": "Trigger price"
+          }
+        }
+      },
+      "orders": {
+        "name": "orders",
+        "description": "Your open orders"
+      }
+    }
+  },
+  "gold": {
+    "name": "gold",
+    "description": "Buy and sell gold — a hedge against inflation"
+  }
+}

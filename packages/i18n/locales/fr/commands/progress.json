@@ -1,0 +1,66 @@
+{
+  "level": {
+    "name": "niveau",
+    "description": "Ton niveau mondial et la feuille de route des récompenses",
+    "options": {
+      "user": {
+        "name": "joueur",
+        "description": "Afficher un autre joueur"
+      }
+    }
+  },
+  "quests": {
+    "name": "quêtes",
+    "description": "Quêtes quotidiennes et hebdomadaires"
+  },
+  "achievements": {
+    "name": "succès",
+    "description": "Succès et badges",
+    "options": {
+      "category": {
+        "name": "catégorie",
+        "description": "Catégorie à ouvrir",
+        "choices": {
+          "career": "Carrière",
+          "finance": "Finance",
+          "casino": "Casino",
+          "crime": "Crime",
+          "progress": "Progression"
+        }
+      }
+    }
+  },
+  "season": {
+    "name": "saison",
+    "description": "Passe de saison"
+  },
+  "leaderboard": {
+    "name": "classement",
+    "description": "Classements du serveur et mondiaux",
+    "options": {
+      "board": {
+        "name": "tableau",
+        "description": "Quel classement",
+        "choices": {
+          "networth": "Patrimoine",
+          "wallet": "Portefeuille",
+          "level": "Niveau",
+          "weekly": "Gagné cette semaine",
+          "streak": "Série quotidienne",
+          "season": "XP de saison",
+          "achievements": "Succès",
+          "casino": "Profit au casino",
+          "portfolio": "Portefeuille d'actions"
+        }
+      },
+      "scope": {
+        "name": "portée",
+        "description": "Ce serveur ou tout le monde",
+        "choices": {
+          "server": "Serveur",
+          "global": "Mondial"
+        }
+      }
+    }
+  }
+}

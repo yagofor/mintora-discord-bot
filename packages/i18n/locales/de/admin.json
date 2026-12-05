@@ -1,0 +1,76 @@
+{
+  "ban": {
+    "done_title": "Nutzer gesperrt",
+    "done": "{{user}} wurde gesperrt (Fall **#{{id}}**, endet {{until}}).\nDM zugestellt: {{dm}}",
+    "dm_failed": "die Person hat DMs geschlossen — sie sieht den Grund, sobald sie einen Befehl nutzt"
+  },
+  "unban": {
+    "done_title": "Sperre aufgehoben",
+    "done": "{{user}} kann den Bot wieder nutzen und wurde per DM benachrichtigt."
+  },
+  "freeze": {
+    "title": "Vermögen",
+    "frozen": "Das Vermögen von {{user}} ist jetzt eingefroren.",
+    "unfrozen": "Das Vermögen von {{user}} ist nicht mehr eingefroren."
+  },
+  "info": {
+    "joined": "beigetreten",
+    "wallet": "Geldbörse",
+    "bank": "Bank",
+    "networth": "Nettovermögen",
+    "last_active": "Zuletzt aktiv",
+    "account_age": "Kontoalter",
+    "staff": "Team",
+    "ban": "Aktive Sperre",
+    "history": "Sperrverlauf",
+    "frozen": "Eingefroren"
+  },
+  "mint": {
+    "confirm_title": "{{amount}} drucken?",
+    "confirm_subtitle": "+{{pct}} der Geldmenge",
+    "warning": "⚠️ Geld drucken ist nie kostenlos. Das sind die erwarteten Kosten für alle Spieler:",
+    "supply": "Geldmenge danach",
+    "cpi": "Preisindex (jetzt → sofort → langfristig)",
+    "inflation": "Erwartete Inflation",
+    "savings": "Kaufkraft der Ersparnisse",
+    "confidence": "Vertrauen in die Währung",
+    "rate": "Leitzins",
+    "day": "Tag",
+    "gold": "Goldpreis",
+    "button": "Geld drucken",
+    "done_title": "Geld gedruckt",
+    "done": "{{amount}} wurden der Staatskasse hinzugefügt. Die Preise sind auf **{{cpi}}** gesprungen, erwartet wird eine Inflation von etwa **{{inflation}}**. Die Nachricht wurde veröffentlicht."
+  },
+  "burn": {
+    "confirm_title": "{{amount}} vernichten?",
+    "confirm_body": "Vernichtetes Geld verschwindet für immer. Weniger Münzen im Umlauf senken langsam die Preise und stärken das Vertrauen.",
+    "button": "Vernichten",
+    "done_title": "Geld vernichtet",
+    "done": "{{amount}} wurden dauerhaft aus der Geldmenge entfernt."
+  },
+  "status": {
+    "title": "Status der Zentralbank",
+    "ledger": "Hauptbuch",
+    "balanced": "✅ ausgeglichen",
+    "unbalanced": "🚨 Abweichung {{diff}}",
+    "supply": "Gesamte Geldmenge",
+    "cpi": "VPI",
+    "rate": "Leitzins",
+    "confidence": "Vertrauen",
+    "phase": "Phase"
+  },
+  "guild": {
+    "title": "Server-Sperrliste",
+    "blacklisted": "Server `{{id}}` wurde gesperrt und der Bot hat ihn verlassen.",
+    "unblacklisted": "Server `{{id}}` wurde von der Sperrliste entfernt."
+  },
+  "maintenance": {
+    "on": "Wartungsmodus ist **an**. Nur das Team kann den Bot nutzen.",
+    "off": "Wartungsmodus ist **aus**."
+  },
+  "staff": {
+    "title": "Team",
+    "set": "{{user}} ist jetzt **{{role}}**.",
+    "removed": "{{user}} gehört nicht mehr zum Team."
+  }
+}

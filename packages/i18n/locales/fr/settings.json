@@ -1,0 +1,33 @@
+{
+  "title": "Paramètres",
+  "subtitle": "Ces paramètres te suivent sur tous les serveurs",
+  "language": "Langue",
+  "language_placeholder": "Choisis ta langue…",
+  "auto": "Automatique (langue de Discord)",
+  "dm_transfers": "MP de virements",
+  "reminders": "Rappels",
+  "hide_leaderboard": "Me cacher des classements",
+  "passive": "Mode passif",
+  "passive_hint": "Le mode passif te protège des vols, mais tu ne peux pas voler les autres. Changer de mode a un délai de 24 h.",
+  "passive_locked": "tu pourras changer à nouveau {{when}}",
+  "server": {
+    "title": "Paramètres du serveur",
+    "language": "Langue par défaut",
+    "language_auto": "La langue de chaque membre",
+    "modules": "Fonctions désactivées",
+    "modules_placeholder": "Désactiver des fonctions sur ce serveur…",
+    "all_enabled": "Tout est activé",
+    "announcements": "Salon d'annonces",
+    "announcements_placeholder": "Salon pour les annonces de Mintora…",
+    "leaderboard": "Classement du serveur",
+    "hint": "L'économie est mondiale : ces options changent seulement le comportement de Mintora sur ce serveur."
+  },
+  "modules": {
+    "casino": "Casino",
+    "crime": "Crime et vols",
+    "stocks": "Bourse",
+    "market": "Marché",
+    "leaderboard": "Classements",
+    "pvp": "Duels JcJ"
+  }
+}

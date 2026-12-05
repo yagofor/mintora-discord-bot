@@ -1,0 +1,249 @@
+{
+  "title": "{{bot}} News",
+  "subtitle": "What moves the economy right now",
+  "empty": "It's a quiet day in the economy.",
+  "mint": "Central bank printed {{amount}} (+{{pct}}% supply) — economists expect ~{{inflation}}% inflation",
+  "burn": "Central bank destroyed {{amount}} ({{pct}}% of supply) — prices may ease",
+  "expansion": "Population boom: the central bank expanded the money supply by {{amount}} without inflation",
+  "phase": {
+    "boom": "☀️ Economic boom! Wages and markets are surging",
+    "expansion": "🌤️ The economy is expanding",
+    "stable": "☁️ The economy has stabilized",
+    "recession": "🌧️ Recession warning: activity is falling",
+    "crisis": "⛈️ Economic crisis! The treasury is under heavy pressure"
+  },
+  "stock": {
+    "surge": "{{name}} shares soar {{pct}}%",
+    "crash": "{{name}} shares plunge {{pct}}%",
+    "halt": "Trading in {{name}} halted after a {{pct}}% move (circuit breaker)"
+  },
+  "sector": {
+    "good": {
+      "mining": "New ore veins discovered — mining output expected to rise",
+      "farming": "Perfect weather promises a record harvest",
+      "fishing": "Fish schools return to the coast",
+      "forestry": "Construction boom lifts timber demand",
+      "food": "Restaurants report record bookings",
+      "tech": "Breakthrough chip announced by the tech sector",
+      "energy": "Energy prices climb on strong demand",
+      "realestate": "Housing demand hits a new high",
+      "entertainment": "Tourists flood the casinos",
+      "logistics": "Shipping volumes break records",
+      "finance": "Banks report strong lending growth",
+      "gaming": "Blockbuster game release breaks sales records"
+    },
+    "bad": {
+      "mining": "Mine collapse halts production",
+      "farming": "Drought threatens this season's crops",
+      "fishing": "Storms keep fishing fleets in port",
+      "forestry": "Wildfires destroy timber reserves",
+      "food": "Food safety scandal hits restaurants",
+      "tech": "Major data breach shakes the tech sector",
+      "energy": "Power plant outage disrupts supply",
+      "realestate": "Housing bubble fears grow",
+      "entertainment": "New gambling regulations announced",
+      "logistics": "Port strike delays shipments",
+      "finance": "Bad loans pile up at banks",
+      "gaming": "Highly anticipated game delayed indefinitely"
+    }
+  },
+  "ipo": "IPO: {{name}} opens subscriptions at {{price}} per share",
+  "dividend": "{{name}} paid {{amount}} in dividends to shareholders",
+  "gold_rush": "Gold rush! Miners find more gold for a limited time",
+  "lottery": "Lucky winner takes the {{amount}} lottery jackpot",
+  "contract_done": "City contract fulfilled — a server-wide bonus is active",
+  "jackpot": "Slot jackpot of {{amount}} hit!",
+  "record_gdp": "Record economic output recorded today",
+  "season": "Season {{season}} is over — congratulations to the champion!",
+  "footer": "Mintora Economic Desk",
+  "no_reason": "no reason given",
+  "a_player": "a player",
+  "read": "Read article",
+  "read_placeholder": "Open an article…",
+  "back": "All news",
+  "sections": {
+    "figures": "Key figures",
+    "impact": "Market impact",
+    "tip": "What it means for you"
+  },
+  "importance": {
+    "1": "Brief",
+    "2": "Notable",
+    "3": "Front page"
+  },
+  "categories": {
+    "monetary": "Central bank",
+    "economy": "Economy",
+    "markets": "Markets",
+    "casino": "Casino",
+    "city": "City",
+    "community": "Community",
+    "general": "News"
+  },
+  "figures": {
+    "supply": "Money supply",
+    "reference": "Reference supply",
+    "cpi": "Price index",
+    "confidence": "Confidence",
+    "rate": "Policy rate / day",
+    "reserve": "Treasury reserve",
+    "inflation": "Inflation (7d)",
+    "income": "Income multiplier",
+    "price": "Price",
+    "halt": "Trading halt",
+    "company": "Company",
+    "sector": "Sector",
+    "per_share": "Per share",
+    "holders": "Shareholders",
+    "yield": "Yearly yield",
+    "offered": "Shares offered",
+    "ends": "Subscriptions close",
+    "game": "Game",
+    "prize": "Prize",
+    "bet": "Stake",
+    "pot": "Pot",
+    "tickets": "Tickets sold",
+    "winner_tickets": "Winner's tickets",
+    "item": "Contract",
+    "participants": "Contributors",
+    "bonus": "City bonus",
+    "season": "Season"
+  },
+  "effects": {
+    "double_xp": "Double XP",
+    "work_bonus": "Work bonus",
+    "happy_hour": "Casino happy hour",
+    "gold_rush": "Gold rush",
+    "market_boom": "Market boom",
+    "lucky_hour": "Lucky hour"
+  },
+  "articles": {
+    "mint": {
+      "lead": "The central bank printed **{{amount}}** — {{pct}}% of all money in existence. Reason given: “{{reason}}”.",
+      "body": "Prices react first: the price index jumped from {{cpiBefore}} to {{cpiAfter}} and economists expect it to settle near {{cpiLongRun}} (about {{inflation}}% inflation). Confidence in the currency slipped from {{confidenceBefore}} to {{confidenceAfter}}, so the central bank raises its policy rate from {{rateBefore}} to {{rateAfter}} a day.",
+      "impact": "Stocks lose up to {{shock}} of their sentiment as investors rotate into gold (expected move {{gold}}).",
+      "tip": "Money in your wallet buys less from today. Gold, shares and property tend to hold their value better than cash after a print."
+    },
+    "burn": {
+      "lead": "The central bank destroyed **{{amount}}** from the treasury — {{pct}}% of the money supply.",
+      "body": "Less money chasing the same goods eases price pressure. Confidence in the currency rose from {{confidenceBefore}} to {{confidenceAfter}}; the money supply now stands at {{supplyAfter}}.",
+      "impact": "Cash gains purchasing power over time; borrowers feel the pinch as money gets scarcer.",
+      "tip": "A good moment to save: deposits keep more of their real value when the supply shrinks."
+    },
+    "expansion": {
+      "lead": "More players, more economy: the central bank expanded the money supply by **{{amount}}** ({{pct}}%).",
+      "body": "Because the number of active players grew, the reference supply rose to {{referenceSupply}}. The new money keeps rewards flowing without pushing prices up — the price index stays at {{cpi}}.",
+      "tip": "Nothing to worry about: this expansion follows population growth and is not inflationary."
+    },
+    "phase_boom": {
+      "lead": "The economy has entered a **boom**. Activity is strong and confidence stands at {{confidence}}.",
+      "body": "Prices sit at {{cpi}} with {{inflation}} inflation over the last week and {{active}} active players in the past 24 hours. Wages and business income now run at ×{{multiplier}}.",
+      "impact": "Markets usually rally in booms; watch for overheating — the policy rate is {{rate}} a day.",
+      "tip": "Work shifts and businesses pay more right now. Lock in profits before the cycle turns."
+    },
+    "phase_expansion": {
+      "lead": "The economy is **expanding**: demand picks up and the treasury is healthy ({{reserve}} of the supply in reserve).",
+      "body": "The price index is {{cpi}} ({{inflation}} over 7 days) and confidence is {{confidence}}. Income now runs at ×{{multiplier}}.",
+      "impact": "A friendly climate for stocks and new businesses.",
+      "tip": "A good time to invest in a business or upgrade your tools."
+    },
+    "phase_stable": {
+      "lead": "The economy has **stabilized**: prices and confidence are in balance.",
+      "body": "The price index is {{cpi}} with {{inflation}} weekly inflation; confidence stands at {{confidence}} and the policy rate at {{rate}} a day.",
+      "impact": "Calm markets — moves now come from company news rather than the business cycle.",
+      "tip": "Steady conditions reward steady plans: deposits and diversified portfolios."
+    },
+    "phase_recession": {
+      "lead": "**Recession warning:** activity is falling and confidence dropped to {{confidence}}.",
+      "body": "The price index is {{cpi}} ({{inflation}} over 7 days) and {{active}} players were active in the last 24 hours. Income now runs at ×{{multiplier}}.",
+      "impact": "Stocks are under pressure; gold and money in the bank tend to do better.",
+      "tip": "Keep a cash buffer and avoid risky loans until the economy recovers."
+    },
+    "phase_crisis": {
+      "lead": "**Economic crisis:** the treasury is under heavy pressure with only {{reserve}} of the supply in reserve.",
+      "body": "Confidence collapsed to {{confidence}} and the price index stands at {{cpi}}. Rewards paid by the treasury shrink (×{{multiplier}}) and staff may approve a stimulus.",
+      "impact": "Expect volatile markets and higher interest ({{rate}} a day).",
+      "tip": "Protect your savings: gold, a bank deposit and insurance help you ride out a crisis."
+    },
+    "halt": {
+      "lead": "Trading in **{{name}}** (`{{ticker}}`) was halted after the price moved {{move}} within an hour.",
+      "body": "The circuit breaker stopped all orders for {{haltMinutes}} minutes after the price went from {{from}} to {{to}}. Open limit orders stay in the book.",
+      "impact": "Halts calm panic, but the move often continues — or reverses — once trading resumes.",
+      "tip": "Use limit orders instead of chasing the price when trading reopens."
+    },
+    "sector_good": {
+      "lead": "Good news for the {{sector}} sector — **{{name}}** leads the move.",
+      "body": "Investors price in better results: sentiment for {{name}} (`{{ticker}}`) improves by about {{impact}}. The share trades around {{price}}.",
+      "impact": "Other {{sector}} companies often follow.",
+      "tip": "Players producing {{sector}} goods may see stronger demand on the city market too."
+    },
+    "sector_bad": {
+      "lead": "Trouble in the {{sector}} sector weighs on **{{name}}**.",
+      "body": "Sentiment for {{name}} (`{{ticker}}`) drops by about {{impact}}; the share trades around {{price}}.",
+      "impact": "Expect pressure on related companies for a while.",
+      "tip": "Bargain hunters wait for the dust to settle; stop orders protect open positions."
+    },
+    "dividend": {
+      "lead": "**{{name}}** paid {{amount}} in dividends to {{holders}} shareholders.",
+      "body": "The payout is {{perShare}} per share — a yearly yield of about {{yield}} at a price near {{price}}.",
+      "tip": "Dividends arrive in your wallet every week as long as you hold the shares."
+    },
+    "ipo": {
+      "lead": "**{{name}}** is going public: shares are offered at {{price}}.",
+      "body": "{{shares}} shares of the {{sector}} company are available. Subscriptions close {{ends}}; shares are allocated pro rata when the offer closes.",
+      "impact": "New listings can move fast on their first trading day.",
+      "tip": "Subscribe with /stocks before the offer closes — anything not allocated is refunded."
+    },
+    "jackpot": {
+      "lead": "A player hit the progressive jackpot of **{{amount}}** at {{game}}!",
+      "body": "The winning spin cost just {{bet}}. The jackpot restarts and grows again with every slot spin.",
+      "tip": "Every slot spin feeds the next jackpot — and every round is provably fair."
+    },
+    "lottery": {
+      "lead": "The weekly lottery paid out **{{amount}}** to {{user}}.",
+      "body": "{{tickets}} tickets were sold in round #{{round}}; the winner held {{winnerTickets}} of them. A new round has already started.",
+      "tip": "More tickets mean better odds — but only spend what you can afford to lose."
+    },
+    "contract": {
+      "lead": "The city completed its contract for **{{item}}** with {{participants}} contributors.",
+      "body": "As a thank-you, everyone enjoys {{buff}} ×{{multiplier}} for the next 24 hours. Contributors were paid according to their share.",
+      "tip": "New contracts open every six hours — check /contracts."
+    },
+    "season": {
+      "lead": "Season {{season}} is over — {{user}} takes the crown!",
+      "body": "The top players of the season received their prizes, and the next season has started with a fresh pass.",
+      "tip": "Season XP comes from almost everything you do. Start climbing early!"
+    }
+  },
+  "quotes": {
+    "negative": {
+      "q1": "Every coin printed today is a tax on tomorrow's savings.",
+      "q2": "Markets forgive a lot, but never uncertainty.",
+      "q3": "When confidence slips, prices are the first to notice.",
+      "q4": "Short-term pain — the long-term fundamentals still matter most.",
+      "q5": "This is where patient investors separate from nervous ones."
+    },
+    "positive": {
+      "q1": "Healthy fundamentals finally show up in the numbers.",
+      "q2": "Confidence is the cheapest stimulus there is.",
+      "q3": "Momentum like this tends to attract even more buyers.",
+      "q4": "A good week for anyone who planned ahead.",
+      "q5": "Strong demand is the best signal an economy can send."
+    },
+    "neutral": {
+      "q1": "No reason to panic — and no reason to celebrate yet.",
+      "q2": "Watch the data for a few days before acting.",
+      "q3": "Balanced markets reward discipline over speed.",
+      "q4": "Stability is underrated until it's gone.",
+      "q5": "The next move depends on what players do, not on headlines."
+    }
+  },
+  "analysts": {
+    "a1": "Mira Kovač · Mintora Research",
+    "a2": "Tomás Ruiz · Harborline Capital",
+    "a3": "Aylin Demirci · Bosphorus Analytics",
+    "a4": "Jonah Brecht · Northgate Markets",
+    "a5": "Sana Okafor · Treasury Watch",
+    "a6": "Leo Marchetti · Copperfield Economics"
+  }
+}

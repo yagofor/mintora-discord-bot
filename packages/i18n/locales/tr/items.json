@@ -1,0 +1,514 @@
+{
+  "stone": {
+    "name": "Taş",
+    "desc": "Sıradan kaya. Cam yapımında kullanılır."
+  },
+  "coal": {
+    "name": "Kömür",
+    "desc": "Cevher eritmek için yakıt."
+  },
+  "copper_ore": {
+    "name": "Bakır Cevheri",
+    "desc": "Bakır tele dönüşür."
+  },
+  "iron_ore": {
+    "name": "Demir Cevheri",
+    "desc": "Demir külçeye erit."
+  },
+  "silver_ore": {
+    "name": "Gümüş Cevheri",
+    "desc": "Parlak ve değerli bir cevher."
+  },
+  "gold_ore": {
+    "name": "Altın Cevheri",
+    "desc": "Altın külçeye dönüşür — dünyada sınırlı miktarda var."
+  },
+  "raw_gem": {
+    "name": "Ham Mücevher",
+    "desc": "Değerini ortaya çıkarmak için kes."
+  },
+  "ancient_relic": {
+    "name": "Antik Kalıntı",
+    "desc": "Derinlerden paha biçilmez bir buluntu."
+  },
+  "wheat": {
+    "name": "Buğday",
+    "desc": "Öğütülüp un olur."
+  },
+  "potato": {
+    "name": "Patates",
+    "desc": "Kızartma için harika."
+  },
+  "carrot": {
+    "name": "Havuç",
+    "desc": "Çıtır ve sağlıklı."
+  },
+  "corn": {
+    "name": "Mısır",
+    "desc": "Tatlı altın taneler."
+  },
+  "tomato": {
+    "name": "Domates",
+    "desc": "Pizza ve salata için şart."
+  },
+  "strawberry": {
+    "name": "Çilek",
+    "desc": "Pastalar için tatlı meyveler."
+  },
+  "coffee_bean": {
+    "name": "Kahve Çekirdeği",
+    "desc": "En iyi kahve için kavur."
+  },
+  "golden_apple": {
+    "name": "Altın Elma",
+    "desc": "Efsanevi bir hasat."
+  },
+  "junk": {
+    "name": "Eski Bot",
+    "desc": "Biri bunu kaybetmiş. Neredeyse değersiz."
+  },
+  "sardine": {
+    "name": "Sardalya",
+    "desc": "Küçük ama lezzetli."
+  },
+  "trout": {
+    "name": "Alabalık",
+    "desc": "Nehirlerin gözdesi."
+  },
+  "salmon": {
+    "name": "Somon",
+    "desc": "Suşi için mükemmel."
+  },
+  "tuna": {
+    "name": "Ton Balığı",
+    "desc": "Güçlü bir derin deniz balığı."
+  },
+  "octopus": {
+    "name": "Ahtapot",
+    "desc": "Sekiz kol, yüksek fiyat."
+  },
+  "pearl": {
+    "name": "İnci",
+    "desc": "Nadir bir istiridyenin içinden çıktı."
+  },
+  "golden_fish": {
+    "name": "Altın Balık",
+    "desc": "Efsaneye göre dilek gerçekleştirir."
+  },
+  "log": {
+    "name": "Kütük",
+    "desc": "Temel odun."
+  },
+  "pine_log": {
+    "name": "Çam Kütüğü",
+    "desc": "Hafif ve kokulu."
+  },
+  "oak_log": {
+    "name": "Meşe Kütüğü",
+    "desc": "Sağlam sert ağaç."
+  },
+  "birch_log": {
+    "name": "Huş Kütüğü",
+    "desc": "Açık renkli ve zarif."
+  },
+  "resin": {
+    "name": "Reçine",
+    "desc": "Yapışkan ağaç özü."
+  },
+  "ebony_log": {
+    "name": "Abanoz Kütüğü",
+    "desc": "Nadir siyah ağaç."
+  },
+  "ancient_wood": {
+    "name": "Kadim Odun",
+    "desc": "Bin yıllık bir ağaçtan."
+  },
+  "plank": {
+    "name": "Kereste",
+    "desc": "İnşaat için işlenmiş odun."
+  },
+  "glass": {
+    "name": "Cam",
+    "desc": "Erimiş taş, kristal berraklığında."
+  },
+  "iron_ingot": {
+    "name": "Demir Külçe",
+    "desc": "Eritilmiş demir."
+  },
+  "steel": {
+    "name": "Çelik",
+    "desc": "Demir ve kömürün birleşimi — sanayi bayılır."
+  },
+  "copper_wire": {
+    "name": "Bakır Tel",
+    "desc": "Elektronik için gerekli."
+  },
+  "silver_ingot": {
+    "name": "Gümüş Külçe",
+    "desc": "Saf gümüş."
+  },
+  "gold_bar": {
+    "name": "Altın Külçe",
+    "desc": "Takas edilebilir gram altına dönüştürülebilir."
+  },
+  "cut_gem": {
+    "name": "İşlenmiş Mücevher",
+    "desc": "Parlak, cilalı bir taş."
+  },
+  "flour": {
+    "name": "Un",
+    "desc": "Ekmek, pizza ve pasta için."
+  },
+  "roasted_coffee": {
+    "name": "Kavrulmuş Kahve",
+    "desc": "Kafeler iyi para öder."
+  },
+  "circuit": {
+    "name": "Devre Kartı",
+    "desc": "Yüksek teknolojili parça."
+  },
+  "furniture": {
+    "name": "Mobilya",
+    "desc": "El yapımı ve değerli."
+  },
+  "jewelry": {
+    "name": "Mücevherat",
+    "desc": "Mücevher ve gümüşten bir şaheser."
+  },
+  "apple": {
+    "name": "Elma",
+    "desc": "Hızlı bir atıştırmalık. +8 enerji."
+  },
+  "bread": {
+    "name": "Ekmek",
+    "desc": "Fırından taze. +14 enerji."
+  },
+  "fries": {
+    "name": "Patates Kızartması",
+    "desc": "Çıtır çıtır. +16 enerji."
+  },
+  "salad": {
+    "name": "Salata",
+    "desc": "Sağlıklı ve taze. +22 enerji."
+  },
+  "coffee_cup": {
+    "name": "Kahve",
+    "desc": "+18 enerji ve küçük bir XP artışı."
+  },
+  "fish_sandwich": {
+    "name": "Balık Ekmek",
+    "desc": "+32 enerji."
+  },
+  "pizza": {
+    "name": "Pizza",
+    "desc": "+40 enerji."
+  },
+  "sushi": {
+    "name": "Suşi",
+    "desc": "+55 enerji."
+  },
+  "strawberry_cake": {
+    "name": "Çilekli Pasta",
+    "desc": "+50 enerji."
+  },
+  "energy_drink": {
+    "name": "Enerji İçeceği",
+    "desc": "+60 enerji, maksimumunu aşabilir."
+  },
+  "golden_feast": {
+    "name": "Altın Ziyafet",
+    "desc": "+100 enerji, maksimumunu aşabilir."
+  },
+  "certificate_trading": {
+    "name": "Ticaret Sertifikası",
+    "desc": "Tüccar mesleğini açar."
+  },
+  "diploma_cs": {
+    "name": "Bilgisayar Mühendisliği Diploması",
+    "desc": "Yazılımcı mesleğini açar."
+  },
+  "diploma_law": {
+    "name": "Hukuk Diploması",
+    "desc": "Avukatlık mesleğini açar."
+  },
+  "diploma_medicine": {
+    "name": "Tıp Diploması",
+    "desc": "Doktorluk mesleğini açar."
+  },
+  "xp_boost": {
+    "name": "XP Güçlendirici",
+    "desc": "1 saat boyunca çift XP."
+  },
+  "work_boost": {
+    "name": "İş Güçlendirici",
+    "desc": "1 saat boyunca +%50 maaş."
+  },
+  "luck_potion": {
+    "name": "Şans İksiri",
+    "desc": "30 dakika boyunca daha iyi nadir buluntular ve suç şansı."
+  },
+  "energy_potion": {
+    "name": "Enerji İksiri",
+    "desc": "+50 enerji, maksimumunu aşabilir."
+  },
+  "streak_freeze": {
+    "name": "Seri Dondurucu",
+    "desc": "Kaçırılan bir gün için günlük serini korur."
+  },
+  "lawyer_card": {
+    "name": "Avukat Kartı",
+    "desc": "Hapisten anında çık."
+  },
+  "padlock": {
+    "name": "Asma Kilit",
+    "desc": "Bir soygun girişimini engeller."
+  },
+  "bodyguard": {
+    "name": "Koruma",
+    "desc": "24 saat boyunca kimse seni soyamaz."
+  },
+  "bank_card_silver": {
+    "name": "Gümüş Banka Kartı",
+    "desc": "Daha fazla banka kapasitesi."
+  },
+  "bank_card_gold": {
+    "name": "Altın Banka Kartı",
+    "desc": "Çok daha fazla banka kapasitesi."
+  },
+  "bank_card_platinum": {
+    "name": "Platin Banka Kartı",
+    "desc": "Devasa banka kapasitesi."
+  },
+  "bank_card_black": {
+    "name": "Siyah Kart",
+    "desc": "Ultra zenginler için."
+  },
+  "energy_core": {
+    "name": "Enerji Çekirdeği",
+    "desc": "Kalıcı +20 maksimum enerji (en fazla 5)."
+  },
+  "quest_slot": {
+    "name": "Görev Yuvası",
+    "desc": "Kalıcı +1 günlük görev (en fazla 2)."
+  },
+  "business_license": {
+    "name": "İşletme Ruhsatı",
+    "desc": "+1 işletme yuvası (en fazla 3)."
+  },
+  "auto_manager": {
+    "name": "Otomatik Müdür",
+    "desc": "7 gün boyunca işletmelerini otomatik toplar."
+  },
+  "bg_midnight": {
+    "name": "Gece Yarısı Arka Planı",
+    "desc": "Profil arka planı."
+  },
+  "bg_ocean": {
+    "name": "Okyanus Arka Planı",
+    "desc": "Profil arka planı."
+  },
+  "bg_forest": {
+    "name": "Orman Arka Planı",
+    "desc": "Profil arka planı."
+  },
+  "bg_sunset": {
+    "name": "Gün Batımı Arka Planı",
+    "desc": "Profil arka planı."
+  },
+  "bg_sakura": {
+    "name": "Sakura Arka Planı",
+    "desc": "Profil arka planı."
+  },
+  "bg_neon": {
+    "name": "Neon Arka Planı",
+    "desc": "Profil arka planı."
+  },
+  "bg_gold": {
+    "name": "Altın Arka Planı",
+    "desc": "Profil arka planı."
+  },
+  "bg_galaxy": {
+    "name": "Galaksi Arka Planı",
+    "desc": "Profil arka planı."
+  },
+  "title_hustler": {
+    "name": "Unvan: Girişken",
+    "desc": "Profil unvanı."
+  },
+  "title_investor": {
+    "name": "Unvan: Yatırımcı",
+    "desc": "Profil unvanı."
+  },
+  "title_gambler": {
+    "name": "Unvan: Büyük Oyuncu",
+    "desc": "Profil unvanı."
+  },
+  "title_tycoon": {
+    "name": "Unvan: Patron",
+    "desc": "Profil unvanı."
+  },
+  "title_mogul": {
+    "name": "Unvan: Kodaman",
+    "desc": "Profil unvanı."
+  },
+  "bicycle": {
+    "name": "Bisiklet",
+    "desc": "+%10 kurye maaşı. Zamanla değer kaybeder."
+  },
+  "scooter": {
+    "name": "Scooter",
+    "desc": "+%20 kurye maaşı. Zamanla değer kaybeder."
+  },
+  "sedan": {
+    "name": "Sedan",
+    "desc": "Daha hızlı teslimat ve ticaret. Zamanla değer kaybeder."
+  },
+  "sports_car": {
+    "name": "Spor Araba",
+    "desc": "İşleri hızlandıran bir statü sembolü."
+  },
+  "supercar": {
+    "name": "Süper Araba",
+    "desc": "Hava atmanın en hızlı yolu."
+  },
+  "yacht": {
+    "name": "Yat",
+    "desc": "Balıkçılar daha çok kazanır. Saf lüks."
+  },
+  "crate_common": {
+    "name": "Sıradan Kasa",
+    "desc": "Rastgele hediyeler."
+  },
+  "crate_rare": {
+    "name": "Nadir Kasa",
+    "desc": "Daha iyi rastgele ödüller."
+  },
+  "crate_epic": {
+    "name": "Epik Kasa",
+    "desc": "İçinde harika ödüller."
+  },
+  "crate_legendary": {
+    "name": "Efsanevi Kasa",
+    "desc": "En iyi ödüller."
+  },
+  "crate_seasonal": {
+    "name": "Sezon Kasası",
+    "desc": "Sezona özel ödüller."
+  },
+  "egg_common": {
+    "name": "Evcil Yumurtası",
+    "desc": "Sıradan bir evcil hayvan çıkar."
+  },
+  "egg_rare": {
+    "name": "Nadir Evcil Yumurtası",
+    "desc": "Nadir bir evcil hayvan çıkar."
+  },
+  "egg_legendary": {
+    "name": "Ejderha Yumurtası",
+    "desc": "İçinde efsanevi bir şey var."
+  },
+  "pet_food": {
+    "name": "Evcil Maması",
+    "desc": "Evcil hayvanını besler."
+  },
+  "pet_treat": {
+    "name": "Evcil Ödülü",
+    "desc": "Evcil hayvanını mutlu eder ve XP verir."
+  },
+  "trophy_genesis": {
+    "name": "Genesis Kupası",
+    "desc": "Sadece 500 adet var olacak."
+  },
+  "crown_founder": {
+    "name": "Kurucu Tacı",
+    "desc": "Sadece 100 adet var olacak."
+  },
+  "statue_mint": {
+    "name": "Darphane Heykeli",
+    "desc": "Sadece 1.000 adet var olacak."
+  },
+  "season_relic": {
+    "name": "Sezon Hatırası",
+    "desc": "Bir sezonu fethettiğinin kanıtı."
+  },
+  "pickaxe_t1": {
+    "name": "Tahta Kazma",
+    "desc": "Madencilik için gerekli. Kademe 1."
+  },
+  "pickaxe_t2": {
+    "name": "Taş Kazma",
+    "desc": "Madencilik için gerekli. Kademe 2."
+  },
+  "pickaxe_t3": {
+    "name": "Demir Kazma",
+    "desc": "Madencilik için gerekli. Kademe 3."
+  },
+  "pickaxe_t4": {
+    "name": "Elmas Kazma",
+    "desc": "Madencilik için gerekli. Kademe 4."
+  },
+  "pickaxe_t5": {
+    "name": "Efsanevi Kazma",
+    "desc": "Madencilik için gerekli. Kademe 5."
+  },
+  "rod_t1": {
+    "name": "Tahta Olta",
+    "desc": "Balıkçılık için gerekli. Kademe 1."
+  },
+  "rod_t2": {
+    "name": "Taş Olta",
+    "desc": "Balıkçılık için gerekli. Kademe 2."
+  },
+  "rod_t3": {
+    "name": "Demir Olta",
+    "desc": "Balıkçılık için gerekli. Kademe 3."
+  },
+  "rod_t4": {
+    "name": "Elmas Olta",
+    "desc": "Balıkçılık için gerekli. Kademe 4."
+  },
+  "rod_t5": {
+    "name": "Efsanevi Olta",
+    "desc": "Balıkçılık için gerekli. Kademe 5."
+  },
+  "axe_t1": {
+    "name": "Tahta Balta",
+    "desc": "Odunculuk için gerekli. Kademe 1."
+  },
+  "axe_t2": {
+    "name": "Taş Balta",
+    "desc": "Odunculuk için gerekli. Kademe 2."
+  },
+  "axe_t3": {
+    "name": "Demir Balta",
+    "desc": "Odunculuk için gerekli. Kademe 3."
+  },
+  "axe_t4": {
+    "name": "Elmas Balta",
+    "desc": "Odunculuk için gerekli. Kademe 4."
+  },
+  "axe_t5": {
+    "name": "Efsanevi Balta",
+    "desc": "Odunculuk için gerekli. Kademe 5."
+  },
+  "hoe_t1": {
+    "name": "Tahta Çapa",
+    "desc": "Çiftçilik için gerekli. Kademe 1."
+  },
+  "hoe_t2": {
+    "name": "Taş Çapa",
+    "desc": "Çiftçilik için gerekli. Kademe 2."
+  },
+  "hoe_t3": {
+    "name": "Demir Çapa",
+    "desc": "Çiftçilik için gerekli. Kademe 3."
+  },
+  "hoe_t4": {
+    "name": "Elmas Çapa",
+    "desc": "Çiftçilik için gerekli. Kademe 4."
+  },
+  "hoe_t5": {
+    "name": "Efsanevi Çapa",
+    "desc": "Çiftçilik için gerekli. Kademe 5."
+  }
+}

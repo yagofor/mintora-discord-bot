@@ -1,0 +1,33 @@
+{
+  "title": "Settings",
+  "subtitle": "These settings follow you to every server",
+  "language": "Language",
+  "language_placeholder": "Choose your language…",
+  "auto": "Automatic (Discord language)",
+  "dm_transfers": "Transfer DMs",
+  "reminders": "Reminders",
+  "hide_leaderboard": "Hide on leaderboards",
+  "passive": "Passive mode",
+  "passive_hint": "Passive mode protects you from robberies but you can't rob others. Switching has a 24h cooldown.",
+  "passive_locked": "you can switch again {{when}}",
+  "server": {
+    "title": "Server settings",
+    "language": "Default language",
+    "language_auto": "Each member's own language",
+    "modules": "Disabled features",
+    "modules_placeholder": "Disable features in this server…",
+    "all_enabled": "Everything enabled",
+    "announcements": "Announcement channel",
+    "announcements_placeholder": "Channel for Mintora announcements…",
+    "leaderboard": "Server leaderboard",
+    "hint": "The economy is global: these options only change how Mintora behaves in this server."
+  },
+  "modules": {
+    "casino": "Casino",
+    "crime": "Crime & robbing",
+    "stocks": "Stock market",
+    "market": "Market",
+    "leaderboard": "Leaderboards",
+    "pvp": "PvP duels"
+  }
+}

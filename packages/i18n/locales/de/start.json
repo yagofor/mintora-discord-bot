@@ -1,0 +1,19 @@
+{
+  "title": "Willkommen bei {{bot}}!",
+  "subtitle": "Erledige diese Schritte für einen Startbonus",
+  "intro": "Du bist gerade einer globalen Wirtschaft mit **begrenzter Geldmenge** an {{currency}} beigetreten. Verdiene, spare, investiere und handle — aber denk daran: Was du besitzt, ist echtes, knappes Geld, um das andere Spieler konkurrieren.",
+  "steps": {
+    "daily": "Hol deine tägliche Belohnung ab",
+    "work": "Arbeite deine erste Schicht",
+    "bank": "Zahle Geld auf die Bank ein",
+    "economy": "Lies den Bericht der Zentralbank",
+    "shop": "Kaufe etwas im Shop"
+  },
+  "reward_hint": "Erledige alle Schritte, um Münzen, eine Kiste und einen Energietrank zu erhalten.",
+  "claim": "Belohnung abholen",
+  "claimed": "Tutorial-Belohnung abgeholt — viel Spaß!",
+  "done_title": "Tutorial abgeschlossen!",
+  "done": "Du hast **{{amount}}**, eine 📦 Kiste und einen 🧪 Energietrank erhalten.",
+  "already_claimed": "Du hast die Tutorial-Belohnung bereits abgeholt.",
+  "not_finished": "Erledige zuerst alle Schritte."
+}

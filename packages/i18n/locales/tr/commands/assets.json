@@ -1,0 +1,72 @@
+{
+  "shop": {
+    "name": "mağaza",
+    "description": "Eşya, yükseltme ve kozmetik satın al",
+    "options": {
+      "category": {
+        "name": "kategori",
+        "description": "Doğrudan bir kategori aç",
+        "choices": {
+          "food": "Yiyecekler",
+          "tool": "Aletler",
+          "consumable": "Tüketilebilirler",
+          "security": "Güvenlik",
+          "diploma": "Diplomalar",
+          "upgrade": "Yükseltmeler",
+          "vehicle": "Araçlar",
+          "crate": "Kasalar",
+          "pet_egg": "Evcil yumurtaları",
+          "pet_food": "Evcil yiyecekleri",
+          "cosmetic": "Kozmetikler",
+          "collectible": "Koleksiyon"
+        }
+      }
+    }
+  },
+  "profile": {
+    "name": "profil",
+    "description": "Profil kartın",
+    "options": {
+      "user": {
+        "name": "kullanıcı",
+        "description": "Başka bir oyuncuyu göster"
+      }
+    }
+  },
+  "View profile": {
+    "name": "Profili gör"
+  },
+  "Send money": {
+    "name": "Para gönder"
+  },
+  "pet": {
+    "name": "evcil",
+    "description": "Evcil hayvan sahiplen ve bak"
+  },
+  "property": {
+    "name": "emlak",
+    "description": "Arzı sınırlı emlak"
+  },
+  "business": {
+    "name": "işletme",
+    "description": "Sen yokken de kazandıran işletmeler"
+  },
+  "auction": {
+    "name": "ihale",
+    "description": "Oyuncu ihale evi"
+  },
+  "trade": {
+    "name": "takas",
+    "description": "Bir oyuncuyla eşya ve para takas et",
+    "options": {
+      "user": {
+        "name": "kullanıcı",
+        "description": "Kiminle takas edeceksin"
+      }
+    }
+  },
+  "referral": {
+    "name": "davet",
+    "description": "Arkadaşlarını davet et, ödül kazan"
+  }
+}

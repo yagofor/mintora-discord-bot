@@ -1,0 +1,65 @@
+{
+  "title": "{{bot}}-Hilfe",
+  "subtitle": "Eine lebendige Wirtschaft, in der jede {{currency}}-Münze nur einmal existiert",
+  "intro": "In Mintora wird Geld **niemals aus dem Nichts erschaffen**. Jede {{currency}}-Münze, die du verdienst, kommt aus der Staatskasse der Zentralbank oder von anderen Spielern — und fließt über Steuern, Shops und Gebühren zurück. Ist die Kasse voll, sind die Belohnungen großzügig; wird sie knapp, werden die Zeiten hart. Druckt das Team neues Geld, steigen die Preise für alle. 📈",
+  "quickstart": "Schnellstart",
+  "tip": "Tipp: Beträge verstehen Kürzel wie `2.5k`, `1m`, `all`, `half` oder `25%`.",
+  "choose": "Thema wählen…",
+  "topics": {
+    "start": {
+      "title": "Erste Schritte",
+      "short": "Die ersten fünf Dinge",
+      "body": "Nutze `/start` für eine geführte Tour mit Belohnung. Hol dir jeden Tag `/daily` für deine Serie, arbeite mit `/work` Schichten in deinem Job, bewahre Ersparnisse in der `/bank` auf und gib klug im `/shop` aus."
+    },
+    "money": {
+      "title": "Das Geldsystem",
+      "short": "Begrenzte Geldmenge, Inflation, Zentralbank",
+      "body": "🏛️ **Staatskasse:** zahlt Löhne und Belohnungen. Ihr Zustand (Reserve ÷ Geldmenge) skaliert jede Belohnung.\n🖨️ **Geldmenge:** alle existierenden {{currency}}. Sie wächst nur, wenn das Team Geld druckt oder die Bevölkerung wächst.\n🛒 **Preise (VPI):** Shoppreise folgen dem Preisindex. Gelddrucken lässt ihn steigen — deine Ersparnisse verlieren Kaufkraft.\n📊 **Leitzins:** Die Zentralbank erhöht die Zinsen bei hoher Inflation und senkt sie in Rezessionen.\n🌦️ **Wirtschaftswetter:** Boom, Aufschwung, stabil, Rezession oder Krise — es verändert Löhne, Aktien und Events."
+    },
+    "work": {
+      "title": "Arbeit & Karriere",
+      "short": "Jobs, Minispiele und Energie",
+      "body": "Jeder Job hat sein eigenes kurzes Minispiel: Je besser du spielst, desto mehr verdienst du (0,6×–1,6×). Produktionsjobs (Bergarbeiter, Landwirt, Fischer, Holzfäller) liefern Rohstoffe statt Lohn. Schichten kosten Energie, die sich mit der Zeit oder durch Essen auffüllt. Steige sechs Karrierestufen auf, kaufe Diplome und schalte bessere Jobs frei."
+    },
+    "market": {
+      "title": "Markt & Herstellung",
+      "short": "Preise nach Angebot & Nachfrage",
+      "body": "Der Stadtmarkt kauft Rohstoffe zu Preisen, die echtes Angebot und echte Nachfrage bestimmen: Verkaufen alle Weizen, wird Weizen billig. Verarbeite Rohstoffe zu Waren für bessere Margen und liefere Waren für globale Stadtaufträge — für gemeinsame Belohnungen und serverweite Boni."
+    },
+    "bank": {
+      "title": "Bank & Überweisungen",
+      "short": "Sparen, Zinsen, Kredite",
+      "body": "Deine Geldbörse kann ausgeraubt werden — die Bank nicht. Die Bank zahlt tägliche Zinsen, gekoppelt an den Leitzins, bis zu deiner Kapazität. Kredite hängen von deinem Kreditscore ab. Überweisungen zwischen Spielern kosten eine kleine Steuer, die zurück in die Staatskasse fließt."
+    },
+    "invest": {
+      "title": "Investieren",
+      "short": "Aktien und Gold",
+      "body": "Aktienkurse bewegen sich mit Nachrichten, der Konjunktur und der echten Spieleraktivität im jeweiligen Sektor. Gold hat eine feste Menge und steigt meist, wenn Geld gedruckt wird — ein klassischer Schutz vor Inflation."
+    },
+    "casino": {
+      "title": "Casino",
+      "short": "Nachweisbar faire Spiele",
+      "body": "Jedes Ergebnis entsteht aus einem gehashten Server-Seed, deinem Client-Seed und einer Nonce — so kannst du jede Runde mit `/fair` prüfen. Der Hausvorteil fließt in die Staatskasse. Setz dir jederzeit persönliche Verlustlimits."
+    },
+    "progress": {
+      "title": "Fortschritt & Belohnungen",
+      "short": "Level, Quests, Saisons, Ranglisten",
+      "body": "Dein Level ist global — es begleitet dich auf jeden Server. Levelaufstiege bringen Münzen, Kisten und Titel und schalten neue Funktionen frei. Erledige tägliche Quests, jage Erfolge, steig im Saisonpass auf und klettere in den Ranglisten (Server und global)."
+    },
+    "shop": {
+      "title": "Shop & Besitz",
+      "short": "Gegenstände, Betriebe, Immobilien",
+      "body": "Kaufe Werkzeuge, Essen, Boosts, Upgrades und Kosmetik. Langfristige Ziele: Betriebe, die verdienen, während du weg bist, limitierte Immobilien mit Mieteinnahmen, Haustiere mit passiven Boni und nummerierte Sammlerstücke. Handle mit anderen im Auktionshaus."
+    },
+    "crime": {
+      "title": "Verbrechen",
+      "short": "Hohes Risiko, hohe Beute",
+      "body": "Verbrechen können sich lohnen — oder dich mit einer Geldstrafe ins Gefängnis bringen. Überfälle funktionieren nur zwischen Spielern, die den Passivmodus ausgeschaltet haben. Vorhängeschlösser, Leibwächter und Versicherungen schützen deine Geldbörse."
+    },
+    "settings": {
+      "title": "Profil & Einstellungen",
+      "short": "Sprache, Privatsphäre, Server-Optionen",
+      "body": "Wähle deine Sprache (oder folge der von Discord), lege Benachrichtigungen fest, verstecke dich in Ranglisten und schalte den Passivmodus um. Server-Admins können eine Standardsprache festlegen und Funktionen auf ihrem Server deaktivieren."
+    }
+  }
+}

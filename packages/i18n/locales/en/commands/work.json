@@ -1,0 +1,99 @@
+{
+  "work": {
+    "name": "work",
+    "description": "Work a shift in your job (interactive mini-game)"
+  },
+  "job": {
+    "name": "job",
+    "description": "Browse, apply for and manage your career"
+  },
+  "energy": {
+    "name": "energy",
+    "description": "Check your energy and eat something"
+  },
+  "market": {
+    "name": "market",
+    "description": "City market: sell resources, buy materials",
+    "sub": {
+      "view": {
+        "name": "view",
+        "description": "Browse prices",
+        "options": {
+          "category": {
+            "name": "category",
+            "description": "Category",
+            "choices": {
+              "resource": "Resources",
+              "material": "Materials",
+              "food": "Food"
+            }
+          }
+        }
+      },
+      "sell": {
+        "name": "sell",
+        "description": "Sell an item to the city",
+        "options": {
+          "item": {
+            "name": "item",
+            "description": "Item to sell"
+          },
+          "quantity": {
+            "name": "quantity",
+            "description": "Quantity or 'all' (default: all)"
+          }
+        }
+      },
+      "buy": {
+        "name": "buy",
+        "description": "Buy from the city warehouse",
+        "options": {
+          "item": {
+            "name": "item",
+            "description": "Item to buy"
+          },
+          "quantity": {
+            "name": "quantity",
+            "description": "Quantity"
+          }
+        }
+      }
+    }
+  },
+  "craft": {
+    "name": "craft",
+    "description": "Craft goods from your resources"
+  },
+  "contracts": {
+    "name": "contracts",
+    "description": "Global city contracts everyone contributes to"
+  },
+  "explore": {
+    "name": "explore",
+    "description": "Go on a short adventure with choices"
+  },
+  "inventory": {
+    "name": "inventory",
+    "description": "Your items",
+    "options": {
+      "user": {
+        "name": "user",
+        "description": "View someone else's inventory"
+      }
+    }
+  },
+  "use": {
+    "name": "use",
+    "description": "Use, eat or open an item",
+    "options": {
+      "item": {
+        "name": "item",
+        "description": "Item to use"
+      },
+      "quantity": {
+        "name": "quantity",
+        "description": "How many (default 1)"
+      }
+    }
+  }
+}

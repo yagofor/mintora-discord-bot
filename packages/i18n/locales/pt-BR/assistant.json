@@ -1,0 +1,58 @@
+{
+  "title": "Assistente Mintora",
+  "subtitle": "Resposta para “{{question}}”",
+  "thinking": "Procurando…",
+  "not_found": "Não encontrei nada sobre isso. Tente um comando, item, profissão ou tópico — ou veja {{help}}.",
+  "empty": "Oi! Me mencione com uma pergunta, por exemplo: **@{{bot}} como vendo trigo?** ou **@{{bot}} o que é inflação?**",
+  "did_you_mean": "Respostas relacionadas…",
+  "footer": "Me mencione com qualquer pergunta sobre o jogo · respostas usam dados ao vivo",
+  "cooldown": "Uma pergunta a cada poucos segundos, por favor.",
+  "labels": {
+    "command": "Comando",
+    "subcommands": "Subcomandos",
+    "rarity": "Raridade",
+    "shop_price": "Preço na loja",
+    "market_price": "O mercado paga",
+    "level": "Nível necessário",
+    "energy": "Energia por turno",
+    "pay": "Salário base",
+    "type": "Tipo",
+    "cost": "Preço",
+    "revenue": "Receita",
+    "cap": "Armazém",
+    "limit": "Unidades no mundo",
+    "rent": "Aluguel",
+    "perk": "Bônus",
+    "egg": "Ovo",
+    "price": "Preço da ação",
+    "sector": "Setor",
+    "dividend": "Dividend yield",
+    "how_to_get": "Como conseguir",
+    "used_in": "Usado para fabricar",
+    "open": "Abrir"
+  },
+  "sources": {
+    "shop": "Compre em {{cmd}}",
+    "craft": "Fabrique em {{cmd}}: {{inputs}}",
+    "gather": "Colete com profissões de produção ({{work}}) ou em aventuras ({{explore}})",
+    "market": "Compre no mercado da cidade ({{cmd}}) quando jogadores venderem",
+    "crate": "Encontrado em caixas e recompensas"
+  },
+  "job_types": {
+    "service": "Salário",
+    "production": "Produz recursos"
+  },
+  "per_hour": "{{amount}} / hora",
+  "per_day": "{{amount}} / dia",
+  "hours": "{{count}} h",
+  "economy": {
+    "title": "A economia agora",
+    "phase": "Clima econômico",
+    "cpi": "Índice de preços (IPC)",
+    "inflation": "Inflação semanal",
+    "rate": "Taxa básica",
+    "reserve": "Reserva do tesouro",
+    "supply": "Oferta de moeda",
+    "more": "Relatório completo: {{cmd}}"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "ban": {
+    "done_title": "User banned",
+    "done": "{{user}} was banned (case **#{{id}}**, ends {{until}}).\nDM delivered: {{dm}}",
+    "dm_failed": "the user has DMs closed — they will see the reason when using a command"
+  },
+  "unban": {
+    "done_title": "Ban lifted",
+    "done": "{{user}} can use the bot again. They were notified by DM."
+  },
+  "freeze": {
+    "title": "Assets",
+    "frozen": "{{user}}'s assets are now frozen.",
+    "unfrozen": "{{user}}'s assets are no longer frozen."
+  },
+  "info": {
+    "joined": "joined",
+    "wallet": "Wallet",
+    "bank": "Bank",
+    "networth": "Net worth",
+    "last_active": "Last active",
+    "account_age": "Account age",
+    "staff": "Staff",
+    "ban": "Active ban",
+    "history": "Ban history",
+    "frozen": "Frozen"
+  },
+  "mint": {
+    "confirm_title": "Print {{amount}}?",
+    "confirm_subtitle": "+{{pct}} of the money supply",
+    "warning": "⚠️ Printing money is never free. These are the projected costs for every player:",
+    "supply": "Supply after",
+    "cpi": "Price index (now → immediately → long run)",
+    "inflation": "Expected inflation",
+    "savings": "Purchasing power of savings",
+    "confidence": "Currency confidence",
+    "rate": "Policy rate",
+    "day": "day",
+    "gold": "Gold price",
+    "button": "Print money",
+    "done_title": "Money printed",
+    "done": "{{amount}} was added to the treasury. Prices jumped to **{{cpi}}** and inflation of about **{{inflation}}** is expected. The news has been published."
+  },
+  "burn": {
+    "confirm_title": "Destroy {{amount}}?",
+    "confirm_body": "Burned money disappears forever. Fewer coins in circulation slowly lowers prices and raises confidence.",
+    "button": "Burn",
+    "done_title": "Money destroyed",
+    "done": "{{amount}} was permanently removed from the supply."
+  },
+  "status": {
+    "title": "Central bank status",
+    "ledger": "Ledger",
+    "balanced": "✅ balanced",
+    "unbalanced": "🚨 off by {{diff}}",
+    "supply": "Total supply",
+    "cpi": "CPI",
+    "rate": "Policy rate",
+    "confidence": "Confidence",
+    "phase": "Phase"
+  },
+  "guild": {
+    "title": "Server blacklist",
+    "blacklisted": "Server `{{id}}` was blacklisted and the bot left it.",
+    "unblacklisted": "Server `{{id}}` was removed from the blacklist."
+  },
+  "maintenance": {
+    "on": "Maintenance mode is **on**. Only staff can use the bot.",
+    "off": "Maintenance mode is **off**."
+  },
+  "staff": {
+    "title": "Staff",
+    "set": "{{user}} is now **{{role}}**.",
+    "removed": "{{user}} is no longer staff."
+  }
+}

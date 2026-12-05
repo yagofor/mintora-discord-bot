@@ -1,0 +1,90 @@
+{
+  "title": "Underworld",
+  "subtitle": "High risk, high reward",
+  "jailed_until": "🚔 You're in jail until {{until}}",
+  "hint": "Failed crimes cost a fine and may land you in jail. Luck potions improve your odds.",
+  "chance": "{{pct}} chance",
+  "choose": "Choose a crime…",
+  "bail": "Pay bail ({{price}})",
+  "bail_paid": "You paid {{amount}} bail and walked free.",
+  "fined": "Fine: {{amount}}",
+  "jailed": "Jailed until {{until}}",
+  "success_title": "Clean getaway!",
+  "fail_title": "Busted!",
+  "again": "Back to the underworld",
+  "crimes": {
+    "pickpocket": {
+      "name": "Pickpocket",
+      "desc": "Low risk, small rewards",
+      "success": "You lifted a wallet unnoticed.",
+      "fail": "The victim grabbed your arm and called the police."
+    },
+    "shoplift": {
+      "name": "Shoplift",
+      "desc": "Grab goods from a store",
+      "success": "You walked out with a full bag.",
+      "fail": "The alarm went off at the door."
+    },
+    "hack": {
+      "name": "Hack a company",
+      "desc": "Steal crypto from a server",
+      "success": "You drained a forgotten crypto wallet.",
+      "fail": "The firewall traced you back."
+    },
+    "carjack": {
+      "name": "Steal a car",
+      "desc": "Sell it to a chop shop",
+      "success": "The chop shop paid well.",
+      "fail": "The car had a GPS tracker."
+    },
+    "bank_job": {
+      "name": "Bank job",
+      "desc": "The big one",
+      "success": "You cracked the vault!",
+      "fail": "The vault door wouldn't budge — SWAT arrived."
+    }
+  },
+  "rob": {
+    "success_title": "Robbery successful",
+    "fail_title": "Robbery failed",
+    "success": "You robbed **{{amount}}** from {{target}}!",
+    "fail": "{{target}} caught you. You paid them {{fine}} compensation.",
+    "padlock": "{{target}}'s padlock stopped you. You paid {{fine}} compensation.",
+    "insured": "Insurance refunded {{amount}} to the victim.",
+    "you_passive": "You're in passive mode. Turn it off in /settings to rob.",
+    "target_passive": "That player is protected by passive mode.",
+    "protected": "That player has a bodyguard.",
+    "recently": "That player was robbed recently. Try again {{until}}.",
+    "poor_target": "They have less than {{min}} in their wallet.",
+    "need_cash": "You need at least {{min}} in your wallet as collateral."
+  },
+  "heist": {
+    "title": "Heist on the central bank vault",
+    "subtitle": "Lobby closes {{starts}}",
+    "intro": "Assemble a crew of 3–6 and pick different roles — every distinct role raises the odds.",
+    "chance": "Success chance {{pct}}",
+    "hint": "Each member needs 15 energy. Failure: fine + 15 minutes in jail for everyone.",
+    "start": "Start the heist",
+    "won": "Heist successful!",
+    "lost": "The heist failed",
+    "loot": "Loot: **{{loot}}** · each member gets **{{share}}**",
+    "caught": "Everyone was caught, fined and jailed.",
+    "full": "The crew is full.",
+    "already": "You're already in this crew.",
+    "need_crew": "You need at least {{min}} members.",
+    "roles": {
+      "hacker": "Hacker",
+      "driver": "Driver",
+      "muscle": "Muscle",
+      "lookout": "Lookout"
+    }
+  },
+  "notify": {
+    "robbed_title": "You were robbed!",
+    "robbed": "{{robber}} stole **{{amount}}** from your wallet.",
+    "defended_title": "Robbery attempt stopped",
+    "defended": "{{robber}} tried to rob you and failed — you received {{fine}} compensation.",
+    "padlock": "Your padlock stopped {{robber}} — you received {{fine}} compensation.",
+    "tip": "Keep money in the bank, buy padlocks, a bodyguard or theft insurance."
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "loan": {
+    "title": "Empréstimos",
+    "subtitle": "Pegue emprestado do banco central — pagar em dia melhora sua pontuação de crédito",
+    "score": "Pontuação de crédito",
+    "limit": "Limite de crédito",
+    "rate": "{{rate}}% ao dia",
+    "current": "Seu empréstimo",
+    "outstanding": "Em aberto",
+    "principal": "principal",
+    "due": "Vencimento",
+    "status": {
+      "active": "🟢 ativo",
+      "overdue": "🔴 atrasado"
+    },
+    "overdue_hint": "Atrasado! 30% de cada renda fica retida até a quitação. A inadimplência significa penhora e falência.",
+    "repay_all": "Pagar tudo",
+    "repay": "Pagar…",
+    "offer": "Oferta",
+    "offer_line": "Juros ≈ {{interest}} · total ≈ {{total}}",
+    "hint": "Os juros são cobrados diariamente sobre o valor em aberto. Atrasos prejudicam sua pontuação.",
+    "choose_term": "Escolha um prazo…",
+    "take": "Pegar empréstimo",
+    "already": "Você já tem um empréstimo ativo.",
+    "over_limit": "Seu limite é {{limit}}.",
+    "none": "Você não tem empréstimo ativo."
+  },
+  "term": {
+    "title": "Depósitos a prazo",
+    "subtitle": "Deixe o dinheiro aplicado por uma taxa fixa e maior",
+    "none": "Nenhum depósito a prazo ativo.",
+    "hint": "Resgatar antes do prazo custa 5% e não rende juros.",
+    "open": "Aplicar por {{days}} dias",
+    "break": "Resgatar um depósito antes do prazo…",
+    "opened": "{{amount}} aplicados — juros esperados {{expected}}.",
+    "broken": "Depósito resgatado: {{payout}} devolvidos (multa {{penalty}})."
+  },
+  "insurance": {
+    "title": "Seguros",
+    "active_until": "ativo até {{until}}",
+    "inactive": "sem seguro",
+    "extend": "Estender 7 dias",
+    "buy": "Contratar 7 dias",
+    "types": {
+      "theft": {
+        "name": "Seguro contra roubo",
+        "desc": "Reembolsa parte de cada roubo"
+      },
+      "business": {
+        "name": "Seguro empresarial",
+        "desc": "Cobre incêndios, fiscalizações e arrombamentos nos seus negócios"
+      }
+    }
+  },
+  "notify": {
+    "overdue_title": "Seu empréstimo está atrasado",
+    "overdue": "Você ainda deve **{{amount}}**. 30% da sua renda agora fica retida. Pague em até {{days}} dias para evitar a inadimplência.",
+    "default_title": "Empréstimo inadimplente",
+    "default": "O banco penhorou **{{seized}}** das suas contas e perdoou {{written}}. Você está falido por 7 dias.",
+    "matured_title": "Depósito a prazo venceu",
+    "matured": "{{principal}} + **{{interest}}** de juros foram pagos no seu banco."
+  }
+}

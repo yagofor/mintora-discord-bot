@@ -1,0 +1,24 @@
+{
+  "name": "@mintora/db",
+  "version": "1.0.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./schema": "./src/schema/index.js"
+  },
+  "scripts": {
+    "generate": "drizzle-kit generate",
+    "migrate": "node scripts/migrate.js",
+    "studio": "drizzle-kit studio"
+  },
+  "dependencies": {
+    "@mintora/config": "workspace:*",
+    "drizzle-orm": "0.45.4",
+    "pg": "8.23.1"
+  },
+  "devDependencies": {
+    "drizzle-kit": "0.31.11"
+  }
+}

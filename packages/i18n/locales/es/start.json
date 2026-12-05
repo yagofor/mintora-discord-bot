@@ -1,0 +1,19 @@
+{
+  "title": "¡Bienvenido a {{bot}}!",
+  "subtitle": "Completa estos pasos para ganar un bono inicial",
+  "intro": "Acabas de unirte a una economía global con una **oferta limitada** de {{currency}}. Gana, ahorra, invierte y comercia, pero recuerda: lo que tienes es dinero real y escaso por el que compiten otros jugadores.",
+  "steps": {
+    "daily": "Reclama tu recompensa diaria",
+    "work": "Trabaja tu primer turno",
+    "bank": "Deposita dinero en el banco",
+    "economy": "Lee el informe del banco central",
+    "shop": "Compra algo en la tienda"
+  },
+  "reward_hint": "Completa todos los pasos para recibir monedas, una caja y una poción de energía.",
+  "claim": "Reclamar recompensa",
+  "claimed": "Recompensa del tutorial reclamada. ¡Diviértete!",
+  "done_title": "¡Tutorial completado!",
+  "done": "Recibiste **{{amount}}**, una 📦 caja y una 🧪 poción de energía.",
+  "already_claimed": "Ya reclamaste la recompensa del tutorial.",
+  "not_finished": "Primero completa todos los pasos."
+}

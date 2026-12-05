@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.next/
+.data/
+coverage/
+dist/
+*.log
+.DS_Store
+.turbo/
+apps/web/next-env.d.ts
+sim-report.json
+# local tool settings
+.claude/

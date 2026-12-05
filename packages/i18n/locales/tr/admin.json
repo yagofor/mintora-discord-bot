@@ -1,0 +1,76 @@
+{
+  "ban": {
+    "done_title": "Kullanıcı yasaklandı",
+    "done": "{{user}} yasaklandı (vaka **#{{id}}**, bitiş {{until}}).\nDM iletildi: {{dm}}",
+    "dm_failed": "kullanıcının DM'leri kapalı — bir komut kullandığında sebebi görecek"
+  },
+  "unban": {
+    "done_title": "Yasak kaldırıldı",
+    "done": "{{user}} botu yeniden kullanabilir. DM ile bilgilendirildi."
+  },
+  "freeze": {
+    "title": "Varlıklar",
+    "frozen": "{{user}} kullanıcısının varlıkları donduruldu.",
+    "unfrozen": "{{user}} kullanıcısının varlıkları artık dondurulmuş değil."
+  },
+  "info": {
+    "joined": "katılım",
+    "wallet": "Cüzdan",
+    "bank": "Banka",
+    "networth": "Net servet",
+    "last_active": "Son aktiflik",
+    "account_age": "Hesap yaşı",
+    "staff": "Yetkili",
+    "ban": "Aktif yasak",
+    "history": "Yasak geçmişi",
+    "frozen": "Dondurulmuş"
+  },
+  "mint": {
+    "confirm_title": "{{amount}} basılsın mı?",
+    "confirm_subtitle": "Para arzına +{{pct}}",
+    "warning": "⚠️ Para basmak asla bedava değildir. Her oyuncu için öngörülen bedeller:",
+    "supply": "Sonraki arz",
+    "cpi": "Fiyat endeksi (şimdi → hemen → uzun vade)",
+    "inflation": "Beklenen enflasyon",
+    "savings": "Birikimlerin alım gücü",
+    "confidence": "Para birimine güven",
+    "rate": "Politika faizi",
+    "day": "gün",
+    "gold": "Altın fiyatı",
+    "button": "Para bas",
+    "done_title": "Para basıldı",
+    "done": "{{amount}} hazineye eklendi. Fiyatlar **{{cpi}}** seviyesine sıçradı ve yaklaşık **{{inflation}}** enflasyon bekleniyor. Haber yayınlandı."
+  },
+  "burn": {
+    "confirm_title": "{{amount}} yok edilsin mi?",
+    "confirm_body": "Yakılan para sonsuza dek yok olur. Dolaşımdaki paranın azalması fiyatları yavaşça düşürür ve güveni artırır.",
+    "button": "Yak",
+    "done_title": "Para yok edildi",
+    "done": "{{amount}} arzdan kalıcı olarak silindi."
+  },
+  "status": {
+    "title": "Merkez bankası durumu",
+    "ledger": "Defter",
+    "balanced": "✅ dengede",
+    "unbalanced": "🚨 {{diff}} fark var",
+    "supply": "Toplam arz",
+    "cpi": "TÜFE",
+    "rate": "Politika faizi",
+    "confidence": "Güven",
+    "phase": "Faz"
+  },
+  "guild": {
+    "title": "Sunucu kara listesi",
+    "blacklisted": "`{{id}}` sunucusu kara listeye alındı ve bot sunucudan ayrıldı.",
+    "unblacklisted": "`{{id}}` sunucusu kara listeden çıkarıldı."
+  },
+  "maintenance": {
+    "on": "Bakım modu **açık**. Botu sadece yetkililer kullanabilir.",
+    "off": "Bakım modu **kapalı**."
+  },
+  "staff": {
+    "title": "Yetkililer",
+    "set": "{{user}} artık **{{role}}**.",
+    "removed": "{{user}} artık yetkili değil."
+  }
+}

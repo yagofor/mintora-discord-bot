@@ -1,0 +1,44 @@
+{
+  "loan": {
+    "name": "kredit",
+    "description": "Leih dir Geld von der Bank"
+  },
+  "insurance": {
+    "name": "versicherung",
+    "description": "Schütze dich vor Diebstahl und Katastrophen"
+  },
+  "deposits": {
+    "name": "festgeld",
+    "description": "Festgeld mit höherem festem Zins"
+  },
+  "crime": {
+    "name": "verbrechen",
+    "description": "Riskante Verbrechen — große Beute oder Gefängnis"
+  },
+  "rob": {
+    "name": "ausrauben",
+    "description": "Versuch, die Geldbörse eines anderen Spielers zu leeren",
+    "options": {
+      "user": {
+        "name": "nutzer",
+        "description": "Dein Ziel"
+      }
+    }
+  },
+  "heist": {
+    "name": "coup",
+    "description": "Plane mit deiner Crew einen gemeinsamen Coup",
+    "options": {
+      "role": {
+        "name": "rolle",
+        "description": "Deine Rolle in der Crew",
+        "choices": {
+          "hacker": "Hacker",
+          "driver": "Fahrer",
+          "muscle": "Muskelpaket",
+          "lookout": "Aufpasser"
+        }
+      }
+    }
+  }
+}

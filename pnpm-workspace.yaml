@@ -1,0 +1,11 @@
+packages:
+  - apps/*
+  - packages/*
+
+onlyBuiltDependencies:
+  - esbuild
+  - sharp
+
+# GHSA-37g9-w4hg-h9qr: discord.js 14.28.1 still pulls ws 8.22.x
+overrides:
+  ws: ^8.23.0

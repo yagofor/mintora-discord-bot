@@ -1,0 +1,315 @@
+{
+  "botinfo": {
+    "name": "botinfo",
+    "description": "Bot statistics, shards and useful links"
+  },
+  "admin": {
+    "name": "admin",
+    "description": "Mintora staff tools",
+    "group": {
+      "user": {
+        "name": "user",
+        "description": "Manage a user",
+        "sub": {
+          "ban": {
+            "name": "ban",
+            "description": "Ban a user from the bot (they receive a DM with the reason)",
+            "options": {
+              "user": {
+                "name": "user",
+                "description": "User to ban"
+              },
+              "reason": {
+                "name": "reason",
+                "description": "Reason shown to the user"
+              },
+              "duration": {
+                "name": "duration",
+                "description": "e.g. 12h, 7d, 30d — empty means permanent"
+              },
+              "evidence": {
+                "name": "evidence",
+                "description": "Internal note / evidence link (not shown to the user)"
+              },
+              "appealable": {
+                "name": "appealable",
+                "description": "Allow the user to appeal (default: yes)"
+              }
+            }
+          },
+          "unban": {
+            "name": "unban",
+            "description": "Lift a ban",
+            "options": {
+              "user": {
+                "name": "user",
+                "description": "User to unban"
+              },
+              "reason": {
+                "name": "reason",
+                "description": "Note sent to the user"
+              }
+            }
+          },
+          "info": {
+            "name": "info",
+            "description": "Full profile, balances and moderation history",
+            "options": {
+              "user": {
+                "name": "user",
+                "description": "User to inspect"
+              }
+            }
+          },
+          "freeze": {
+            "name": "freeze",
+            "description": "Freeze or unfreeze a user's assets",
+            "options": {
+              "user": {
+                "name": "user",
+                "description": "Target user"
+              },
+              "frozen": {
+                "name": "frozen",
+                "description": "Freeze (true) or unfreeze (false)"
+              }
+            }
+          }
+        }
+      },
+      "economy": {
+        "name": "economy",
+        "description": "Monetary policy",
+        "sub": {
+          "mint": {
+            "name": "mint",
+            "description": "Print new money into the treasury (shows the inflation cost first)",
+            "options": {
+              "amount": {
+                "name": "amount",
+                "description": "Amount to print, e.g. 50m"
+              },
+              "reason": {
+                "name": "reason",
+                "description": "Public reason (shown in the news)"
+              }
+            }
+          },
+          "burn": {
+            "name": "burn",
+            "description": "Destroy money from the treasury",
+            "options": {
+              "amount": {
+                "name": "amount",
+                "description": "Amount to destroy"
+              },
+              "reason": {
+                "name": "reason",
+                "description": "Public reason"
+              }
+            }
+          },
+          "status": {
+            "name": "status",
+            "description": "Ledger audit and central bank status"
+          }
+        }
+      },
+      "guild": {
+        "name": "guild",
+        "description": "Server blacklist",
+        "sub": {
+          "blacklist": {
+            "name": "blacklist",
+            "description": "Blacklist a server (the bot leaves it)",
+            "options": {
+              "id": {
+                "name": "id",
+                "description": "Server ID"
+              },
+              "reason": {
+                "name": "reason",
+                "description": "Reason"
+              }
+            }
+          },
+          "unblacklist": {
+            "name": "unblacklist",
+            "description": "Remove a server from the blacklist",
+            "options": {
+              "id": {
+                "name": "id",
+                "description": "Server ID"
+              }
+            }
+          }
+        }
+      },
+      "system": {
+        "name": "system",
+        "description": "Bot wide switches",
+        "sub": {
+          "maintenance": {
+            "name": "maintenance",
+            "description": "Turn maintenance mode on or off",
+            "options": {
+              "enabled": {
+                "name": "enabled",
+                "description": "On or off"
+              },
+              "message": {
+                "name": "message",
+                "description": "Message shown to users"
+              }
+            }
+          }
+        }
+      },
+      "staff": {
+        "name": "staff",
+        "description": "Staff roles",
+        "sub": {
+          "set": {
+            "name": "set",
+            "description": "Give a staff role",
+            "options": {
+              "user": {
+                "name": "user",
+                "description": "User"
+              },
+              "role": {
+                "name": "role",
+                "description": "Role",
+                "choices": {
+                  "admin": "Admin",
+                  "economist": "Economist",
+                  "moderator": "Moderator",
+                  "support": "Support",
+                  "viewer": "Viewer"
+                }
+              }
+            }
+          },
+          "remove": {
+            "name": "remove",
+            "description": "Remove a staff member",
+            "options": {
+              "user": {
+                "name": "user",
+                "description": "User"
+              }
+            }
+          },
+          "list": {
+            "name": "list",
+            "description": "List staff members"
+          }
+        }
+      },
+      "support": {
+        "name": "support",
+        "description": "Support server automation",
+        "sub": {
+          "setup": {
+            "name": "setup",
+            "description": "Create or repair channels, roles and panels"
+          },
+          "automod": {
+            "name": "automod",
+            "description": "Install the native AutoMod rules"
+          },
+          "status": {
+            "name": "status",
+            "description": "What is configured and what is missing"
+          }
+        }
+      },
+      "event": {
+        "name": "event",
+        "description": "Live events in the support server",
+        "sub": {
+          "start": {
+            "name": "start",
+            "description": "Start a live event now",
+            "options": {
+              "type": {
+                "name": "type",
+                "description": "Event type",
+                "choices": {
+                  "trivia": "Trivia",
+                  "math": "Quick math",
+                  "chest": "Treasure chest",
+                  "boss": "Boss fight",
+                  "prediction": "Market prediction",
+                  "auction": "Live auction",
+                  "wordhunt": "Word hunt",
+                  "effect": "Global bonus"
+                }
+              }
+            }
+          },
+          "end": {
+            "name": "end",
+            "description": "End the running event"
+          }
+        }
+      },
+      "giveaway": {
+        "name": "giveaway",
+        "description": "Giveaways in the support server",
+        "sub": {
+          "start": {
+            "name": "start",
+            "description": "Start a giveaway",
+            "options": {
+              "title": {
+                "name": "title",
+                "description": "Giveaway title"
+              },
+              "coins": {
+                "name": "coins",
+                "description": "Prize per winner (real value)"
+              },
+              "winners": {
+                "name": "winners",
+                "description": "Number of winners"
+              },
+              "hours": {
+                "name": "hours",
+                "description": "Duration in hours"
+              },
+              "level": {
+                "name": "level",
+                "description": "Minimum level"
+              }
+            }
+          },
+          "end": {
+            "name": "end",
+            "description": "End a giveaway now",
+            "options": {
+              "id": {
+                "name": "id",
+                "description": "Giveaway number"
+              }
+            }
+          },
+          "reroll": {
+            "name": "reroll",
+            "description": "Draw new winners",
+            "options": {
+              "id": {
+                "name": "id",
+                "description": "Giveaway number"
+              },
+              "winners": {
+                "name": "winners",
+                "description": "How many new winners"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "shop": {
+    "name": "shop",
+    "description": "Buy items, upgrades and cosmetics",
+    "options": {
+      "category": {
+        "name": "category",
+        "description": "Open a category directly",
+        "choices": {
+          "food": "Food",
+          "tool": "Tools",
+          "consumable": "Consumables",
+          "security": "Security",
+          "diploma": "Diplomas",
+          "upgrade": "Upgrades",
+          "vehicle": "Vehicles",
+          "crate": "Crates",
+          "pet_egg": "Pet eggs",
+          "pet_food": "Pet food",
+          "cosmetic": "Cosmetics",
+          "collectible": "Collectibles"
+        }
+      }
+    }
+  },
+  "profile": {
+    "name": "profile",
+    "description": "Your profile card",
+    "options": {
+      "user": {
+        "name": "user",
+        "description": "Show another player"
+      }
+    }
+  },
+  "View profile": {
+    "name": "View profile"
+  },
+  "Send money": {
+    "name": "Send money"
+  },
+  "pet": {
+    "name": "pet",
+    "description": "Adopt and care for pets"
+  },
+  "property": {
+    "name": "property",
+    "description": "Real estate with limited supply"
+  },
+  "business": {
+    "name": "business",
+    "description": "Run businesses that earn while you are away"
+  },
+  "auction": {
+    "name": "auction",
+    "description": "Player auction house"
+  },
+  "trade": {
+    "name": "trade",
+    "description": "Trade items and coins with a player",
+    "options": {
+      "user": {
+        "name": "user",
+        "description": "Who to trade with"
+      }
+    }
+  },
+  "referral": {
+    "name": "referral",
+    "description": "Invite friends and earn rewards"
+  }
+}

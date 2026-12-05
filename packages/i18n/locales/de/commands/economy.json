@@ -1,0 +1,30 @@
+{
+  "balance": {
+    "name": "kontostand",
+    "description": "Geldbörse, Bank und Nettovermögen",
+    "options": { "user": { "name": "nutzer", "description": "Den Kontostand von jemand anderem anzeigen" } }
+  },
+  "daily": { "name": "täglich", "description": "Hol deine Tagesbelohnung ab und bau deine Serie aus" },
+  "rewards": { "name": "belohnungen", "description": "Tägliche, wöchentliche und monatliche Belohnungen" },
+  "pay": {
+    "name": "bezahlen",
+    "description": "Sende einem anderen Spieler Geld (Überweisungssteuer fällt an)",
+    "options": {
+      "user": { "name": "nutzer", "description": "Empfänger" },
+      "amount": { "name": "betrag", "description": "Betrag, z. B. 5000, 2,5k, hälfte" },
+      "note": { "name": "notiz", "description": "Optionale Notiz für den Empfänger" }
+    }
+  },
+  "bank": { "name": "bank", "description": "Dein Bankkonto, deine Kapazität und Zinsen" },
+  "deposit": {
+    "name": "einzahlen",
+    "description": "Geld aus der Geldbörse auf die Bank bringen",
+    "options": { "amount": { "name": "betrag", "description": "Betrag, z. B. 5000, alles, 50%" } }
+  },
+  "withdraw": {
+    "name": "abheben",
+    "description": "Geld von der Bank in die Geldbörse holen",
+    "options": { "amount": { "name": "betrag", "description": "Betrag, z. B. 5000, alles, 50%" } }
+  },
+  "tax": { "name": "steuern", "description": "Steuersätze und deine Steuerklasse" }
+}

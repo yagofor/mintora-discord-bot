@@ -1,0 +1,58 @@
+{
+  "title": "Mintora Assistant",
+  "subtitle": "Answer for “{{question}}”",
+  "thinking": "Looking it up…",
+  "not_found": "I couldn't find anything about that. Try a command, item, job or topic name — or browse {{help}}.",
+  "empty": "Hi! Mention me with a question, for example: **@{{bot}} how do I sell wheat?** or **@{{bot}} what is inflation?**",
+  "did_you_mean": "Related answers…",
+  "footer": "Mention me with any question about the game · answers come from live game data",
+  "cooldown": "One question every few seconds, please.",
+  "labels": {
+    "command": "Command",
+    "subcommands": "Sub commands",
+    "rarity": "Rarity",
+    "shop_price": "Shop price",
+    "market_price": "Market sells for",
+    "level": "Required level",
+    "energy": "Energy per shift",
+    "pay": "Base pay",
+    "type": "Type",
+    "cost": "Price",
+    "revenue": "Revenue",
+    "cap": "Storage",
+    "limit": "Units in the world",
+    "rent": "Rent",
+    "perk": "Bonus",
+    "egg": "Egg",
+    "price": "Share price",
+    "sector": "Sector",
+    "dividend": "Dividend yield",
+    "how_to_get": "How to get it",
+    "used_in": "Used to craft",
+    "open": "Open"
+  },
+  "sources": {
+    "shop": "Buy it in {{cmd}}",
+    "craft": "Craft it in {{cmd}}: {{inputs}}",
+    "gather": "Gather it with production jobs ({{work}}) or on adventures ({{explore}})",
+    "market": "Buy it from the city market ({{cmd}}) when players have sold some",
+    "crate": "Found in crates and rewards"
+  },
+  "job_types": {
+    "service": "Salary",
+    "production": "Produces resources"
+  },
+  "per_hour": "{{amount}} / hour",
+  "per_day": "{{amount}} / day",
+  "hours": "{{count}} h",
+  "economy": {
+    "title": "Economy right now",
+    "phase": "Economy weather",
+    "cpi": "Price index (CPI)",
+    "inflation": "Weekly inflation",
+    "rate": "Policy rate",
+    "reserve": "Treasury reserve",
+    "supply": "Money supply",
+    "more": "Full report: {{cmd}}"
+  }
+}

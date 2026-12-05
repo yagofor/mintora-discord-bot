@@ -1,0 +1,65 @@
+{
+  "title": "{{bot}} Yardım",
+  "subtitle": "Her {{currency}} biriminin yalnızca bir kez var olduğu yaşayan bir ekonomi",
+  "intro": "Mintora'da para **asla yoktan var edilmez**. Kazandığın her {{currency}} merkez bankası hazinesinden ya da diğer oyunculardan gelir — ve vergiler, mağazalar ve ücretlerle geri döner. Hazine zenginken ödüller cömerttir; azaldığında zor günler başlar. Yetkililer yeni para basarsa herkes için fiyatlar artar. 📈",
+  "quickstart": "Hızlı başlangıç",
+  "tip": "İpucu: miktarlarda `2.5k`, `1m`, `hepsi`, `yarı` veya `%25` gibi kısayollar kullanabilirsin.",
+  "choose": "Bir konu seç…",
+  "topics": {
+    "start": {
+      "title": "Başlarken",
+      "short": "Yapılacak ilk beş şey",
+      "body": "Ödüllü rehberli tur için `/başla` kullan. Seri oluşturmak için her gün `/günlük` al, mesleğinde `/çalış`, birikimlerini `/banka`da tut ve `/mağaza`da akıllıca harca."
+    },
+    "money": {
+      "title": "Para sistemi",
+      "short": "Sınırlı arz, enflasyon, merkez bankası",
+      "body": "🏛️ **Hazine:** maaşları ve ödülleri öder. Sağlığı (rezerv ÷ arz) tüm ödülleri ölçekler.\n🖨️ **Arz:** var olan toplam {{currency}}. Sadece yetkililer para basınca veya nüfus büyüyünce artar.\n🛒 **Fiyatlar (TÜFE):** mağaza fiyatları fiyat endeksini takip eder. Para basmak endeksi yükseltir — birikimlerin alım gücü kaybeder.\n📊 **Faiz:** merkez bankası enflasyon yüksekken faizi artırır, resesyonda düşürür.\n🌦️ **Ekonomi hava durumu:** patlama, büyüme, durgun, resesyon veya kriz — maaşları, hisseleri ve etkinlikleri değiştirir."
+    },
+    "work": {
+      "title": "İş ve kariyer",
+      "short": "Meslekler, mini-oyunlar ve enerji",
+      "body": "Her mesleğin kendine özgü hızlı bir mini-oyunu var: ne kadar iyi oynarsan o kadar kazanırsın (0.6×–1.6×). Üretim meslekleri (madenci, çiftçi, balıkçı, oduncu) maaş yerine kaynak üretir. Vardiyalar enerji harcar; enerji zamanla veya yemekle dolar. Altı kariyer kademesini tırman, diploma al ve daha iyi meslekleri aç."
+    },
+    "market": {
+      "title": "Pazar ve üretim",
+      "short": "Arz ve talebe göre fiyatlar",
+      "body": "Şehir pazarı kaynakları gerçek arz ve talebe göre belirlenen fiyatlarla alır: herkes buğday satarsa buğday ucuzlar. Daha iyi kâr için kaynaklarını ürüne dönüştür ve ortak ödüller ile sunucu çapında bonuslar için şehir ihalelerine teslim et."
+    },
+    "bank": {
+      "title": "Banka ve transferler",
+      "short": "Birikim, faiz, kredi",
+      "body": "Cüzdanın soyulabilir — bankan soyulamaz. Banka, kapasiten dahilinde merkez bankası faizine bağlı günlük faiz öder. Krediler kredi notuna bağlıdır. Oyuncular arası transferlerde hazineye dönen küçük bir vergi alınır."
+    },
+    "invest": {
+      "title": "Yatırım",
+      "short": "Hisseler ve altın",
+      "body": "Şirket hisseleri haberlerle, ekonomik döngüyle ve sektörlerindeki gerçek oyuncu aktivitesiyle hareket eder. Altının arzı sabittir ve para basıldığında yükselme eğilimindedir — enflasyona karşı klasik bir korunma aracı."
+    },
+    "casino": {
+      "title": "Kumarhane",
+      "short": "Doğrulanabilir adil oyunlar",
+      "body": "Her sonuç hash'lenmiş sunucu tohumu, senin istemci tohumun ve bir sayaçla üretilir; her turu `/adalet` ile doğrulayabilirsin. Kasanın avantajı hazineyi besler. İstediğin zaman kişisel kayıp limitleri koyabilirsin."
+    },
+    "progress": {
+      "title": "İlerleme ve ödüller",
+      "short": "Seviye, görev, sezon, sıralama",
+      "body": "Seviyen globaldir — seninle her sunucuya gelir. Seviye atlamak para, kasa ve unvan verir ve yeni özellikler açar. Günlük görevleri tamamla, başarımların peşine düş, sezon kartını ve sıralamaları (sunucu ve global) tırman."
+    },
+    "shop": {
+      "title": "Mağaza ve varlıklar",
+      "short": "Eşyalar, işletmeler, emlak",
+      "body": "Alet, yemek, güçlendirici, yükseltme ve kozmetik satın al. Uzun vadeli hedefler: sen yokken kazanan işletmeler, kira getiren sınırlı gayrimenkuller, pasif bonus veren evcil hayvanlar ve numaralı koleksiyon eşyaları. Mezat evinde oyuncularla ticaret yap."
+    },
+    "crime": {
+      "title": "Suç",
+      "short": "Yüksek risk, yüksek ödül",
+      "body": "Suçlar iyi kazandırabilir — ya da seni para cezasıyla hapse atabilir. Soygun sadece pasif modu kapatmış oyuncular arasında çalışır. Kilitler, korumalar ve sigorta cüzdanını korur."
+    },
+    "settings": {
+      "title": "Profil ve ayarlar",
+      "short": "Dil, gizlilik, sunucu seçenekleri",
+      "body": "Dilini seç (veya Discord'unkini takip et), bildirimleri ayarla, kendini sıralamalardan gizle ve pasif modu değiştir. Sunucu yöneticileri varsayılan dil belirleyebilir ve sunucularında özellikleri kapatabilir."
+    }
+  }
+}

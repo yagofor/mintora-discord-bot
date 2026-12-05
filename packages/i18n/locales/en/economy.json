@@ -1,0 +1,189 @@
+{
+  "balance": {
+    "title": "{{name}}'s balance",
+    "subtitle": "Level {{level}} · 🔥 {{streak}}-day streak",
+    "wallet": "Wallet",
+    "bank": "Bank",
+    "networth": "Net worth",
+    "real_value": "Purchasing power",
+    "real_value_hint": "{{amount}} in genesis prices",
+    "deposit_all": "Deposit all",
+    "deposit": "Deposit…",
+    "withdraw": "Withdraw…",
+    "wallet_risk": "Money in your wallet can be stolen — the bank keeps it safe.",
+    "breakdown": "Portfolio {{portfolio}} · Property {{property}} · Business {{business}} · Debt {{debt}}"
+  },
+  "daily": {
+    "title": "Daily reward claimed!",
+    "streak": "🔥 Streak: **{{streak}} days** · bonus +{{bonus}}",
+    "streak_broken": "💔 Your {{previous}}-day streak ended. A new one starts today!",
+    "freeze_used": "🧊 {{count}} streak freeze(s) saved your streak.",
+    "received": "**+{{amount}}** added to your wallet",
+    "milestone": "🎉 **{{streak}}-day milestone!** Reward ×{{multiplier}} and {{crate}}",
+    "next_milestone": "Next milestone: {{target}} days",
+    "next": "⏳ Next claim {{next}} · keep the streak by claiming before {{expires}}",
+    "rewards": "Rewards hub"
+  },
+  "rewards": {
+    "title": "Rewards",
+    "subtitle": "Come back every day — streaks grow your rewards",
+    "daily": "Daily",
+    "weekly": "Weekly",
+    "monthly": "Monthly",
+    "ready": "✅ Ready to claim",
+    "locked": "🔒 Level {{level}}",
+    "claim_daily": "Claim daily",
+    "claim_weekly": "Claim weekly",
+    "claim_monthly": "Claim monthly",
+    "streak": "🔥 Streak **{{streak}}** days · next bonus +{{bonus}} · 🧊 {{freezes}} freezes",
+    "claimed": "**+{{amount}}** claimed! Next {{next}}."
+  },
+  "pay": {
+    "confirm_title": "Confirm transfer",
+    "to": "Recipient",
+    "amount": "Amount",
+    "tax": "Transfer tax ({{rate}})",
+    "total": "You pay",
+    "note": "Note",
+    "limit": "Daily limit",
+    "limit_value": "{{used}} of {{limit}} used",
+    "new_account_hint": "New players pay a higher transfer tax for the first {{days}} days (anti alt-farming).",
+    "send": "Send",
+    "sent_title": "Money sent",
+    "sent": "You sent **{{amount}}** to {{user}} (tax {{tax}}).",
+    "received_dm_title": "You received money",
+    "received_dm": "**{{sender}}** sent you **{{amount}}**.",
+    "received_dm_note": "Note: {{note}}",
+    "menu_title": "Send money to {{user}}"
+  },
+  "bank": {
+    "title": "Bank",
+    "subtitle": "Safe from thieves · interest every day",
+    "wallet": "Wallet",
+    "balance": "Bank balance",
+    "capacity": "Capacity",
+    "rate": "Deposit rate",
+    "rate_value": "{{rate}}% per day",
+    "interest": "Estimated interest",
+    "interest_value": "≈ {{amount}} / day",
+    "term": "Term deposits",
+    "term_value": "{{count}} active · {{amount}}",
+    "policy": "Central bank policy rate: {{rate}}% / day",
+    "capacity_hint": "Capacity grows with your level, bank cards and real estate.",
+    "full": "Your bank is full ({{capacity}}). Level up or buy a bank card to grow it.",
+    "deposited": "Deposited **{{amount}}**.",
+    "deposited_capped": "Deposited **{{amount}}** — your bank is now full.",
+    "withdrawn": "Withdrew **{{amount}}**.",
+    "modal_deposit": "Deposit",
+    "modal_withdraw": "Withdraw",
+    "modal_amount": "Amount",
+    "modal_placeholder": "1500, 2.5k, all, 50%…",
+    "term_full": "Term deposits share your bank capacity ({{capacity}}). You can lock up to {{room}} more.",
+    "real_rate": "real return {{rate}}% / day after inflation"
+  },
+  "tax": {
+    "title": "Tax office",
+    "subtitle": "Every tax returns to the treasury — and {{burn}} of it is destroyed",
+    "transfer": "Transfer tax",
+    "transfer_value": "{{rate}} · {{newRate}} for accounts younger than {{days}} days",
+    "income": "Income tax (by net worth)",
+    "vat": "VAT (included in shop prices)",
+    "capital": "Capital gains tax",
+    "market": "Market fee",
+    "wealth": "Weekly wealth tax",
+    "wealth_value": "{{rate}} above {{threshold}} (richest players only)",
+    "property": "Weekly property tax",
+    "your_bracket": "Your income tax rate: **{{rate}}**",
+    "paid": "Taxes you paid in total: {{amount}}"
+  },
+  "report": {
+    "title": "Central Bank of {{bot}}",
+    "subtitle": "{{icon}} {{phase}} · updated {{updated}}",
+    "supply": "Money supply",
+    "treasury": "Treasury",
+    "reserve": "reserve {{pct}} · rewards ×{{health}}",
+    "circulating": "In circulation",
+    "cpi": "Price index (CPI)",
+    "rate": "Policy rate",
+    "rate_value": "{{policy}}%/day · deposits {{deposit}}% · loans from {{loan}}%",
+    "confidence": "Confidence",
+    "gdp": "Output (24h)",
+    "velocity": "velocity",
+    "gini": "Inequality (Gini)",
+    "active": "active today",
+    "tab_overview": "Overview",
+    "tab_history": "Printing log",
+    "history_title": "The Mint's ledger",
+    "history_subtitle": "Every coin ever printed or destroyed — fully public",
+    "history_hint": "Printing money raises prices for everyone. Burning money does the opposite.",
+    "kinds": {
+      "genesis": "Genesis",
+      "mint": "Printed",
+      "burn": "Burned",
+      "auto_burn": "Tax burn",
+      "expansion": "Population expansion",
+      "stimulus": "Crisis stimulus",
+      "gold_backed": "Gold-backed issue"
+    },
+    "phase_hint": {
+      "boom": "☀️ Boom: wages and stock markets get a boost — enjoy it while it lasts.",
+      "expansion": "🌤️ Expansion: a healthy economy with slightly higher wages.",
+      "stable": "☁️ Stable: nothing unusual. A good time to plan investments.",
+      "recession": "🌧️ Recession: wages shrink and markets wobble. Cash and gold feel safer.",
+      "crisis": "⛈️ Crisis: the treasury is struggling. Rewards are reduced until it recovers."
+    },
+    "stale": "Data is stale: the central bank last updated {{updated}}. Staff should check the worker."
+  },
+  "concepts": {
+    "supply": {
+      "emoji": "🖨️",
+      "title": "Money supply",
+      "body": "The total amount of {{currency}} that exists. It is **fixed**: coins move between players and the treasury but are never created for free. It grows only when the central bank prints money (with a cost) or when the population grows."
+    },
+    "treasury": {
+      "emoji": "🏛️",
+      "title": "Treasury & health",
+      "body": "The treasury pays every wage and reward. Its **health** is the treasury's share of the supply. A healthy treasury means generous rewards; when players hoard and the treasury shrinks, rewards drop until taxes and spending refill it."
+    },
+    "cpi": {
+      "emoji": "🛒",
+      "title": "Price index (CPI)",
+      "body": "The CPI shows how expensive things are compared to day one (100). Shop prices, repairs and food all follow it. If it reaches 120, everything costs 20% more — and money in your bank buys 20% less."
+    },
+    "rate": {
+      "emoji": "📊",
+      "title": "Interest rate",
+      "body": "The central bank sets a daily policy rate. When inflation is high it raises the rate so saving pays more and borrowing costs more — cooling the economy. In recessions it lowers rates."
+    },
+    "confidence": {
+      "emoji": "🤝",
+      "title": "Confidence",
+      "body": "How much players trust the currency. Printing money and high inflation lower it; burning money and stability raise it. Low confidence pushes stocks down and gold up."
+    },
+    "phase": {
+      "emoji": "🌦️",
+      "title": "Economy weather",
+      "body": "The business cycle: boom, expansion, stable, recession or crisis. It is calculated from real output, inflation, treasury health and confidence, and changes wages, stocks and events."
+    },
+    "gdp": {
+      "emoji": "🏭",
+      "title": "Output & velocity",
+      "body": "Output counts productive actions (shifts, crafted goods, harvested resources). Velocity shows how fast money changes hands. Busy economies have high values for both."
+    },
+    "gini": {
+      "emoji": "⚖️",
+      "title": "Inequality (Gini)",
+      "body": "0 means everyone owns the same, 1 means one player owns everything. Wealth taxes on the richest players keep the economy playable for newcomers."
+    },
+    "printing": {
+      "emoji": "💸",
+      "title": "Why printing money costs",
+      "body": "When new money appears, there are more coins chasing the same goods: prices jump immediately, wages follow only slowly, savings lose value, confidence drops, the central bank raises rates and gold rises. Every print is public in the printing log."
+    }
+  },
+  "wealth_tax": {
+    "title": "Weekly wealth tax",
+    "body": "You paid **{{amount}}** wealth tax ({{rate}} of your net worth above {{threshold}}).",
+    "hint": "Only the richest players pay it. It keeps money circulating and the treasury healthy."
+  }
+}

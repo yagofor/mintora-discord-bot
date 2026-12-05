@@ -1,0 +1,33 @@
+{
+  "title": "Ayarlar",
+  "subtitle": "Bu ayarlar seninle her sunucuya gelir",
+  "language": "Dil",
+  "language_placeholder": "Dilini seç…",
+  "auto": "Otomatik (Discord dili)",
+  "dm_transfers": "Transfer DM'leri",
+  "reminders": "Hatırlatıcılar",
+  "hide_leaderboard": "Sıralamada gizlen",
+  "passive": "Pasif mod",
+  "passive_hint": "Pasif mod seni soygunlardan korur ama sen de kimseyi soyamazsın. Değiştirmenin 24 saatlik bekleme süresi var.",
+  "passive_locked": "{{when}} tekrar değiştirebilirsin",
+  "server": {
+    "title": "Sunucu ayarları",
+    "language": "Varsayılan dil",
+    "language_auto": "Her üyenin kendi dili",
+    "modules": "Kapalı özellikler",
+    "modules_placeholder": "Bu sunucuda özellikleri kapat…",
+    "all_enabled": "Hepsi açık",
+    "announcements": "Duyuru kanalı",
+    "announcements_placeholder": "Mintora duyuruları için kanal…",
+    "leaderboard": "Sunucu sıralaması",
+    "hint": "Ekonomi globaldir: bu seçenekler sadece Mintora'nın bu sunucudaki davranışını değiştirir."
+  },
+  "modules": {
+    "casino": "Kumarhane",
+    "crime": "Suç ve soygun",
+    "stocks": "Borsa",
+    "market": "Pazar",
+    "leaderboard": "Sıralamalar",
+    "pvp": "PvP düellolar"
+  }
+}

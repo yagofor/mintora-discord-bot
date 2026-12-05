@@ -1,0 +1,96 @@
+{
+  "stocks": {
+    "name": "биржа",
+    "description": "Фондовая биржа",
+    "sub": {
+      "market": {
+        "name": "рынок",
+        "description": "Все акции на бирже"
+      },
+      "view": {
+        "name": "акция",
+        "description": "График и подробности акции",
+        "options": {
+          "ticker": {
+            "name": "тикер",
+            "description": "Тикер"
+          }
+        }
+      },
+      "buy": {
+        "name": "купить",
+        "description": "Купить акции",
+        "options": {
+          "ticker": {
+            "name": "тикер",
+            "description": "Тикер"
+          },
+          "shares": {
+            "name": "количество",
+            "description": "Количество акций"
+          }
+        }
+      },
+      "sell": {
+        "name": "продать",
+        "description": "Продать акции",
+        "options": {
+          "ticker": {
+            "name": "тикер",
+            "description": "Тикер"
+          },
+          "shares": {
+            "name": "количество",
+            "description": "Количество акций"
+          }
+        }
+      },
+      "portfolio": {
+        "name": "портфель",
+        "description": "Твои позиции, прибыль и убыток"
+      },
+      "order": {
+        "name": "заявка",
+        "description": "Выставить лимитную или стоп-заявку",
+        "options": {
+          "ticker": {
+            "name": "тикер",
+            "description": "Тикер"
+          },
+          "side": {
+            "name": "сторона",
+            "description": "Покупка или продажа",
+            "choices": {
+              "buy": "Покупка",
+              "sell": "Продажа"
+            }
+          },
+          "type": {
+            "name": "тип",
+            "description": "Тип заявки",
+            "choices": {
+              "limit": "Лимитная",
+              "stop": "Стоп"
+            }
+          },
+          "shares": {
+            "name": "количество",
+            "description": "Количество акций"
+          },
+          "price": {
+            "name": "цена",
+            "description": "Цена срабатывания"
+          }
+        }
+      },
+      "orders": {
+        "name": "заявки",
+        "description": "Твои открытые заявки"
+      }
+    }
+  },
+  "gold": {
+    "name": "золото",
+    "description": "Покупай и продавай золото — защита от инфляции"
+  }
+}

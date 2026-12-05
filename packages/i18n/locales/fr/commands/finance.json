@@ -1,0 +1,44 @@
+{
+  "loan": {
+    "name": "prêt",
+    "description": "Emprunte de l'argent à la banque"
+  },
+  "insurance": {
+    "name": "assurance",
+    "description": "Protège-toi contre le vol et les catastrophes"
+  },
+  "deposits": {
+    "name": "dépôts",
+    "description": "Dépôts à terme avec un intérêt fixe plus élevé"
+  },
+  "crime": {
+    "name": "crime",
+    "description": "Crimes risqués — gros butin ou prison"
+  },
+  "rob": {
+    "name": "voler",
+    "description": "Tente de vider le portefeuille d'un autre joueur",
+    "options": {
+      "user": {
+        "name": "joueur",
+        "description": "Ta cible"
+      }
+    }
+  },
+  "heist": {
+    "name": "casse",
+    "description": "Planifie un casse coopératif avec ton équipe",
+    "options": {
+      "role": {
+        "name": "rôle",
+        "description": "Ton rôle dans l'équipe",
+        "choices": {
+          "hacker": "Hacker",
+          "driver": "Chauffeur",
+          "muscle": "Gros bras",
+          "lookout": "Guetteur"
+        }
+      }
+    }
+  }
+}

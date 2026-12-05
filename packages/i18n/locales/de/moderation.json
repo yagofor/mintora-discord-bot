@@ -1,0 +1,52 @@
+{
+  "ban_dm": {
+    "title": "Du wurdest von {{bot}} gesperrt",
+    "description": "Du kannst keine {{bot}}-Befehle mehr nutzen. Deine Daten bleiben erhalten und sind wieder verfügbar, falls die Sperre aufgehoben wird.",
+    "reason": "Grund",
+    "duration": "Dauer",
+    "until": "{{date}} ({{relative}})",
+    "permanent": "Dauerhaft",
+    "case": "Fall",
+    "appeal_hint": "Wenn du denkst, dass das ein Fehler ist, kannst du einmal Einspruch einlegen. Das Team prüft ihn.",
+    "appeal": "Einspruch",
+    "no_appeal": "Gegen diese Sperre ist kein Einspruch möglich."
+  },
+  "unban_dm": {
+    "title": "Deine {{bot}}-Sperre wurde aufgehoben",
+    "description": "Willkommen zurück! Du kannst wieder alle Befehle nutzen.",
+    "reason": "Hinweis"
+  },
+  "ban_expired_dm": {
+    "title": "Deine {{bot}}-Sperre ist abgelaufen",
+    "description": "Du kannst den Bot wieder nutzen. Bitte halte dich an die Regeln. 💚"
+  },
+  "appeal_result_dm": {
+    "accepted_title": "Dein Einspruch wurde angenommen",
+    "accepted": "Deine Sperre wurde aufgehoben. Willkommen zurück!",
+    "rejected_title": "Dein Einspruch wurde abgelehnt",
+    "rejected": "Das Team hat deinen Einspruch geprüft und die Sperre bestätigt.",
+    "response": "Antwort des Teams"
+  },
+  "banned_card": {
+    "title": "Du bist gesperrt",
+    "description": "Während einer Sperre kannst du {{bot}} nicht nutzen.",
+    "appeal_hint": "Den Einspruch-Button findest du in deinen DMs — oder tritt dem Support-Server bei."
+  },
+  "appeal_modal": {
+    "title": "Einspruch gegen Sperre #{{id}}",
+    "label": "Warum sollte die Sperre aufgehoben werden?",
+    "placeholder": "Erkläre ehrlich, was passiert ist…"
+  },
+  "appeal_sent": "Dein Einspruch wurde an das Team gesendet. Du erhältst die Entscheidung per DM.",
+  "staff": {
+    "ban_title": "Nutzer gesperrt",
+    "unban_title": "Nutzer entsperrt",
+    "appeal_title": "Neuer Einspruch",
+    "user": "Nutzer",
+    "moderator": "Moderator",
+    "dm": "DM zugestellt",
+    "accept": "Annehmen",
+    "reject": "Ablehnen",
+    "decided": "{{decision}} von {{moderator}}"
+  }
+}

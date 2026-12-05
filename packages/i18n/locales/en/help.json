@@ -1,0 +1,65 @@
+{
+  "title": "{{bot}} Help",
+  "subtitle": "A living economy where every {{currency}} exists only once",
+  "intro": "In Mintora money is **never created out of thin air**. Every {{currency}} you earn comes from the central bank's treasury or from other players — and flows back through taxes, shops and fees. When the treasury is rich, rewards are generous; when it runs low, times get tough. If staff print new money, prices rise for everyone. 📈",
+  "quickstart": "Quick start",
+  "tip": "Tip: amounts accept shortcuts like `2.5k`, `1m`, `all`, `half` or `25%`.",
+  "choose": "Choose a topic…",
+  "topics": {
+    "start": {
+      "title": "Getting started",
+      "short": "The first five things to do",
+      "body": "Run `/start` for a guided tour with a reward. Claim `/daily` every day to build a streak, `/work` shifts in your job, keep your savings in the `/bank` and spend wisely in the `/shop`."
+    },
+    "money": {
+      "title": "The money system",
+      "short": "Limited supply, inflation, central bank",
+      "body": "🏛️ **Treasury:** pays wages and rewards. Its health (reserve ÷ supply) scales every reward.\n🖨️ **Supply:** total {{currency}} in existence. It only grows when staff print money or the population grows.\n🛒 **Prices (CPI):** shop prices follow the price index. Printing money raises it — your savings lose purchasing power.\n📊 **Interest rate:** the central bank raises rates when inflation is high and lowers them in recessions.\n🌦️ **Economy weather:** boom, expansion, stable, recession or crisis — it changes wages, stocks and events."
+    },
+    "work": {
+      "title": "Work & careers",
+      "short": "Jobs, mini-games and energy",
+      "body": "Every job has its own quick mini-game: the better you play, the more you earn (0.6×–1.6×). Production jobs (miner, farmer, fisher, lumberjack) produce resources instead of a salary. Shifts cost energy, which refills over time or with food. Climb six career ranks, buy diplomas and unlock better jobs."
+    },
+    "market": {
+      "title": "Market & crafting",
+      "short": "Supply & demand pricing",
+      "body": "The city market buys resources at prices driven by real supply and demand: if everyone sells wheat, wheat gets cheap. Craft resources into goods for better margins and deliver goods to global city contracts for shared rewards and server-wide bonuses."
+    },
+    "bank": {
+      "title": "Banking & transfers",
+      "short": "Savings, interest, loans",
+      "body": "Your wallet can be robbed — the bank can't. The bank pays daily interest linked to the central bank rate, up to your capacity. Loans depend on your credit score. Transfers between players pay a small tax that goes back to the treasury."
+    },
+    "invest": {
+      "title": "Investing",
+      "short": "Stocks and gold",
+      "body": "Company shares move with news, the business cycle and real player activity in their sector. Gold has a fixed supply and tends to rise when money is printed — a classic hedge against inflation."
+    },
+    "casino": {
+      "title": "Casino",
+      "short": "Provably fair games",
+      "body": "Every result is generated from a hashed server seed, your client seed and a nonce, so you can verify each round with `/fair`. The house edge feeds the treasury. Set personal loss limits whenever you want."
+    },
+    "progress": {
+      "title": "Progress & rewards",
+      "short": "Levels, quests, seasons, leaderboards",
+      "body": "Your level is global — it follows you to every server. Level ups give coins, crates and titles and unlock new features. Complete daily quests, chase achievements, climb the season pass and the leaderboards (server and global)."
+    },
+    "shop": {
+      "title": "Shop & assets",
+      "short": "Items, businesses, real estate",
+      "body": "Buy tools, food, boosts, upgrades and cosmetics. Long-term goals: businesses that earn while you're away, limited real estate that pays rent, pets with passive buffs and numbered collectibles. Trade with players in the auction house."
+    },
+    "crime": {
+      "title": "Crime",
+      "short": "High risk, high reward",
+      "body": "Crimes can pay well — or land you in jail with a fine. Robbing only works between players who turned passive mode off. Padlocks, bodyguards and insurance protect your wallet."
+    },
+    "settings": {
+      "title": "Profile & settings",
+      "short": "Language, privacy, server options",
+      "body": "Pick your language (or follow Discord's), choose notifications, hide yourself from leaderboards and toggle passive mode. Server administrators can set a default language and disable features in their server."
+    }
+  }
+}

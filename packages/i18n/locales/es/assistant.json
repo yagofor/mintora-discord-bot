@@ -1,0 +1,58 @@
+{
+  "title": "Asistente de Mintora",
+  "subtitle": "Respuesta a «{{question}}»",
+  "thinking": "Buscando…",
+  "not_found": "No encontré nada sobre eso. Prueba con un comando, objeto, trabajo o tema — o mira {{help}}.",
+  "empty": "¡Hola! Mencióname con una pregunta, por ejemplo: **@{{bot}} ¿cómo vendo trigo?** o **@{{bot}} ¿qué es la inflación?**",
+  "did_you_mean": "Respuestas relacionadas…",
+  "footer": "Mencióname con cualquier pregunta del juego · las respuestas usan datos en vivo",
+  "cooldown": "Una pregunta cada pocos segundos, por favor.",
+  "labels": {
+    "command": "Comando",
+    "subcommands": "Subcomandos",
+    "rarity": "Rareza",
+    "shop_price": "Precio en tienda",
+    "market_price": "El mercado paga",
+    "level": "Nivel requerido",
+    "energy": "Energía por turno",
+    "pay": "Salario base",
+    "type": "Tipo",
+    "cost": "Precio",
+    "revenue": "Ingresos",
+    "cap": "Almacén",
+    "limit": "Unidades en el mundo",
+    "rent": "Alquiler",
+    "perk": "Bonificación",
+    "egg": "Huevo",
+    "price": "Precio de la acción",
+    "sector": "Sector",
+    "dividend": "Rentabilidad por dividendo",
+    "how_to_get": "Cómo conseguirlo",
+    "used_in": "Se usa para fabricar",
+    "open": "Abrir"
+  },
+  "sources": {
+    "shop": "Cómpralo en {{cmd}}",
+    "craft": "Fabrícalo en {{cmd}}: {{inputs}}",
+    "gather": "Recógelo con trabajos de producción ({{work}}) o en aventuras ({{explore}})",
+    "market": "Cómpralo en el mercado de la ciudad ({{cmd}}) cuando los jugadores hayan vendido",
+    "crate": "Aparece en cajas y recompensas"
+  },
+  "job_types": {
+    "service": "Salario",
+    "production": "Produce recursos"
+  },
+  "per_hour": "{{amount}} / hora",
+  "per_day": "{{amount}} / día",
+  "hours": "{{count}} h",
+  "economy": {
+    "title": "La economía ahora",
+    "phase": "Clima económico",
+    "cpi": "Índice de precios (IPC)",
+    "inflation": "Inflación semanal",
+    "rate": "Tipo oficial",
+    "reserve": "Reserva del tesoro",
+    "supply": "Masa monetaria",
+    "more": "Informe completo: {{cmd}}"
+  }
+}

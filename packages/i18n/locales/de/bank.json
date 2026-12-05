@@ -1,0 +1,63 @@
+{
+  "loan": {
+    "title": "Kredite",
+    "subtitle": "Leih dir Geld von der Zentralbank — pünktliches Zurückzahlen verbessert deine Kreditwürdigkeit",
+    "score": "Kreditscore",
+    "limit": "Kreditrahmen",
+    "rate": "{{rate}} % pro Tag",
+    "current": "Dein Kredit",
+    "outstanding": "Offen",
+    "principal": "Kreditsumme",
+    "due": "Fällig",
+    "status": {
+      "active": "🟢 aktiv",
+      "overdue": "🔴 überfällig"
+    },
+    "overdue_hint": "Überfällig! 30 % jedes Einkommens werden einbehalten, bis er zurückgezahlt ist. Ein Zahlungsausfall bedeutet Pfändung und Bankrott.",
+    "repay_all": "Alles zurückzahlen",
+    "repay": "Zurückzahlen…",
+    "offer": "Angebot",
+    "offer_line": "Zinsen ≈ {{interest}} · gesamt ≈ {{total}}",
+    "hint": "Zinsen fallen täglich auf den offenen Betrag an. Verspätete Kredite schaden deinem Score.",
+    "choose_term": "Laufzeit wählen…",
+    "take": "Kredit aufnehmen",
+    "already": "Du hast bereits einen aktiven Kredit.",
+    "over_limit": "Dein Rahmen beträgt {{limit}}.",
+    "none": "Du hast keinen aktiven Kredit."
+  },
+  "term": {
+    "title": "Festgeld",
+    "subtitle": "Lege Geld für einen festen, höheren Zins an",
+    "none": "Kein aktives Festgeld.",
+    "hint": "Vorzeitige Auflösung kostet 5 % und bringt keine Zinsen.",
+    "open": "Für {{days}} Tage anlegen",
+    "break": "Festgeld vorzeitig auflösen…",
+    "opened": "{{amount}} angelegt — erwartete Zinsen {{expected}}.",
+    "broken": "Festgeld aufgelöst: {{payout}} zurückgezahlt (Strafe {{penalty}})."
+  },
+  "insurance": {
+    "title": "Versicherungen",
+    "active_until": "aktiv bis {{until}}",
+    "inactive": "nicht versichert",
+    "extend": "7 Tage verlängern",
+    "buy": "7 Tage kaufen",
+    "types": {
+      "theft": {
+        "name": "Diebstahlversicherung",
+        "desc": "Erstattet einen Teil jedes Überfalls"
+      },
+      "business": {
+        "name": "Betriebsversicherung",
+        "desc": "Deckt Brände, Kontrollen und Einbrüche in deinen Betrieben"
+      }
+    }
+  },
+  "notify": {
+    "overdue_title": "Dein Kredit ist überfällig",
+    "overdue": "Du schuldest noch **{{amount}}**. 30 % deines Einkommens werden jetzt einbehalten. Zahle innerhalb von {{days}} Tagen zurück, um einen Ausfall zu vermeiden.",
+    "default_title": "Kredit ausgefallen",
+    "default": "Die Bank hat **{{seized}}** von deinen Konten gepfändet und {{written}} abgeschrieben. Du bist 7 Tage lang bankrott.",
+    "matured_title": "Festgeld fällig",
+    "matured": "{{principal}} + **{{interest}}** Zinsen wurden auf dein Bankkonto gezahlt."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "ban_dm": {
+    "title": "Você foi banido do {{bot}}",
+    "description": "Você não pode mais usar os comandos do {{bot}}. Seus dados são mantidos e voltarão a ficar disponíveis se o banimento for retirado.",
+    "reason": "Motivo",
+    "duration": "Duração",
+    "until": "{{date}} ({{relative}})",
+    "permanent": "Permanente",
+    "case": "Caso",
+    "appeal_hint": "Se você acha que foi um erro, pode recorrer uma vez. A equipe vai analisar.",
+    "appeal": "Recorrer",
+    "no_appeal": "Não é possível recorrer deste banimento."
+  },
+  "unban_dm": {
+    "title": "Seu banimento do {{bot}} foi retirado",
+    "description": "Bem-vindo de volta! Você já pode usar todos os comandos.",
+    "reason": "Observação"
+  },
+  "ban_expired_dm": {
+    "title": "Seu banimento do {{bot}} terminou",
+    "description": "Você já pode usar o bot de novo. Por favor, siga as regras. 💚"
+  },
+  "appeal_result_dm": {
+    "accepted_title": "Seu recurso foi aceito",
+    "accepted": "Seu banimento foi retirado. Bem-vindo de volta!",
+    "rejected_title": "Seu recurso foi recusado",
+    "rejected": "A equipe analisou seu recurso e decidiu manter o banimento.",
+    "response": "Resposta da equipe"
+  },
+  "banned_card": {
+    "title": "Você está banido",
+    "description": "Você não pode usar o {{bot}} enquanto estiver banido.",
+    "appeal_hint": "Procure o botão de recurso nas suas DMs ou entre no servidor de suporte."
+  },
+  "appeal_modal": {
+    "title": "Recorrer do banimento #{{id}}",
+    "label": "Por que o banimento deveria ser retirado?",
+    "placeholder": "Explique com sinceridade o que aconteceu…"
+  },
+  "appeal_sent": "Seu recurso foi enviado à equipe. Você receberá a decisão por DM.",
+  "staff": {
+    "ban_title": "Usuário banido",
+    "unban_title": "Usuário desbanido",
+    "appeal_title": "Novo recurso",
+    "user": "Usuário",
+    "moderator": "Moderador",
+    "dm": "DM entregue",
+    "accept": "Aceitar",
+    "reject": "Recusar",
+    "decided": "{{decision}} por {{moderator}}"
+  }
+}
