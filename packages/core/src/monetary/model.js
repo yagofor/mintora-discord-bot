@@ -156,8 +156,9 @@ export function policyRate({ inflation7d, outputGrowth, depositSpread = 0 }, cfg
 }
 
 /**
- * Lowest policy rate that keeps the deposit rate (policy − spread) above
- * inflation by `realFloor` %/day, so saving in the bank never loses value.
+ * Lowest policy rate: inflation plus `realFloor` %/day (plus the deposit
+ * spread). Since 1.2 deposits are capped at the neutral rate (see
+ * `bankRates`), so this floor tightens loans only and never prints money.
  * Uses CPI inflation only: feeding money growth back in would loop, because
  * deposit interest itself is paid out of the treasury into players' money.
  */

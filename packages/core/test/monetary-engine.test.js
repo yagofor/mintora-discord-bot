@@ -74,6 +74,37 @@ describe.skipIf(!dbAvailable())('monetary engine', () => {
     expect(report.activeUsers24h).toBeGreaterThanOrEqual(2);
   });
 
+  it('money in dormant accounts does not move prices; deposits stay at the neutral rate', async () => {
+    const { bankRates, __setMonetaryForTests } = await import('../src/monetary/index.js');
+    const active = await createTestUser();
+    const dormant = await createTestUser();
+    await getDb()
+      .update(users)
+      .set({ lastActiveAt: new Date(Date.now() - 30 * 86_400_000) })
+      .where(eq(users.id, dormant.id));
+    const first = await monetaryTick();
+    expect(first.cpi).toBeCloseTo(100, 6);
+    // a windfall lands on a player who never comes back
+    await getDb().transaction((tx) =>
+      post(tx, [{ from: sys('treasury'), to: wallet(dormant.id), amount: 50_000_000n, type: 'test' }]),
+    );
+    const later = await monetaryTick({ now: new Date(Date.now() + 24 * 3_600_000) });
+    expect(later.cpi).toBeCloseTo(100, 6);
+    expect(active.id).not.toBe(dormant.id);
+    // tightening never raises the deposit rate above neutral
+    __setMonetaryForTests({
+      cpi: 110,
+      policyRate: DEFAULT_SETTINGS.monetary.rateMax,
+      treasury: 1n,
+      totalSupply: 1n,
+    });
+    expect(bankRates().deposit).toBeCloseTo(
+      Math.max(0, DEFAULT_SETTINGS.monetary.neutralRate - DEFAULT_SETTINGS.bank.depositSpread),
+    );
+    expect(bankRates().loanBase).toBeGreaterThan(DEFAULT_SETTINGS.monetary.rateMax);
+    __setMonetaryForTests(null);
+  });
+
   it('wealth tax only hits the richest and burns a share', async () => {
     const rich = await createTestUser();
     const poor = await createTestUser();

@@ -141,9 +141,14 @@ export function bankRates() {
   const state = monetarySnapshot();
   const bankCfg = setting('bank');
   const loanCfg = setting('loans');
+  // Deposit interest is paid by the treasury into players' money, so letting it
+  // climb with inflation printed more money exactly when prices were rising.
+  // Tightening works through loans (interest flows back to the treasury);
+  // deposits are capped at the neutral rate.
+  const depositPolicy = Math.min(state.policyRate, setting('monetary').neutralRate);
   return {
     policy: state.policyRate,
-    deposit: Math.max(0, state.policyRate - bankCfg.depositSpread),
+    deposit: Math.max(0, depositPolicy - bankCfg.depositSpread),
     loanBase: state.policyRate + loanCfg.spread,
   };
 }
@@ -443,11 +448,16 @@ export async function monetaryTick({ now = new Date(), db = getDb() } = {}) {
     const reference = model.referenceSupply(state.genesisSupply, active7d, cfg);
     const referenceSupply = reference > state.referenceSupply ? reference : state.referenceSupply;
 
-    // Players' money: wallets + banks + locked term deposits.
+    // Players' money: wallets + banks + locked term deposits of players who
+    // were active this week. Money parked in dormant accounts does not chase
+    // goods, so it must not move prices (a windfall paid to players who never
+    // came back pushed the CPI up for everyone).
     const held = await one(
       tx,
-      sql`SELECT COALESCE(SUM(balance), 0) AS total FROM accounts
-          WHERE owner_type = 'user' OR (owner_type = 'system' AND owner_id = 'deposits')`,
+      sql`SELECT COALESCE(SUM(a.balance), 0) AS total FROM accounts a
+          LEFT JOIN ${users} u ON a.owner_type = 'user' AND u.id = a.owner_id
+          WHERE (a.owner_type = 'user' AND u.last_active_at > ${new Date(now - 7 * DAY)})
+             OR (a.owner_type = 'system' AND a.owner_id = 'deposits')`,
     );
     const moneyNow = Number(held?.total ?? 0);
     const usePlayers = cfg.moneyDefinition === 'players' && cfg.money;

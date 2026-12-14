@@ -93,7 +93,8 @@ export const DEFAULT_SETTINGS = {
       /** Floor on active players so two people cannot swing the price level. */
       minUsers: 10,
       liquidityElasticity: 0.5,
-      liquidityMin: 0.8,
+      /** Rewards can shrink to half while players hold far more money than prices absorbed. */
+      liquidityMin: 0.5,
       liquidityMax: 1.2,
     },
     population: { baseline: 1000, elasticity: 0.3, maxGrowth: 4 },
