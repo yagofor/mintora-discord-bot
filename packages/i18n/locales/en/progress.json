@@ -311,7 +311,7 @@
     "all_tiers": "All tiers",
     "top": "Season top 10",
     "columns": "Free ┃ Premium · ✅ claimed · 🎁 ready · 🔒 premium only",
-    "prizes_hint": "The top 25 win prizes when the season ends; #1 becomes Season Champion.",
+    "prizes_hint": "The top 25 with at least {{min}} season XP win prizes when the season ends; #1 becomes Season Champion.",
     "claimed": "{{count}} reward(s) claimed!",
     "bought": "Premium pass unlocked for {{price}}.",
     "confirm_title": "Unlock the premium pass?",
@@ -328,7 +328,11 @@
       "deep_sea": "Deep Sea",
       "skyline": "Skyline",
       "harvest": "Harvest"
-    }
+    },
+    "end_title": "Season {{season}} is over!",
+    "end_winner": "{{rank}} {{user}} · {{xp}} XP · {{prize}}",
+    "end_none": "Nobody reached the prize threshold this season.",
+    "end_next": "Season {{season}} has started — climb the ladder with /season."
   },
   "leaderboard": {
     "boards": {
@@ -357,6 +361,27 @@
     "daily": "Claim it with /daily to keep your streak alive.",
     "energy_title": "Your energy is full",
     "energy": "Time for another shift — /work.",
+    "vote_title": "You can vote again",
+    "vote": "Vote on top.gg for coins, energy and your streak — /vote.",
     "footer": "You can turn reminders off in /settings."
+  },
+  "vote": {
+    "title": "Vote for Mintora",
+    "subtitle": "Once every 12 hours on top.gg",
+    "body": "Voting helps Mintora reach new players, and every vote pays you:",
+    "reward": "{{coins}} · +{{energy}} ⚡ · +{{xp}} XP",
+    "crate_next": "Your next vote also drops a {{crate}}.",
+    "weekend": "On top.gg's weekend multiplier, vote rewards are doubled.",
+    "ready": "✅ You can vote now!",
+    "next": "⏳ Next vote {{when}}",
+    "streak": "🔥 Vote streak: **{{streak}}** · vote again before {{when}} to keep it",
+    "streak_none": "🔥 Vote within 36 hours of your last vote to build a streak: +10 % per vote, up to +100 %, and crates every 3rd and 7th vote.",
+    "total": "Total votes: {{total}}",
+    "button": "Vote on top.gg",
+    "notify_title": "Thanks for voting! 💚",
+    "notify": "You received **{{coins}}** and **+{{energy}} ⚡**.",
+    "notify_crate": "Streak bonus: **{{crate}}** was added to your inventory.",
+    "notify_streak": "Vote streak: **{{streak}}** · you can vote again in 12 hours.",
+    "notify_weekend": "Weekend bonus: rewards ×2"
   }
 }

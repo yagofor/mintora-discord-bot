@@ -105,8 +105,8 @@ shards itself (`SHARD_COUNT=auto`).
 pnpm commands:deploy
 ```
 
-- This registers the global commands, localized in seven languages, plus `/admin` in the
-  support server.
+- This registers the global commands, localized in seven languages. Staff work happens in
+  the web panel; there are no staff slash commands.
 - `--dry` only validates the payloads.
 - `--guild <id>` registers the global set in one server instantly, which is handy for
   testing. Global commands can take a while to appear everywhere.
@@ -128,7 +128,7 @@ Set the bot's profile picture and banner in the Developer Portal (Bot tab) from
 ## 6. Set up the support server
 
 1. Make sure `SUPPORT_GUILD_ID` is set and the bot has the permissions above.
-2. In the support server, run `/admin support setup`. It creates or reuses the channels,
+2. Set `SUPPORT_AUTO_SETUP=true` and start the bot. On every start it creates or reuses the channels,
    roles and permanent panels (rules + verification, roles, tickets, command guide) and
    never deletes anything. Re-running it also brings existing channels, categories and
    roles in line with the template (names, topics, order), so a server set up with an
@@ -137,9 +137,9 @@ Set the bot's profile picture and banner in the Developer Portal (Bot tab) from
      (English recommended), the **Global lounges** category has one channel per language
      (visible to that language role), verifying gives members the language role of their
      Discord client, and every panel and news post has a "read in another language" menu.
-   - Set `SUPPORT_AUTO_SETUP=true` to have this happen on start instead.
-3. Run `/admin support automod` to install the AutoMod rules.
-4. Check the result with `/admin support status`.
+3. The same start installs (or refreshes) the native AutoMod rules: slurs, spam, mention
+   spam and invites.
+4. Check the result on the panel's **Support** page.
 
 ## 7. Local development
 

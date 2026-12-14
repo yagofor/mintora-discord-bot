@@ -62,5 +62,9 @@
         }
       }
     }
+  },
+  "vote": {
+    "name": "votar",
+    "description": "Vota por Mintora en top.gg: monedas, energía y cajas de racha"
   }
 }

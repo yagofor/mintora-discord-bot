@@ -238,8 +238,13 @@ export function previewMint(state, amount, cfg) {
 }
 
 /** How far the current supply is below the population-adjusted reference (room for inflation-free expansion). */
-export function expansionRoom({ totalSupply, referenceSupply: ref }, cfg) {
-  const gap = toNumber(ref) - toNumber(totalSupply);
+export function expansionRoom({ totalSupply, referenceSupply: ref, genesisSupply, expanded = 0n }, cfg) {
+  let gap = toNumber(ref) - toNumber(totalSupply);
+  // Only population growth (the reference rising above genesis) may be printed.
+  // Money burned by taxes and sinks also lowers the supply, but refilling that
+  // gap would quietly undo every sink, so it does not count as room.
+  if (genesisSupply !== undefined && genesisSupply !== null)
+    gap = Math.min(gap, toNumber(ref) - toNumber(genesisSupply) - toNumber(expanded));
   if (gap <= 0) return 0n;
   const cap = toNumber(totalSupply) * cfg.expansionWeeklyCap;
   return BigInt(Math.floor(Math.min(gap, cap)));

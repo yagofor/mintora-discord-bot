@@ -224,16 +224,9 @@
     "invites": "Enlaces de invitación",
     "logged": "AutoMod actuó sobre {{user}} · {{rule}}"
   },
-  "admin": {
-    "setup_done": "Servidor de soporte listo",
-    "setup_counts": "{{created}} creados · {{reused}} reutilizados (no se borró nada)",
-    "automod_done": "Reglas de AutoMod",
-    "status_title": "Estado del servidor de soporte",
-    "status_counts": "Canales {{channels}}/{{totalChannels}} · roles {{roles}}/{{totalRoles}}"
-  },
   "errors": {
     "wrong_guild": "Esto solo funciona en el servidor de soporte.",
-    "not_set_up": "El servidor de soporte aún no está configurado (/admin support setup).",
+    "not_set_up": "El servidor de soporte aún no está configurado.",
     "not_found": "Esta publicación ya no está disponible."
   },
   "giveaways": {

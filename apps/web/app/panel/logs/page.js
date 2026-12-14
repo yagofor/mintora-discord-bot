@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { resolveFlagAction } from '@/app/panel/users/[id]/actions.js';
 import { ActionForm } from '@/components/action-form.js';
 import { Pager } from '@/components/pager.js';
-import { Badge, Card, inputClass, PageHeader, Table, Tabs } from '@/components/ui.js';
+import { Badge, Card, Grid, inputClass, PageHeader, Stat, Table, Tabs } from '@/components/ui.js';
 import { pageOf, withParams } from '@/lib/filters.js';
 import { webFormatter } from '@/lib/format.js';
 import { getT } from '@/lib/i18n.js';
@@ -11,7 +11,9 @@ import { can, requireStaff } from '@/lib/session.js';
 
 export const dynamic = 'force-dynamic';
 
-const TABS = ['commands', 'audit', 'errors', 'security'];
+const TABS = ['commands', 'audit', 'votes', 'errors', 'security'];
+const VOTE_STATUSES = ['credited', 'duplicate', 'unknown_user', 'test'];
+const VOTE_TONES = { credited: 'brand', duplicate: 'neutral', unknown_user: 'warning', test: 'info' };
 const PAGE_SIZE = 50;
 const SNOWFLAKE = /^\d{5,22}$/;
 
@@ -49,6 +51,14 @@ export default async function LogsPage({ searchParams }) {
       limit: PAGE_SIZE + 1,
       offset,
     });
+  const voteStatus = VOTE_STATUSES.includes(params.vstatus) ? params.vstatus : undefined;
+  let voteStats = null;
+  let voterNames = {};
+  if (tab === 'votes') {
+    rows = await admin.listVoteLogs({ userId: user, status: voteStatus, limit: PAGE_SIZE + 1, offset });
+    voteStats = await admin.voteSummary();
+    voterNames = await admin.namesFor(rows.map((row) => row.actorId));
+  }
   if (tab === 'errors') rows = await admin.listErrorLogs({ source: text, limit: PAGE_SIZE + 1, offset });
   if (tab === 'security')
     rows = await admin.listSecurityFlags({
@@ -59,7 +69,15 @@ export default async function LogsPage({ searchParams }) {
   const hasMore = rows.length > PAGE_SIZE;
   rows = rows.slice(0, PAGE_SIZE);
   const canResolve = can(member, 'users.ban');
-  const kept = { tab, user, q: text, failed: params.failed, status: params.status, target: params.target };
+  const kept = {
+    tab,
+    user,
+    q: text,
+    failed: params.failed,
+    status: params.status,
+    target: params.target,
+    vstatus: voteStatus,
+  };
 
   return (
     <>
@@ -71,6 +89,20 @@ export default async function LogsPage({ searchParams }) {
           active: key === tab,
         }))}
       />
+      {voteStats ? (
+        <div className="mb-4">
+          <Grid cols={4}>
+            <Stat label={t('panel:logs.votes.day')} value={f.num(voteStats.day)} tone="brand" />
+            <Stat label={t('panel:logs.votes.week')} value={f.num(voteStats.week)} />
+            <Stat label={t('panel:logs.votes.voters')} value={f.num(voteStats.voters)} />
+            <Stat
+              label={t('panel:logs.votes.coins')}
+              value={f.money(voteStats.coinsWeek)}
+              hint={t('panel:logs.votes.total', { count: f.num(voteStats.total) })}
+            />
+          </Grid>
+        </div>
+      ) : null}
       <Card>
         <form method="get" className="mb-4 flex flex-wrap gap-3">
           <input type="hidden" name="tab" value={tab} />
@@ -82,7 +114,21 @@ export default async function LogsPage({ searchParams }) {
               className={`${inputClass} max-w-xs`}
             />
           ) : null}
-          {tab !== 'security' ? (
+          {tab === 'votes' ? (
+            <select
+              name="vstatus"
+              defaultValue={voteStatus ?? ''}
+              className={`${inputClass} w-48`}
+              aria-label={t('panel:common.status')}
+            >
+              <option value="">{t('panel:logs.votes.all')}</option>
+              {VOTE_STATUSES.map((status) => (
+                <option key={status} value={status}>
+                  {t(`panel:logs.votes.status.${status}`)}
+                </option>
+              ))}
+            </select>
+          ) : tab !== 'security' ? (
             <input
               name="q"
               defaultValue={text ?? ''}
@@ -258,6 +304,74 @@ export default async function LogsPage({ searchParams }) {
             ]}
             rows={rows}
             empty={t('panel:common.no_data')}
+          />
+        ) : null}
+
+        {tab === 'votes' ? (
+          <Table
+            rowKey={(row) => row.id}
+            columns={[
+              {
+                key: 'createdAt',
+                label: t('panel:common.date'),
+                render: (row) => <span className="whitespace-nowrap">{f.date(row.createdAt)}</span>,
+              },
+              {
+                key: 'user',
+                label: t('panel:users.user'),
+                render: (row) =>
+                  row.actorId ? (
+                    <Link href={`/panel/users/${row.actorId}`} className="hover:text-brand">
+                      {voterNames[row.actorId] ?? row.actorId}
+                    </Link>
+                  ) : (
+                    '—'
+                  ),
+              },
+              {
+                key: 'status',
+                label: t('panel:common.status'),
+                render: (row) => (
+                  <Badge tone={VOTE_TONES[row.after?.status] ?? 'neutral'}>
+                    {t(`panel:logs.votes.status.${row.after?.status}`, {
+                      defaultValue: row.after?.status ?? '?',
+                    })}
+                  </Badge>
+                ),
+              },
+              {
+                key: 'coins',
+                label: t('panel:logs.votes.reward'),
+                align: 'right',
+                render: (row) => (row.after?.coins ? f.money(BigInt(row.after.coins)) : '—'),
+              },
+              {
+                key: 'streak',
+                label: t('panel:logs.votes.streak'),
+                align: 'right',
+                render: (row) => (row.after?.streak ? `🔥 ${row.after.streak}` : '—'),
+              },
+              {
+                key: 'weight',
+                label: t('panel:logs.votes.weight'),
+                align: 'right',
+                render: (row) => `×${row.after?.weight ?? 1}`,
+              },
+              {
+                key: 'crate',
+                label: t('panel:logs.votes.crate'),
+                render: (row) => <span className="font-mono text-xs">{row.after?.crate ?? '—'}</span>,
+              },
+              {
+                key: 'voteId',
+                label: 'top.gg ID',
+                render: (row) => (
+                  <span className="font-mono text-xs text-muted">{row.after?.voteId ?? '—'}</span>
+                ),
+              },
+            ]}
+            rows={rows}
+            empty={t('panel:logs.votes.empty')}
           />
         ) : null}
 

@@ -1,5 +1,34 @@
 # Değişiklik günlüğü
 
+## 1.2.0 - 2026-12-14
+
+### ✨ Yeni
+
+- **`/oy`:** top.gg'de 12 saatte bir Mintora'ya oy ver; para, enerji ve XP kazan. Oylar seri oluşturur (her oy +%10, en fazla +%100), her 3. ve 7. oyda kasa düşer; top.gg hafta sonu çarpanında ödül ikiye katlanır. İsteğe bağlı **oy hatırlatıcısı** bir sonraki oy açıldığında DM atar (`/oy` veya `/ayarlar`).
+- **Hiçbir para açıklamasız gelmez:** sezon ödülleri, piyango kazancı, ihale ödemeleri ve sen yokken gelen diğer paralar DM ile bildirilir; DM'lerin kapalıysa bir sonraki komutunda sana özel gösterilir.
+- `/enerji` ekranına yenile düğmesi eklendi.
+- **Sunucu duyuruları:** sunucu yöneticileri `/sunucu` ile bir kanal seçerek Mintora güncellemelerini ve sezon sonuçlarını sunucunun dilinde alabilir.
+
+### 🔧 İyileştirmeler
+
+- İş mini oyunlarında yeniden %100 yapılabiliyor: süre hedefleri artık Discord'un tıklama gecikmesini hesaba katıyor (hasat, balıkçılık, ritim ve diğerleri).
+- Envanterden açılan kasanın içinden çıkanlar eşya kartının üzerinde gösteriliyor.
+- Casino'da `hepsi`, cüzdanın tamamını değil koyabileceğin en yüksek bahsi (VIP ve günlük kayıp limiti) kullanır.
+- Mağaza yalnızca alabileceğin miktarları sunar.
+
+### ⚖️ Denge
+
+- Aynı türdeki global bonuslar artık üst üste binmez; tekrar gelen ihale bonusu mevcut bonusun süresini uzatır.
+- İhalenin sunucu çapındaki bonusu için en az 3 katılımcı gerekir.
+- Sezon ödülleri için en az 5.000 sezon XP'si gerekir ve ödüller katılımcı sayısına göre ölçeklenir.
+- Yemek tarifleri daha az XP verir (yemek zaten harcadığından fazla enerji kazandırıyor).
+- Enflasyonu sessizce artıran bir hata düzeltildi.
+
+### 🐛 Düzeltmeler
+
+- Discord bağlantısı anlık koptuğunda bot artık kapanmıyor; ağ hatasından sonra canlı durum / sıralama panoları yeniden gönderilmiyor.
+- Sunucu sıralamalarında boş son sayfalar gösterilmiyor.
+
 ## 1.1.0 - 2026-11-10
 
 ### ✨ Yeni

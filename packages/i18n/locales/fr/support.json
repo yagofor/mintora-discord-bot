@@ -224,16 +224,9 @@
     "invites": "Liens d'invitation",
     "logged": "AutoMod est intervenu sur {{user}} · {{rule}}"
   },
-  "admin": {
-    "setup_done": "Serveur d'aide prêt",
-    "setup_counts": "{{created}} créés · {{reused}} réutilisés (rien n'a été supprimé)",
-    "automod_done": "Règles AutoMod",
-    "status_title": "État du serveur d'aide",
-    "status_counts": "Salons {{channels}}/{{totalChannels}} · rôles {{roles}}/{{totalRoles}}"
-  },
   "errors": {
     "wrong_guild": "Cela ne fonctionne que sur le serveur d'aide.",
-    "not_set_up": "Le serveur d'aide n'est pas encore configuré (/admin support setup).",
+    "not_set_up": "Le serveur d'aide n'est pas encore configuré.",
     "not_found": "Cette publication n'est plus disponible."
   },
   "giveaways": {

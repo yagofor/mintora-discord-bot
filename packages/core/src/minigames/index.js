@@ -10,8 +10,14 @@ import { AUDIT_LABELS, DISEASES, SNIPPETS } from './content.js';
  */
 
 const clamp = (value, lo, hi) => Math.min(hi, Math.max(lo, value));
-/** Faster play → better score, between 0.7 and 1. */
-export const timeFactor = (elapsedMs, targetMs) => clamp(1.1 - elapsedMs / (targetMs * 2), 0.7, 1);
+/**
+ * Time bonus between 0.7 and 1. Finishing within `targetMs` keeps the full
+ * score; slower play loses up to 30 % by 2.5 × the target. Targets include
+ * the Discord round trip of every click (~0.5–1 s), so a fast, accurate
+ * player can actually reach 100 %.
+ */
+export const timeFactor = (elapsedMs, targetMs) =>
+  clamp(1 - (0.3 * Math.max(0, elapsedMs - targetMs)) / (targetMs * 1.5), 0.7, 1);
 
 const DIRECTIONS = ['up', 'right', 'down', 'left'];
 export const ORDER_ITEMS = ['coffee', 'croissant', 'juice', 'donut', 'tea'];
@@ -253,7 +259,7 @@ const harvest = {
   score(state) {
     const total = state.tiles.filter((tile) => tile === 'ripe').length;
     const accuracy = clamp((state.picked.length - 0.5 * state.wrong.length) / total, 0, 1);
-    return accuracy * timeFactor((state.endedAt ?? 0) - (state.startedAt ?? 0), total * 900);
+    return accuracy * timeFactor((state.endedAt ?? 0) - (state.startedAt ?? 0), total * 1200);
   },
 };
 
@@ -278,7 +284,8 @@ const fishing = {
     if (state.phase !== 'done') return 0;
     if (state.early) return 0.1;
     const reaction = state.reelAt - state.biteAt;
-    return clamp(1 - (reaction - 450) / 2600, 0.1, 1);
+    // the bite has to reach Discord and the click come back (~1 s round trip)
+    return clamp(1 - (reaction - 1200) / 2600, 0.1, 1);
   },
 };
 

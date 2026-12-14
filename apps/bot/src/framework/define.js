@@ -43,7 +43,7 @@ export const o = {
   attachment: option(OptionType.Attachment),
   /**
    * Amount option accepting "1.5k", "all", "50%" — parsed with parseAmount.
-   * Autocompletes All / Half / 25 % of `amountSource` ('wallet' | 'bank' | 'none').
+   * Autocompletes All / Half / 25 % of `amountSource` ('wallet' | 'bank' | 'casino' | 'none').
    */
   amount: (name = 'amount', extra = {}) => ({
     type: OptionType.String,

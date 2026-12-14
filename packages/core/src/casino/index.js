@@ -15,7 +15,15 @@ import { assertBet, assertCasinoUnlocked } from './limits.js';
 import { logRound, settlementLegs } from './settle.js';
 
 export * as casinoGames from './games.js';
-export { casinoLimits, lossToday, maxBetFor, minBet, setCasinoLimits, vipTier } from './limits.js';
+export {
+  casinoLimits,
+  effectiveLossLimit,
+  lossToday,
+  maxBetFor,
+  minBet,
+  setCasinoLimits,
+  vipTier,
+} from './limits.js';
 
 /**
  * House games. Every round draws its randomness from the player's provably

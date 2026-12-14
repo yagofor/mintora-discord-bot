@@ -293,9 +293,10 @@
     "deliver": "Deliver {{item}}",
     "delivered": "Delivered {{item}}.",
     "fulfilled": "Contract fulfilled! Rewards are paid out and a server-wide bonus is active for 24h.",
+    "fulfilled_solo": "Contract fulfilled! Rewards are paid out. Fewer than {{min}} players took part, so no server-wide bonus this time.",
     "none": "No active contracts right now. New ones arrive every few hours.",
     "closed": "This contract is closed.",
-    "footer": "Fulfilled contracts unlock a 24h bonus for everyone",
+    "footer": "Contracts fulfilled by at least {{min}} players unlock a 24h bonus for everyone",
     "buffs": {
       "work_bonus": "+10% wages",
       "double_xp": "+50% XP",

@@ -3,7 +3,11 @@
  * margin rewards players who invest time and energy.
  * `fee` is real (CPI 100) and goes to the treasury.
  */
-const r = (key, output, qty, inputs, { energy = 2, fee = 5, level = 3, xp = 6, category } = {}) => ({
+/**
+ * Food recipes give back more energy than they cost, so cooking is an energy
+ * loop; their default XP is kept low (3) so the loop cannot farm levels.
+ */
+const r = (key, output, qty, inputs, { energy = 2, fee = 5, level = 3, xp, category } = {}) => ({
   key,
   output,
   qty,
@@ -11,7 +15,7 @@ const r = (key, output, qty, inputs, { energy = 2, fee = 5, level = 3, xp = 6, c
   energy,
   fee,
   level,
-  xp,
+  xp: xp ?? (category === 'food' ? 3 : 6),
   category,
 });
 

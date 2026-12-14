@@ -311,7 +311,7 @@
     "all_tiers": "Todos los niveles",
     "top": "Top 10 de la temporada",
     "columns": "Gratis ┃ Premium · ✅ reclamado · 🎁 listo · 🔒 solo premium",
-    "prizes_hint": "Los 25 mejores ganan premios al terminar la temporada; el n.º 1 se convierte en Campeón de temporada.",
+    "prizes_hint": "Los 25 mejores con al menos {{min}} XP de temporada ganan premios al terminar la temporada; el n.º 1 se convierte en Campeón de temporada.",
     "claimed": "¡{{count}} recompensa(s) reclamada(s)!",
     "bought": "Pase premium desbloqueado por {{price}}.",
     "confirm_title": "¿Desbloquear el pase premium?",
@@ -328,7 +328,11 @@
       "deep_sea": "Mar profundo",
       "skyline": "Rascacielos",
       "harvest": "Cosecha"
-    }
+    },
+    "end_title": "¡La temporada {{season}} ha terminado!",
+    "end_winner": "{{rank}} {{user}} · {{xp}} XP · {{prize}}",
+    "end_none": "Nadie alcanzó el umbral de premios esta temporada.",
+    "end_next": "Ha empezado la temporada {{season}}: escala con /temporada."
   },
   "leaderboard": {
     "boards": {
@@ -357,6 +361,27 @@
     "daily": "Reclámala con /daily para mantener tu racha.",
     "energy_title": "Tienes la energía al máximo",
     "energy": "Hora de otro turno: /work.",
+    "vote_title": "Ya puedes volver a votar",
+    "vote": "Vota en top.gg por monedas, energía y tu racha — /vote.",
     "footer": "Puedes desactivar los recordatorios en /settings."
+  },
+  "vote": {
+    "title": "Vota por Mintora",
+    "subtitle": "Una vez cada 12 horas en top.gg",
+    "body": "Votar ayuda a Mintora a llegar a nuevos jugadores, y cada voto te da:",
+    "reward": "{{coins}} · +{{energy}} ⚡ · +{{xp}} XP",
+    "crate_next": "Tu próximo voto también da una {{crate}}.",
+    "weekend": "Con el multiplicador de fin de semana de top.gg, las recompensas se duplican.",
+    "ready": "✅ ¡Ya puedes votar!",
+    "next": "⏳ Próximo voto {{when}}",
+    "streak": "🔥 Racha de votos: **{{streak}}** · vota de nuevo antes de {{when}} para mantenerla",
+    "streak_none": "🔥 Vota dentro de las 36 horas de tu último voto para crear una racha: +10 % por voto, hasta +100 %, y cajas cada 3.º y 7.º voto.",
+    "total": "Votos totales: {{total}}",
+    "button": "Votar en top.gg",
+    "notify_title": "¡Gracias por votar! 💚",
+    "notify": "Recibiste **{{coins}}** y **+{{energy}} ⚡**.",
+    "notify_crate": "Bonus de racha: se añadió **{{crate}}** a tu inventario.",
+    "notify_streak": "Racha de votos: **{{streak}}** · puedes volver a votar en 12 horas.",
+    "notify_weekend": "Bonus de fin de semana: recompensas ×2"
   }
 }

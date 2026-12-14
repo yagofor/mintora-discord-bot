@@ -1,4 +1,10 @@
-import { activeContracts, contributionsOf, deliver, topContributors } from '@mintora/core/contracts/index.js';
+import {
+  activeContracts,
+  contributionsOf,
+  deliver,
+  MIN_BUFF_CONTRIBUTORS,
+  topContributors,
+} from '@mintora/core/contracts/index.js';
 import { countItem, getItem, itemLabel } from '@mintora/core/items/index.js';
 import { alert, button, card, view } from '@mintora/discord-ui';
 import { defineCommand } from '../../framework/define.js';
@@ -45,7 +51,7 @@ export async function contractsView(ctx) {
         ? blocks.flatMap((block, index) => (index ? ['---', block] : [block]))
         : [t('work:contracts.none')],
       rows: [[...buttons, button({ id: ctx.id('refresh'), emoji: '🔄' })]],
-      footer: economyFooter(ctx, t('work:contracts.footer')),
+      footer: economyFooter(ctx, t('work:contracts.footer', { min: MIN_BUFF_CONTRIBUTORS })),
     }),
   );
 }
@@ -77,7 +83,14 @@ export default defineCommand({
           item: itemLabel(getItem(result.contract.itemKey), ctx.t, result.amount),
         }),
       ];
-      if (result.settlement) lines.push(`🎉 ${ctx.t('work:contracts.fulfilled')}`);
+      if (result.settlement)
+        lines.push(
+          `🎉 ${
+            result.settlement.payouts.length >= MIN_BUFF_CONTRIBUTORS
+              ? ctx.t('work:contracts.fulfilled')
+              : ctx.t('work:contracts.fulfilled_solo', { min: MIN_BUFF_CONTRIBUTORS })
+          }`,
+        );
       return ctx.followUp(
         view(
           alert(

@@ -293,9 +293,10 @@
     "deliver": "Entregar {{item}}",
     "delivered": "{{item}} entregue.",
     "fulfilled": "Contrato cumprido! As recompensas foram pagas e um bônus para o servidor todo fica ativo por 24 h.",
+    "fulfilled_solo": "Contrato cumprido! As recompensas foram pagas. Menos de {{min}} jogadores participaram, então desta vez não há bônus para o servidor.",
     "none": "Nenhum contrato ativo agora. Chegam novos a cada poucas horas.",
     "closed": "Este contrato está encerrado.",
-    "footer": "Contratos cumpridos liberam um bônus de 24 h para todo mundo",
+    "footer": "Contratos cumpridos por pelo menos {{min}} jogadores liberam um bônus de 24 h para todo mundo",
     "buffs": {
       "work_bonus": "+10% nos salários",
       "double_xp": "+50% de XP",

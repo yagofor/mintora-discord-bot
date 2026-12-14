@@ -10,9 +10,12 @@ import { energyOf, userLocale } from '../users/index.js';
  * One pending reminder per kind and user; the worker delivers due ones and
  * skips reminders that no longer apply.
  */
-export const REMINDER_KINDS = Object.freeze(['daily', 'energy']);
+export const REMINDER_KINDS = Object.freeze(['daily', 'energy', 'vote']);
 
 export const remindersEnabled = (user) => user?.settings?.reminders === true;
+/** Vote reminders have their own opt-in (toggled in /vote or /settings). */
+export const reminderEnabled = (user, kind) =>
+  kind === 'vote' ? user?.settings?.voteReminders === true : remindersEnabled(user);
 
 export async function scheduleReminder(executor, userId, kind, dueAt, meta = {}) {
   if (!REMINDER_KINDS.includes(kind) || !dueAt) return null;
@@ -21,7 +24,7 @@ export async function scheduleReminder(executor, userId, kind, dueAt, meta = {})
     .select({ settings: users.settings })
     .from(users)
     .where(eq(users.id, String(userId)));
-  if (!remindersEnabled(user)) return null;
+  if (!reminderEnabled(user, kind)) return null;
   const [row] = await db
     .insert(reminders)
     .values({ userId: String(userId), kind, dueAt, meta })
@@ -43,9 +46,13 @@ export async function cancelReminder(executor, userId, kind) {
 
 /** Still relevant? (the user may have claimed / spent energy meanwhile) */
 function stillDue(user, reminder, now) {
-  if (!remindersEnabled(user)) return false;
+  if (!reminderEnabled(user, reminder.kind)) return false;
   if (reminder.kind === 'daily') return !user.lastDailyAt || now - user.lastDailyAt >= DAILY_COOLDOWN;
   if (reminder.kind === 'energy') return energyOf(user, now).energy >= user.energyMax;
+  if (reminder.kind === 'vote') {
+    const lastAt = user.flags?.vote?.lastAt ? new Date(user.flags.vote.lastAt) : null;
+    return !lastAt || now - lastAt >= 12 * 3_600_000;
+  }
   return true;
 }
 

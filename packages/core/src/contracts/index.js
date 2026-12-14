@@ -42,6 +42,8 @@ export const BUFFS = Object.freeze([
 ]);
 
 const DURATION_MS = 6 * 3_600_000;
+/** Contributors a fulfilled contract needs before it unlocks its global buff. */
+export const MIN_BUFF_CONTRIBUTORS = 3;
 const ACTIVE_CONTRACTS = 3;
 const PREMIUM = 1.8;
 
@@ -189,24 +191,31 @@ export async function deliver({ userId, contractId, qty, operationId }) {
 
 async function afterFulfilled(contract, settlement) {
   const buff = contract.buff ?? BUFFS[0];
-  await startEffect({
-    kind: buff.kind,
-    multiplier: buff.multiplier,
-    durationMs: 24 * 3_600_000,
-    source: `contract:${contract.id}`,
-  });
-  await createNews(null, {
-    kind: 'contract',
-    headlineKey: 'news:contract_done',
-    params: { item: contract.itemKey },
-    data: {
-      item: contract.itemKey,
-      participants: settlement.payouts.length,
-      buff: buff.kind,
+  // The server-wide bonus is a community reward: one player filling a
+  // contract alone still gets paid, but does not switch on a global buff.
+  const community = settlement.payouts.length >= MIN_BUFF_CONTRIBUTORS;
+  if (community)
+    await startEffect({
+      kind: buff.kind,
       multiplier: buff.multiplier,
-    },
-    ttlHours: 24,
-  });
+      durationMs: 24 * 3_600_000,
+      source: `contract:${contract.id}`,
+      extend: true,
+    });
+  // the news story announces the global bonus, so solo contracts stay quiet
+  if (community)
+    await createNews(null, {
+      kind: 'contract',
+      headlineKey: 'news:contract_done',
+      params: { item: contract.itemKey },
+      data: {
+        item: contract.itemKey,
+        participants: settlement.payouts.length,
+        buff: buff.kind,
+        multiplier: buff.multiplier,
+      },
+      ttlHours: 24,
+    });
   for (const payout of settlement.payouts) {
     await notify('contract_payout', {
       userId: payout.user.id,

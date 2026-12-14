@@ -6,6 +6,7 @@
   "auto": "Automático (idioma do Discord)",
   "dm_transfers": "DMs de transferências",
   "reminders": "Lembretes",
+  "vote_reminders": "Lembretes de voto",
   "hide_leaderboard": "Esconder nos rankings",
   "passive": "Modo passivo",
   "passive_hint": "O modo passivo protege você de roubos, mas você também não pode roubar ninguém. Trocar de modo tem espera de 24 h.",
@@ -18,7 +19,7 @@
     "modules_placeholder": "Desativar recursos neste servidor…",
     "all_enabled": "Tudo ativado",
     "announcements": "Canal de anúncios",
-    "announcements_placeholder": "Canal para os anúncios do Mintora…",
+    "announcements_placeholder": "Canal para novidades do Mintora e resultados da temporada…",
     "leaderboard": "Ranking do servidor",
     "hint": "A economia é global: estas opções só mudam como o Mintora funciona neste servidor."
   },

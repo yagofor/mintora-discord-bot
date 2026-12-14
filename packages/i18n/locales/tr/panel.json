@@ -548,6 +548,7 @@
     "tabs": {
       "commands": "Komutlar",
       "audit": "Denetim kaydı",
+      "votes": "Oylar",
       "errors": "Hatalar",
       "security": "Güvenlik"
     },
@@ -586,6 +587,25 @@
       "human_check": "İnsan kontrolü başarısız",
       "rate_limit": "Hız sınırı kötüye kullanımı",
       "suspicious_win": "Şüpheli kazanç"
+    },
+    "votes": {
+      "day": "Oy · 24 saat",
+      "week": "Oy · 7 gün",
+      "voters": "Oy veren · 7 gün",
+      "coins": "Oy ödülleri · 7 gün",
+      "total": "Toplam {{count}} oy kredilendi",
+      "all": "Tüm durumlar",
+      "reward": "Ödül",
+      "streak": "Seri",
+      "weight": "Ağırlık",
+      "crate": "Kasa",
+      "empty": "Henüz top.gg oyu yok.",
+      "status": {
+        "credited": "Kredilendi",
+        "duplicate": "Tekrar",
+        "unknown_user": "Bilinmeyen oyuncu",
+        "test": "Test"
+      }
     }
   },
   "moderation": {
@@ -747,7 +767,7 @@
     "automation_hint": "Otomatik etkinlik ve çekilişler yalnızca aktif saatlerde çalışır.",
     "channels": "Kanallar",
     "roles": "Roller",
-    "run_setup": "Oluşturmak için destek sunucusunda /admin support setup komutunu çalıştır.",
+    "run_setup": "Bot SUPPORT_AUTO_SETUP=true ile başlarken bunları oluşturur (botu yeniden başlat).",
     "tickets": "Açık ticket'lar ({{count}})",
     "category": "Kategori",
     "subject": "Konu",

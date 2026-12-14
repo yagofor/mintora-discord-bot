@@ -62,5 +62,9 @@
         }
       }
     }
+  },
+  "vote": {
+    "name": "votar",
+    "description": "Vote no Mintora no top.gg: moedas, energia e caixas de sequência"
   }
 }

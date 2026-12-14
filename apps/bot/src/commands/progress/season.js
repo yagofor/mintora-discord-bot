@@ -1,4 +1,9 @@
-import { SEASON_TIERS, SEASON_XP_PER_TIER, tierRewards } from '@mintora/core/content/season.js';
+import {
+  SEASON_PRIZE_MIN_XP,
+  SEASON_TIERS,
+  SEASON_XP_PER_TIER,
+  tierRewards,
+} from '@mintora/core/content/season.js';
 import { buyPremium, claimSeasonRewards, seasonStatus, seasonTop } from '@mintora/core/progression/season.js';
 import { alert, button, card, paginationRow, view } from '@mintora/discord-ui';
 import { defineCommand } from '../../framework/define.js';
@@ -118,7 +123,7 @@ async function topView(ctx) {
       accent: 'level',
       icon: '🏆',
       title: t('progress:season.top'),
-      subtitle: t('progress:season.prizes_hint'),
+      subtitle: t('progress:season.prizes_hint', { min: ctx.f.num(SEASON_PRIZE_MIN_XP) }),
       body: [lines.join('\n')],
       rows: [[button({ id: ctx.id('home'), label: t('common:back'), emoji: '↩️' })]],
     }),

@@ -6,6 +6,7 @@
   "auto": "Automatisch (Discord-Sprache)",
   "dm_transfers": "Überweisungs-DMs",
   "reminders": "Erinnerungen",
+  "vote_reminders": "Abstimmungs-Erinnerungen",
   "hide_leaderboard": "In Ranglisten verbergen",
   "passive": "Passivmodus",
   "passive_hint": "Der Passivmodus schützt dich vor Überfällen, aber du kannst selbst niemanden ausrauben. Ein Wechsel hat 24 h Abklingzeit.",
@@ -18,7 +19,7 @@
     "modules_placeholder": "Funktionen auf diesem Server deaktivieren…",
     "all_enabled": "Alles aktiviert",
     "announcements": "Ankündigungskanal",
-    "announcements_placeholder": "Kanal für Mintora-Ankündigungen…",
+    "announcements_placeholder": "Kanal für Mintora-Updates und Saisonergebnisse…",
     "leaderboard": "Server-Rangliste",
     "hint": "Die Wirtschaft ist global: Diese Optionen ändern nur, wie sich Mintora auf diesem Server verhält."
   },

@@ -27,6 +27,7 @@ import {
   stockHoldings,
   supplyEvents,
   tickets,
+  transactions,
   userAchievements,
   userBusinesses,
   userPets,
@@ -674,4 +675,47 @@ export async function bansByIds(ids) {
   if (!unique.length) return {};
   const list = await getDb().select().from(bans).where(inArray(bans.id, unique));
   return Object.fromEntries(list.map((row) => [row.id, row]));
+}
+
+/* ───────────────────────────── top.gg votes ───────────────────────────── */
+
+const VOTE_ACTION = 'topgg.vote';
+
+/** Webhook deliveries from top.gg (credited, duplicate, unknown player, test). */
+export async function listVoteLogs({ userId, status, limit = 50, offset = 0 } = {}) {
+  const filters = [eq(auditLogs.action, VOTE_ACTION)];
+  if (userId) filters.push(eq(auditLogs.actorId, String(userId)));
+  if (status) filters.push(sql`${auditLogs.after}->>'status' = ${String(status)}`);
+  return getDb()
+    .select()
+    .from(auditLogs)
+    .where(and(...filters))
+    .orderBy(desc(auditLogs.id))
+    .limit(clampLimit(limit))
+    .offset(Math.max(0, offset));
+}
+
+/** Vote counters for the panel: last 24 h / 7 days, voters and coins paid. */
+export async function voteSummary() {
+  const [row] = await rows(
+    getDb(),
+    sql`SELECT
+          COUNT(*) FILTER (WHERE created_at > now() - interval '24 hours') AS day,
+          COUNT(*) FILTER (WHERE created_at > now() - interval '7 days') AS week,
+          COUNT(DISTINCT actor_id) FILTER (WHERE created_at > now() - interval '7 days') AS voters,
+          COUNT(*) AS total
+        FROM ${auditLogs} WHERE action = ${VOTE_ACTION} AND after->>'status' = 'credited'`,
+  );
+  const [paid] = await rows(
+    getDb(),
+    sql`SELECT COALESCE(SUM(amount), 0) AS coins FROM ${transactions}
+        WHERE type = 'vote_reward' AND created_at > now() - interval '7 days'`,
+  );
+  return {
+    day: Number(row?.day ?? 0),
+    week: Number(row?.week ?? 0),
+    voters: Number(row?.voters ?? 0),
+    total: Number(row?.total ?? 0),
+    coinsWeek: BigInt(paid?.coins ?? 0),
+  };
 }

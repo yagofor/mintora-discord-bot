@@ -62,5 +62,9 @@
         }
       }
     }
+  },
+  "vote": {
+    "name": "vote",
+    "description": "Vote for Mintora on top.gg: coins, energy and streak crates"
   }
 }

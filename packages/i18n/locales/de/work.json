@@ -293,9 +293,10 @@
     "deliver": "{{item}} liefern",
     "delivered": "{{item}} geliefert.",
     "fulfilled": "Auftrag erfüllt! Die Belohnungen sind ausgezahlt und 24 h lang gilt ein serverweiter Bonus.",
+    "fulfilled_solo": "Auftrag erfüllt! Die Belohnungen sind ausgezahlt. Weniger als {{min}} Spieler haben mitgemacht, daher diesmal kein serverweiter Bonus.",
     "none": "Gerade gibt es keine aktiven Aufträge. Alle paar Stunden kommen neue.",
     "closed": "Dieser Auftrag ist abgeschlossen.",
-    "footer": "Erfüllte Aufträge schalten für alle einen 24-h-Bonus frei",
+    "footer": "Von mindestens {{min}} Spielern erfüllte Aufträge schalten für alle einen 24-h-Bonus frei",
     "buffs": {
       "work_bonus": "+10 % Lohn",
       "double_xp": "+50 % XP",

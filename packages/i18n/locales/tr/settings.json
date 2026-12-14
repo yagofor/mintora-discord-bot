@@ -6,6 +6,7 @@
   "auto": "Otomatik (Discord dili)",
   "dm_transfers": "Transfer DM'leri",
   "reminders": "Hatırlatıcılar",
+  "vote_reminders": "Oy hatırlatıcısı",
   "hide_leaderboard": "Sıralamada gizlen",
   "passive": "Pasif mod",
   "passive_hint": "Pasif mod seni soygunlardan korur ama sen de kimseyi soyamazsın. Değiştirmenin 24 saatlik bekleme süresi var.",
@@ -18,7 +19,7 @@
     "modules_placeholder": "Bu sunucuda özellikleri kapat…",
     "all_enabled": "Hepsi açık",
     "announcements": "Duyuru kanalı",
-    "announcements_placeholder": "Mintora duyuruları için kanal…",
+    "announcements_placeholder": "Mintora güncellemeleri ve sezon sonuçları için kanal…",
     "leaderboard": "Sunucu sıralaması",
     "hint": "Ekonomi globaldir: bu seçenekler sadece Mintora'nın bu sunucudaki davranışını değiştirir."
   },

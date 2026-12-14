@@ -293,9 +293,10 @@
     "deliver": "Livrer {{item}}",
     "delivered": "{{item}} livré.",
     "fulfilled": "Contrat rempli ! Les récompenses sont versées et un bonus pour tout le serveur est actif pendant 24 h.",
+    "fulfilled_solo": "Contrat rempli ! Les récompenses sont versées. Moins de {{min}} joueurs ont participé : pas de bonus pour tout le serveur cette fois.",
     "none": "Aucun contrat actif pour le moment. De nouveaux arrivent toutes les quelques heures.",
     "closed": "Ce contrat est clos.",
-    "footer": "Les contrats remplis débloquent un bonus de 24 h pour tout le monde",
+    "footer": "Les contrats remplis par au moins {{min}} joueurs débloquent un bonus de 24 h pour tout le monde",
     "buffs": {
       "work_bonus": "+10 % de salaire",
       "double_xp": "+50 % d'XP",

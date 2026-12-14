@@ -634,7 +634,12 @@ export async function computeGini(db = getDb()) {
 export async function checkExpansion({ db = getDb() } = {}) {
   const cfg = setting('monetary');
   const state = await getMonetaryState(db, { fresh: true });
-  const room = model.expansionRoom(state, cfg);
+  const [{ expanded } = { expanded: 0 }] = (
+    await db.execute(
+      sql`SELECT COALESCE(SUM(amount), 0)::text AS expanded FROM ${supplyEvents} WHERE kind = 'expansion'`,
+    )
+  ).rows;
+  const room = model.expansionRoom({ ...state, expanded: BigInt(expanded ?? 0) }, cfg);
   if (room <= 0n) return null;
   if (cfg.autoExpansion) {
     return mint({ amount: room, reason: 'population growth', kind: 'expansion', source: 'worker' });

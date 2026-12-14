@@ -3,7 +3,7 @@
 ## Staff roles
 
 Owners are the Discord IDs in `OWNER_IDS` and have every right. Other staff are managed
-with `/admin staff set|remove|list` or on the panel's **Staff** page.
+on the panel's **Staff** page.
 
 | Role        | Permissions                                                         |
 | ----------- | ------------------------------------------------------------------- |
@@ -17,27 +17,13 @@ with `/admin staff set|remove|list` or on the panel's **Staff** page.
 Every staff action, in Discord or in the panel, is written to the append-only audit log
 (**Logs → Audit**).
 
-## `/admin` commands (support server only)
+## Staff tools
 
-`/admin` is registered only in `SUPPORT_GUILD_ID`. Every subcommand checks the role above.
-
-| Command                                                       | What it does                                                                                                                                                  |
-| ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `user ban <user> <reason> [duration] [evidence] [appealable]` | Bans the user from the bot. They get a DM with the reason, the duration, a case number and an **Appeal** button. If their DMs are closed, the panel flags it. |
-| `user unban <user> [reason]`                                  | Lifts the ban and DMs the user.                                                                                                                               |
-| `user info <user>`                                            | Profile, balances and moderation history.                                                                                                                     |
-| `user freeze <user> <frozen>`                                 | Freezes all of the user's money movements.                                                                                                                    |
-| `economy mint <amount> <reason>`                              | Prints money into the treasury after a cost preview. The reason is public.                                                                                    |
-| `economy burn <amount> [reason]`                              | Destroys treasury money.                                                                                                                                      |
-| `economy status`                                              | Ledger audit and central bank state.                                                                                                                          |
-| `guild blacklist <id> [reason]` / `unblacklist <id>`          | Blocks a server; the bot leaves it.                                                                                                                           |
-| `system maintenance <enabled> [message]`                      | Maintenance mode: every economy command answers with the message.                                                                                             |
-| `staff set/remove/list`                                       | Manages staff roles.                                                                                                                                          |
-| `support setup`                                               | Creates or repairs the support server's channels, roles and panels. Idempotent; it never deletes anything.                                                    |
-| `support automod`                                             | Installs the native AutoMod rules (slurs, spam, mention spam, invites).                                                                                       |
-| `support status`                                              | Shows what is configured and what is missing.                                                                                                                 |
-| `event start <type>` / `event end`                            | Starts or ends a live event: trivia, quick math, treasure chest, boss fight, market prediction, live auction, word hunt or a global bonus.                    |
-| `giveaway start/end/reroll`                                   | Manual giveaways. Prizes come from the events budget.                                                                                                         |
+Every staff action runs in the web panel; the bot has no staff slash commands. Bans and
+unbans (with a DM, case number and **Appeal** button), freezing, printing and burning
+money, the server blacklist, maintenance mode, live events, giveaways and staff roles all
+live on the panel pages below. The support server's channels, roles, panels and AutoMod
+rules are created or refreshed every time the bot starts with `SUPPORT_AUTO_SETUP=true`.
 
 Automatic giveaways and events run without staff. The worker plans them during active
 hours in `TIMEZONE`.

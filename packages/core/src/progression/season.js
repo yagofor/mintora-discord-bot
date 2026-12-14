@@ -1,8 +1,10 @@
 import { seasonProgress, seasons, users } from '@mintora/db';
-import { and, count, desc, eq, gt, sql } from 'drizzle-orm';
+import { and, count, desc, eq, gt, gte, sql } from 'drizzle-orm';
 import {
   prizeFor,
+  prizeScale,
   SEASON_DAYS,
+  SEASON_PRIZE_MIN_XP,
   SEASON_THEMES,
   SEASON_TIERS,
   SEASON_XP_PER_TIER,
@@ -180,6 +182,15 @@ export async function buyPremium({ userId, operationId, db = getDb() }) {
   });
 }
 
+/** Players who reached the prize threshold this season. */
+async function countQualified(tx, seasonId) {
+  const [row] = await tx
+    .select({ n: sql`COUNT(*)::int` })
+    .from(seasonProgress)
+    .where(and(eq(seasonProgress.seasonId, seasonId), gte(seasonProgress.xp, SEASON_PRIZE_MIN_XP)));
+  return Number(row?.n ?? 0);
+}
+
 async function grantReward(tx, userId, value) {
   const granted = { coins: 0n, items: [], titles: [], badges: [] };
   if (value.coins) {
@@ -261,11 +272,16 @@ export async function rolloverSeason({ db = getDb(), now = new Date() } = {}) {
     if (!season) return { opened: await ensureSeason(tx, now), closed: null };
     if (season.endsAt > now) return null;
     const top = await seasonTop(tx, season.id, 25);
+    const qualified = top.filter((entry) => Number(entry.xp) >= SEASON_PRIZE_MIN_XP);
+    const scale = prizeScale(await countQualified(tx, season.id));
     const winners = [];
-    for (const [index, entry] of top.entries()) {
+    for (const [index, entry] of qualified.entries()) {
       const prize = prizeFor(index + 1);
-      if (!prize || entry.xp <= 0) continue;
-      const granted = await grantReward(tx, entry.userId, prize);
+      if (!prize) continue;
+      const granted = await grantReward(tx, entry.userId, {
+        ...prize,
+        coins: prize.coins ? Math.round(prize.coins * scale) : undefined,
+      });
       winners.push({
         rank: index + 1,
         userId: entry.userId,
@@ -280,7 +296,8 @@ export async function rolloverSeason({ db = getDb(), now = new Date() } = {}) {
   });
   if (result?.closed) {
     __resetSeasonCache();
-    for (const winner of result.winners.slice(0, 10)) {
+    // every prize winner is told by DM — money never appears unexplained
+    for (const winner of result.winners) {
       const [user] = await db.select().from(users).where(eq(users.id, winner.userId));
       await notify('season_prize', {
         userId: winner.userId,

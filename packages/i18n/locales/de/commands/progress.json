@@ -62,5 +62,9 @@
         }
       }
     }
+  },
+  "vote": {
+    "name": "abstimmen",
+    "description": "Stimme auf top.gg für Mintora ab: Münzen, Energie und Serienkisten"
   }
 }

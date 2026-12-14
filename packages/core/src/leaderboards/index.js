@@ -173,9 +173,13 @@ export async function leaderboardPage(
   const offset = (Math.max(1, page) - 1) * PAGE_SIZE;
   if (scope === 'server' && guildId) {
     const entries = await computeBoard(board, { db, guildId, limit: PAGE_SIZE, offset });
+    // count only ranked players (value > 0) so the last pages are never empty
+    const source = await boardSource(board, db);
     const [{ total }] = await rows(
       db,
-      sql`SELECT COUNT(*)::int AS total FROM guild_users g JOIN users u ON u.id = g.user_id WHERE g.guild_id = ${String(guildId)} AND ${visible}`,
+      sql`SELECT COUNT(*)::int AS total FROM users u
+          JOIN guild_users g ON g.user_id = u.id AND g.guild_id = ${String(guildId)} ${source.join ?? sql``}
+          WHERE ${visible} AND ${source.value} > 0`,
     );
     return {
       entries,

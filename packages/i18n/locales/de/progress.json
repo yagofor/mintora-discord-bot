@@ -311,7 +311,7 @@
     "all_tiers": "Alle Stufen",
     "top": "Saison-Top-10",
     "columns": "Gratis ┃ Premium · ✅ abgeholt · 🎁 bereit · 🔒 nur Premium",
-    "prizes_hint": "Die Top 25 gewinnen am Saisonende Preise; Platz 1 wird Saisonchampion.",
+    "prizes_hint": "Die Top 25 mit mindestens {{min}} Saison-XP gewinnen am Saisonende Preise; Platz 1 wird Saisonchampion.",
     "claimed": "{{count}} Belohnung(en) abgeholt!",
     "bought": "Premium-Pass für {{price}} freigeschaltet.",
     "confirm_title": "Premium-Pass freischalten?",
@@ -328,7 +328,11 @@
       "deep_sea": "Tiefsee",
       "skyline": "Skyline",
       "harvest": "Ernte"
-    }
+    },
+    "end_title": "Saison {{season}} ist vorbei!",
+    "end_winner": "{{rank}} {{user}} · {{xp}} XP · {{prize}}",
+    "end_none": "In dieser Saison hat niemand die Preisschwelle erreicht.",
+    "end_next": "Saison {{season}} hat begonnen — steig mit /saison auf."
   },
   "leaderboard": {
     "boards": {
@@ -357,6 +361,27 @@
     "daily": "Hol sie mit /daily ab, damit deine Serie nicht reißt.",
     "energy_title": "Deine Energie ist voll",
     "energy": "Zeit für die nächste Schicht — /work.",
+    "vote_title": "Du kannst wieder abstimmen",
+    "vote": "Stimme auf top.gg für Münzen, Energie und deine Serie ab — /vote.",
     "footer": "Erinnerungen kannst du in /settings abschalten."
+  },
+  "vote": {
+    "title": "Stimme für Mintora ab",
+    "subtitle": "Alle 12 Stunden auf top.gg",
+    "body": "Abstimmen hilft Mintora, neue Spieler zu erreichen, und jede Stimme bringt dir:",
+    "reward": "{{coins}} · +{{energy}} ⚡ · +{{xp}} XP",
+    "crate_next": "Deine nächste Stimme bringt außerdem eine {{crate}}.",
+    "weekend": "Beim Wochenend-Multiplikator von top.gg werden die Belohnungen verdoppelt.",
+    "ready": "✅ Du kannst jetzt abstimmen!",
+    "next": "⏳ Nächste Stimme {{when}}",
+    "streak": "🔥 Abstimmungsserie: **{{streak}}** · stimme vor {{when}} erneut ab, um sie zu halten",
+    "streak_none": "🔥 Stimme innerhalb von 36 Stunden nach deiner letzten Stimme ab, um eine Serie aufzubauen: +10 % pro Stimme, bis zu +100 %, und Kisten bei jeder 3. und 7. Stimme.",
+    "total": "Stimmen insgesamt: {{total}}",
+    "button": "Auf top.gg abstimmen",
+    "notify_title": "Danke fürs Abstimmen! 💚",
+    "notify": "Du hast **{{coins}}** und **+{{energy}} ⚡** erhalten.",
+    "notify_crate": "Serienbonus: **{{crate}}** wurde deinem Inventar hinzugefügt.",
+    "notify_streak": "Abstimmungsserie: **{{streak}}** · in 12 Stunden kannst du wieder abstimmen.",
+    "notify_weekend": "Wochenendbonus: Belohnungen ×2"
   }
 }

@@ -5,7 +5,7 @@ import { saveSupportLayout } from '@mintora/core/support/config.js';
 import { createGiveaway, endGiveaway, toggleEntry } from '@mintora/core/support/giveaways.js';
 import { endLiveEvent, startLiveEvent } from '@mintora/core/support/live-events.js';
 import { updateUser } from '@mintora/core/users/index.js';
-import { formatter, giveawayView, inspectPayload, liveEventView } from '@mintora/discord-ui';
+import { formatter, giveawayView, inspectPayload, liveEventView, seasonEndCard } from '@mintora/discord-ui';
 import { translator } from '@mintora/i18n';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import {
@@ -15,6 +15,7 @@ import {
   getDb,
   resetDatabase,
 } from '../../../packages/core/test/helpers.js';
+import { announceToGuilds } from '../../worker/src/jobs/announce.js';
 import {
   postChangelog,
   postLiveLeaderboard,
@@ -222,5 +223,57 @@ describe.skipIf(!dbAvailable())('giveaway and live event screens', () => {
     expect((await postChangelog({ api })).posted).toBe(false);
     for (const call of api.calls.filter((entry) => entry[0] === 'send' || entry[0] === 'edit'))
       ok(call.at(-1));
+  });
+
+  it('worker: a network error while editing a panel never posts a duplicate', async () => {
+    const api = fakeApi();
+    await postLiveLeaderboard({ api }); // a stored message exists from now on
+    const flaky = {
+      ...api,
+      edit: async () => {
+        throw Object.assign(new Error('read ECONNRESET'), { code: 'ECONNRESET' });
+      },
+    };
+    const sendsBefore = api.calls.filter((call) => call[0] === 'send').length;
+    await expect(postLiveLeaderboard({ api: flaky })).rejects.toThrow('ECONNRESET');
+    expect(api.calls.filter((call) => call[0] === 'send').length).toBe(sendsBefore);
+    // the message really is gone → a new one is posted
+    const gone = {
+      ...api,
+      edit: async () => {
+        throw Object.assign(new Error('Unknown Message'), { code: 10008 });
+      },
+    };
+    await postLiveLeaderboard({ api: gone });
+    expect(api.calls.filter((call) => call[0] === 'send').length).toBe(sendsBefore + 1);
+  });
+
+  it('worker: season results and updates go to each server announcement channel', async () => {
+    const { updateGuildConfig, getGuildConfig } = await import('@mintora/core/guilds/index.js');
+    await updateGuildConfig('g-ann-tr', { announceChannelId: 'c-tr', locale: 'tr', active: true });
+    await updateGuildConfig('g-ann-gone', { announceChannelId: 'c-gone', active: true });
+    await updateGuildConfig('g-ann-off', { announceChannelId: 'c-off', active: false });
+    const api = fakeApi();
+    const send = api.send;
+    api.send = async (channelId, payload) => {
+      if (channelId === 'c-gone') throw Object.assign(new Error('Unknown Channel'), { code: 10003 });
+      return send(channelId, payload);
+    };
+    const winner = await createTestUser();
+    const stats = await announceToGuilds(
+      (i18n) =>
+        seasonEndCard(i18n, {
+          season: 3,
+          next: 4,
+          winners: [{ rank: 1, userId: winner.id, xp: 12_000, coins: '100000' }],
+        }),
+      { api, pauseMs: 0 },
+    );
+    expect(stats).toMatchObject({ sent: 1, failed: 1, cleared: 1 });
+    const [, channelId, payload] = api.calls.find((call) => call[0] === 'send');
+    expect(channelId).toBe('c-tr');
+    const report = ok(payload);
+    expect(JSON.stringify(report.json)).toContain('sezon');
+    expect((await getGuildConfig('g-ann-gone', getDb())).announceChannelId).toBeNull();
   });
 });

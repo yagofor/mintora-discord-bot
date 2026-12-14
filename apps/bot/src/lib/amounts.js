@@ -1,4 +1,5 @@
-import { ledger, money } from '@mintora/core';
+import { ledger, money, users } from '@mintora/core';
+import * as casino from '@mintora/core/casino/limits.js';
 
 /**
  * Amount autocomplete shared by every `o.amount()` option and by item
@@ -14,9 +15,31 @@ const PRESETS = [
   ['pct', '10%', 0.1],
 ];
 
+/**
+ * Largest bet a player can actually place: the wallet, capped by their VIP
+ * max bet and what is left of a personal daily loss limit. "All" in casino
+ * games resolves to this instead of the whole wallet.
+ */
+export async function casinoAvailable(userId) {
+  const { wallet } = await ledger.getUserBalances(null, userId);
+  const user = await users.getUser(userId);
+  if (!user) return wallet;
+  let available = wallet;
+  const max = casino.maxBetFor(user);
+  if (max < available) available = max;
+  const limit = casino.effectiveLossLimit(user.settings?.casino ?? {});
+  if (limit !== null) {
+    const lost = await casino.lossToday(null, userId);
+    const left = limit > lost ? limit - lost : 0n;
+    if (left < available) available = left;
+  }
+  return available;
+}
+
 /** Available balance for an amount option's `amountSource`. */
 export async function amountAvailable(userId, source) {
   if (source === 'none') return null;
+  if (source === 'casino') return casinoAvailable(userId);
   const balances = await ledger.getUserBalances(null, userId);
   return source === 'bank' ? balances.bank : balances.wallet;
 }

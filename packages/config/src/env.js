@@ -80,7 +80,10 @@ const schema = z.object({
   /** Upload the custom emoji set as application emojis when the bot starts. */
   EMOJI_SYNC: bool(true),
 
+  /** top.gg webhook secret: the v1 `whs_…` signing secret (or the legacy v0 Authorization value). */
   TOPGG_WEBHOOK_SECRET: z.string().default(''),
+  /** top.gg v1 project token, used to post the server count (Bearer). */
+  TOPGG_TOKEN: z.string().default(''),
 });
 
 let cached;

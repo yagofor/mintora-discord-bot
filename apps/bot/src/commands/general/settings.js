@@ -1,10 +1,10 @@
-import { AppError, users } from '@mintora/core';
+import { AppError, users, votes } from '@mintora/core';
 import { button, card, select, view } from '@mintora/discord-ui';
 import { LOCALE_META, SUPPORTED_LOCALES, translator } from '@mintora/i18n';
 import { defineCommand } from '../../framework/define.js';
 
 const PASSIVE_COOLDOWN = 24 * 3_600_000;
-const TOGGLES = ['dmTransfers', 'reminders', 'hideLeaderboard'];
+const TOGGLES = ['dmTransfers', 'reminders', 'voteReminders', 'hideLeaderboard'];
 
 export async function settingsView(ctx) {
   const user = await users.getUser(ctx.userId);
@@ -29,6 +29,7 @@ export async function settingsView(ctx) {
           `🌐 **${t('settings:language')}** · ${language}`,
           `🔔 **${t('settings:dm_transfers')}** · ${on(effective('dmTransfers', true))}`,
           `⏰ **${t('settings:reminders')}** · ${on(effective('reminders', false))}`,
+          `🗳️ **${t('settings:vote_reminders')}** · ${on(effective('voteReminders', false))}`,
           `🙈 **${t('settings:hide_leaderboard')}** · ${on(effective('hideLeaderboard', false))}`,
           `🛡️ **${t('settings:passive')}** · ${on(user.passive)}`,
         ].join('\n'),
@@ -62,6 +63,12 @@ export async function settingsView(ctx) {
             label: t('settings:reminders'),
             emoji: '⏰',
             style: effective('reminders', false) ? 'success' : 'secondary',
+          }),
+          button({
+            id: ctx.id('toggle', 'voteReminders'),
+            label: t('settings:vote_reminders'),
+            emoji: '🗳️',
+            style: effective('voteReminders', false) ? 'success' : 'secondary',
           }),
           button({
             id: ctx.id('toggle', 'hideLeaderboard'),
@@ -100,9 +107,11 @@ export default defineCommand({
       const key = ctx.args[0];
       if (!TOGGLES.includes(key)) return null;
       const user = await users.getUser(ctx.userId);
-      const defaults = { dmTransfers: true, reminders: false, hideLeaderboard: false };
+      const defaults = { dmTransfers: true, reminders: false, voteReminders: false, hideLeaderboard: false };
       const current = user.settings?.[key] ?? defaults[key];
-      await users.mergeUserJson(null, ctx.userId, 'settings', { [key]: !current });
+      // vote reminders also schedule (or cancel) the next reminder DM
+      if (key === 'voteReminders') await votes.setVoteReminders(ctx.userId, !current);
+      else await users.mergeUserJson(null, ctx.userId, 'settings', { [key]: !current });
       return ctx.update(await settingsView(ctx));
     },
     async passive(ctx) {

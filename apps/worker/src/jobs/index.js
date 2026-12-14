@@ -8,3 +8,4 @@ import './progression.js';
 import './shop.js';
 import './stocks.js';
 import './support.js';
+import './topgg.js';

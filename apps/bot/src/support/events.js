@@ -179,7 +179,9 @@ export function registerSupportEvents(client) {
     if (!getEnv().SUPPORT_AUTO_SETUP) return;
     const guild = ready.guilds.cache.get(getEnv().SUPPORT_GUILD_ID);
     if (!guild) return;
-    const { setupSupportGuild } = await import('./setup.js');
+    const { setupAutoMod, setupSupportGuild } = await import('./setup.js');
     await setupSupportGuild(guild).catch((error) => log.warn({ err: error }, 'auto setup failed'));
+    // AutoMod rules are idempotent (matched by name), so they are refreshed on every start
+    await setupAutoMod(guild).catch((error) => log.warn({ err: error }, 'automod setup failed'));
   });
 }

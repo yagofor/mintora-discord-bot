@@ -62,5 +62,9 @@
         }
       }
     }
+  },
+  "vote": {
+    "name": "voter",
+    "description": "Vote pour Mintora sur top.gg : pièces, énergie et caisses de série"
   }
 }

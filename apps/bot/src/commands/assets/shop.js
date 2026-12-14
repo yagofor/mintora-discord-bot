@@ -135,6 +135,15 @@ export async function categoryView(ctx, category, page = 1) {
   );
 }
 
+/** How many more units this player may buy (Infinity when nothing limits it). */
+export function purchaseLimit(item, owned, entry = null) {
+  let max = Number.POSITIVE_INFINITY;
+  if (item.data?.unique) max = Math.min(max, owned > 0 ? 0 : 1);
+  if (item.data?.maxStack) max = Math.min(max, item.data.maxStack - owned);
+  if (entry) max = Math.min(max, entry.deal.perUser - entry.bought, entry.left);
+  return Math.max(0, max);
+}
+
 async function itemView(ctx, key, dealId = null) {
   const { t, f } = ctx;
   const item = getItem(key);
@@ -150,15 +159,20 @@ async function itemView(ctx, key, dealId = null) {
     0n;
   const owned = await countItem(null, ctx.userId, key);
   const single = !item.stackable || item.data?.unique;
-  const qtyButtons = (single ? [1] : [1, 5, 10]).map((qty) =>
+  const maxQty = purchaseLimit(item, owned, entry);
+  // only offer quantities the player can actually buy; a limit below 10 gets its own "max" button
+  const presets = (single ? [1] : [1, 5, 10]).filter((qty) => qty <= Math.max(1, maxQty));
+  if (!single && maxQty > 1 && maxQty < 10 && !presets.includes(maxQty)) presets.push(maxQty);
+  const qtyButtons = presets.map((qty) =>
     button({
       id: ctx.id('buy', key, qty, dealId ?? 0),
       label: `${qty}× · ${f.money(unit * BigInt(qty))}`,
       emoji: '🛒',
       style: qty === 1 ? 'success' : 'secondary',
+      disabled: maxQty < 1,
     }),
   );
-  if (!single)
+  if (!single && maxQty > 10)
     qtyButtons.push(
       button({ id: ctx.id('buyq', key, dealId ?? 0), label: t('assets:shop.other_qty'), emoji: '✏️' }),
     );

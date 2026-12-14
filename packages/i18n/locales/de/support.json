@@ -224,16 +224,9 @@
     "invites": "Einladungslinks",
     "logged": "AutoMod hat bei {{user}} eingegriffen · {{rule}}"
   },
-  "admin": {
-    "setup_done": "Support-Server bereit",
-    "setup_counts": "{{created}} erstellt · {{reused}} wiederverwendet (nichts wurde gelöscht)",
-    "automod_done": "AutoMod-Regeln",
-    "status_title": "Status des Support-Servers",
-    "status_counts": "Kanäle {{channels}}/{{totalChannels}} · Rollen {{roles}}/{{totalRoles}}"
-  },
   "errors": {
     "wrong_guild": "Das funktioniert nur auf dem Support-Server.",
-    "not_set_up": "Der Support-Server ist noch nicht eingerichtet (/admin support setup).",
+    "not_set_up": "Der Support-Server ist noch nicht eingerichtet.",
     "not_found": "Dieser Beitrag ist nicht mehr verfügbar."
   },
   "giveaways": {

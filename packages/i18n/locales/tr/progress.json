@@ -311,7 +311,7 @@
     "all_tiers": "Tüm kademeler",
     "top": "Sezonun ilk 10’u",
     "columns": "Ücretsiz ┃ Premium · ✅ alındı · 🎁 hazır · 🔒 sadece premium",
-    "prizes_hint": "Sezon bitince ilk 25 ödül kazanır; 1. olan Sezon Şampiyonu olur.",
+    "prizes_hint": "Sezon bitince en az {{min}} sezon XP'si olan ilk 25 ödül kazanır; 1. olan Sezon Şampiyonu olur.",
     "claimed": "{{count}} ödül alındı!",
     "bought": "Premium kart {{price}} karşılığında açıldı.",
     "confirm_title": "Premium kart açılsın mı?",
@@ -328,7 +328,11 @@
       "deep_sea": "Derin Deniz",
       "skyline": "Gökdelenler",
       "harvest": "Hasat"
-    }
+    },
+    "end_title": "{{season}}. sezon sona erdi!",
+    "end_winner": "{{rank}} {{user}} · {{xp}} XP · {{prize}}",
+    "end_none": "Bu sezon ödül eşiğine ulaşan olmadı.",
+    "end_next": "{{season}}. sezon başladı — /sezon ile tırmanışa geç."
   },
   "leaderboard": {
     "boards": {
@@ -357,6 +361,27 @@
     "daily": "Serini korumak için /daily ile al.",
     "energy_title": "Enerjin doldu",
     "energy": "Yeni bir vardiya zamanı — /work.",
+    "vote_title": "Tekrar oy verebilirsin",
+    "vote": "top.gg'de oy ver; para, enerji ve serin için — /vote.",
     "footer": "Hatırlatıcıları /settings üzerinden kapatabilirsin."
+  },
+  "vote": {
+    "title": "Mintora'ya oy ver",
+    "subtitle": "top.gg üzerinde 12 saatte bir",
+    "body": "Oy vermek Mintora'nın yeni oyunculara ulaşmasını sağlar ve her oy sana şunları kazandırır:",
+    "reward": "{{coins}} · +{{energy}} ⚡ · +{{xp}} XP",
+    "crate_next": "Bir sonraki oyunda ayrıca {{crate}} düşer.",
+    "weekend": "top.gg hafta sonu çarpanında oy ödülleri ikiye katlanır.",
+    "ready": "✅ Şimdi oy verebilirsin!",
+    "next": "⏳ Sonraki oy {{when}}",
+    "streak": "🔥 Oy serisi: **{{streak}}** · korumak için {{when}} tekrar oy ver",
+    "streak_none": "🔥 Son oyundan sonraki 36 saat içinde oy vererek seri yap: her oy +%10, en fazla +%100; her 3. ve 7. oyda kasa.",
+    "total": "Toplam oy: {{total}}",
+    "button": "top.gg'de oy ver",
+    "notify_title": "Oy verdiğin için teşekkürler! 💚",
+    "notify": "**{{coins}}** ve **+{{energy}} ⚡** kazandın.",
+    "notify_crate": "Seri bonusu: envanterine **{{crate}}** eklendi.",
+    "notify_streak": "Oy serisi: **{{streak}}** · 12 saat sonra tekrar oy verebilirsin.",
+    "notify_weekend": "Hafta sonu bonusu: ödüller ×2"
   }
 }

@@ -100,7 +100,7 @@ export async function inventoryView(ctx, { category = 'all', page = 1, target } 
   );
 }
 
-export async function itemCard(ctx, key) {
+export async function itemCard(ctx, key, { result = null } = {}) {
   const { t } = ctx;
   const item = getItem(key);
   const quantity = await itemsService.countItem(null, ctx.userId, key);
@@ -110,7 +110,11 @@ export async function itemCard(ctx, key) {
       icon: item.emoji,
       title: itemName(item, t),
       subtitle: `${t(`common:rarity.${item.rarity}`)} · ${t(`work:inventory.categories.${item.category}`)} · ×${quantity}`,
-      body: [t(`items:${item.key}.desc`)],
+      // the outcome of the last use (crate loot, energy…) stays on the card the player clicked
+      body: [
+        t(`items:${item.key}.desc`),
+        ...(result ? ['---', `✅ ${describeEffect(ctx, result.effect)}`] : []),
+      ],
       rows: [
         [
           button({
@@ -179,9 +183,14 @@ export default [
         return ctx.update(await itemCard(ctx, ctx.values[0]));
       },
       async use(ctx) {
-        const payload = await doUse(ctx, ctx.args[0], 1);
-        await ctx.update(await itemCard(ctx, ctx.args[0]));
-        return ctx.followUp(payload);
+        const key = ctx.args[0];
+        const result = await useItem({
+          userId: ctx.userId,
+          itemKey: key,
+          qty: 1,
+          operationId: ctx.interaction.id,
+        });
+        return ctx.update(await itemCard(ctx, key, { result }));
       },
     },
   }),

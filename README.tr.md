@@ -65,7 +65,7 @@ Ayrıntılı kurulum için [docs/DEPLOY.md](docs/DEPLOY.md) dosyasına bakın.
   migration, komutlar, emojiler.
 - [docs/ECONOMY.md](docs/ECONOMY.md): para arzı, TÜFE, faiz, vergiler, para giriş-çıkışları,
   simülatör.
-- [docs/ADMIN.md](docs/ADMIN.md): yetkili rolleri, `/admin` komutları, web panel, emoji
+- [docs/ADMIN.md](docs/ADMIN.md): yetkili rolleri, web panel, emoji
   senkronu.
 
 ## Klasör yapısı

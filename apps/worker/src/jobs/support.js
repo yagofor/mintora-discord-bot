@@ -57,6 +57,7 @@ import { translator } from '@mintora/i18n';
 import { Routes } from 'discord.js';
 import { count, desc, eq, gt, inArray } from 'drizzle-orm';
 import { job } from '../scheduler.js';
+import { announceToGuilds } from './announce.js';
 
 const log = createLogger('support-jobs');
 let discord;
@@ -238,13 +239,22 @@ export async function runLiveEvents({ api = rest(), now = new Date() } = {}) {
 
 /* ───────────── live channels ───────────── */
 
+/** Discord errors that mean the stored panel message no longer exists. */
+const MESSAGE_GONE = new Set([10008 /* Unknown Message */, 10003 /* Unknown Channel */]);
+
 async function upsertPanel(api, channelKey, messageKey, payload) {
   const channelId = supportChannel(channelKey);
   if (!channelId) return null;
   const messageId = supportMessage(messageKey);
   if (messageId) {
-    const edited = await api.edit(channelId, messageId, payload).catch(() => null);
-    if (edited) return messageId;
+    try {
+      await api.edit(channelId, messageId, payload);
+      return messageId;
+    } catch (error) {
+      // Only post a replacement when the message is really gone. A network
+      // blip, a 5xx or a rate limit used to post a duplicate panel every time.
+      if (!MESSAGE_GONE.has(error?.code)) throw error;
+    }
   }
   const message = await api.send(channelId, payload);
   await saveSupportLayout({ messages: { [messageKey]: message.id } });
@@ -343,20 +353,29 @@ export async function updateStatChannels({ api = rest(), db = getDb() } = {}) {
 }
 
 export async function postChangelog({ api = rest(), db = getDb() } = {}) {
-  if (!ready(api)) return { skipped: true };
+  if (!api.enabled) return { skipped: true };
   const version = getVersion();
   const [row] = await db.select().from(worldState).where(eq(worldState.key, 'support:version'));
   if (row?.value?.version === version) return { posted: false };
-  const channelId = supportChannel('changelog');
+  const channelId = ready(api) ? supportChannel('changelog') : null;
   if (channelId)
     await api
       .send(channelId, changelogCard(i18n(), version, releaseNotes(version, supportLocale())))
       .catch(() => {});
+  // every server's announcement channel gets the release notes in its own language
+  const announced = await announceToGuilds(
+    (guildI18n) =>
+      changelogCard(guildI18n, version, releaseNotes(version, guildI18n.locale), { translate: false }),
+    { api, db },
+  ).catch((error) => {
+    log.warn({ err: error }, 'changelog announcement failed');
+    return { sent: 0 };
+  });
   await db
     .insert(worldState)
     .values({ key: 'support:version', value: { version } })
     .onConflictDoUpdate({ target: worldState.key, set: { value: { version }, updatedAt: new Date() } });
-  return { posted: Boolean(channelId), version };
+  return { posted: Boolean(channelId), announced: announced.sent, version };
 }
 
 job('support-roles', '*/15 * * * *', async () => syncSupportRoles());

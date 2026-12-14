@@ -66,7 +66,7 @@ For the full setup, see [docs/DEPLOY.md](docs/DEPLOY.md).
   commands, emojis.
 - [docs/ECONOMY.md](docs/ECONOMY.md): money supply, CPI, interest, taxes, sinks and faucets,
   the simulator.
-- [docs/ADMIN.md](docs/ADMIN.md): staff roles, `/admin` commands, the web panel, emoji sync.
+- [docs/ADMIN.md](docs/ADMIN.md): staff roles, the web panel, emoji sync.
 
 ## Repository layout
 

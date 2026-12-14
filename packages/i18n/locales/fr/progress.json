@@ -311,7 +311,7 @@
     "all_tiers": "Tous les paliers",
     "top": "Top 10 de la saison",
     "columns": "Gratuit ┃ Premium · ✅ récupéré · 🎁 prêt · 🔒 premium uniquement",
-    "prizes_hint": "Les 25 premiers gagnent des prix à la fin de la saison ; le n° 1 devient Champion de saison.",
+    "prizes_hint": "Les 25 premiers ayant au moins {{min}} XP de saison gagnent des prix à la fin de la saison ; le n° 1 devient Champion de saison.",
     "claimed": "{{count}} récompense(s) récupérée(s) !",
     "bought": "Passe premium débloqué pour {{price}}.",
     "confirm_title": "Débloquer le passe premium ?",
@@ -328,7 +328,11 @@
       "deep_sea": "Grands fonds",
       "skyline": "Gratte-ciel",
       "harvest": "Moisson"
-    }
+    },
+    "end_title": "La saison {{season}} est terminée !",
+    "end_winner": "{{rank}} {{user}} · {{xp}} XP · {{prize}}",
+    "end_none": "Personne n'a atteint le seuil des prix cette saison.",
+    "end_next": "La saison {{season}} a commencé — grimpe avec /saison."
   },
   "leaderboard": {
     "boards": {
@@ -357,6 +361,27 @@
     "daily": "Récupère-la avec /daily pour garder ta série.",
     "energy_title": "Ton énergie est au maximum",
     "energy": "C'est l'heure d'un nouveau service — /work.",
+    "vote_title": "Tu peux revoter",
+    "vote": "Vote sur top.gg pour des pièces, de l'énergie et ta série — /vote.",
     "footer": "Tu peux désactiver les rappels dans /settings."
+  },
+  "vote": {
+    "title": "Vote pour Mintora",
+    "subtitle": "Une fois toutes les 12 heures sur top.gg",
+    "body": "Voter aide Mintora à toucher de nouveaux joueurs, et chaque vote te rapporte :",
+    "reward": "{{coins}} · +{{energy}} ⚡ · +{{xp}} XP",
+    "crate_next": "Ton prochain vote donne aussi une {{crate}}.",
+    "weekend": "Pendant le multiplicateur du week-end de top.gg, les récompenses sont doublées.",
+    "ready": "✅ Tu peux voter maintenant !",
+    "next": "⏳ Prochain vote {{when}}",
+    "streak": "🔥 Série de votes : **{{streak}}** · revote avant {{when}} pour la garder",
+    "streak_none": "🔥 Vote dans les 36 heures suivant ton dernier vote pour créer une série : +10 % par vote, jusqu'à +100 %, et des caisses tous les 3e et 7e votes.",
+    "total": "Votes au total : {{total}}",
+    "button": "Voter sur top.gg",
+    "notify_title": "Merci d'avoir voté ! 💚",
+    "notify": "Tu as reçu **{{coins}}** et **+{{energy}} ⚡**.",
+    "notify_crate": "Bonus de série : **{{crate}}** a été ajoutée à ton inventaire.",
+    "notify_streak": "Série de votes : **{{streak}}** · tu pourras revoter dans 12 heures.",
+    "notify_weekend": "Bonus du week-end : récompenses ×2"
   }
 }

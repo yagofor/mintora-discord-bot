@@ -6,6 +6,7 @@
   "auto": "Automatic (Discord language)",
   "dm_transfers": "Transfer DMs",
   "reminders": "Reminders",
+  "vote_reminders": "Vote reminders",
   "hide_leaderboard": "Hide on leaderboards",
   "passive": "Passive mode",
   "passive_hint": "Passive mode protects you from robberies but you can't rob others. Switching has a 24h cooldown.",
@@ -18,7 +19,7 @@
     "modules_placeholder": "Disable features in this server…",
     "all_enabled": "Everything enabled",
     "announcements": "Announcement channel",
-    "announcements_placeholder": "Channel for Mintora announcements…",
+    "announcements_placeholder": "Channel for Mintora updates and season results…",
     "leaderboard": "Server leaderboard",
     "hint": "The economy is global: these options only change how Mintora behaves in this server."
   },

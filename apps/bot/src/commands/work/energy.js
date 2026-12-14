@@ -30,19 +30,20 @@ export async function energyView(ctx) {
           ? `**${t('work:energy.food')}**\n${foods.map(({ row, item }) => `${itemLabel(item, t, row.quantity)} · +${item.data.energy} ⚡`).join('\n')}`
           : t('work:energy.no_food', { shop: mention('shop'), craft: mention('craft') }),
       ],
-      rows: foods.length
-        ? [
-            foods.map(({ item }) =>
-              button({
-                id: ctx.id('eat', item.key),
-                emoji: item.emoji,
-                label: `+${item.data.energy}`,
-                style: 'success',
-                disabled: state.energy >= state.max && !item.data.overflow,
-              }),
-            ),
-          ]
-        : [],
+      rows: [
+        [
+          ...foods.map(({ item }) =>
+            button({
+              id: ctx.id('eat', item.key),
+              emoji: item.emoji,
+              label: `+${item.data.energy}`,
+              style: 'success',
+              disabled: state.energy >= state.max && !item.data.overflow,
+            }),
+          ),
+          button({ id: ctx.id('refresh'), emoji: '🔄', label: t('common:refresh') }),
+        ],
+      ],
       footer: economyFooter(ctx),
     }),
   );
@@ -56,6 +57,9 @@ export default defineCommand({
     return ctx.reply(await energyView(ctx));
   },
   components: {
+    async refresh(ctx) {
+      return ctx.update(await energyView(ctx));
+    },
     async eat(ctx) {
       await useItem({ userId: ctx.userId, itemKey: ctx.args[0], qty: 1, operationId: ctx.interaction.id });
       return ctx.update(await energyView(ctx));

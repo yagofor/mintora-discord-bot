@@ -518,3 +518,30 @@ export function changelogCard({ t }, version, notes = null, { translate = true, 
     { ephemeral },
   );
 }
+
+/**
+ * Season results for a server's announcement channel: the podium, the
+ * prizes and a pointer to the new season.
+ * @param {{ season: number, next: number|null, winners: { rank: number, userId: string, xp: number, coins: string }[] }} result
+ */
+export function seasonEndCard({ t, f }, { season, next, winners = [] }) {
+  const podium = winners.slice(0, 3).map((winner) =>
+    t('progress:season.end_winner', {
+      rank: f.rank(winner.rank),
+      user: `<@${winner.userId}>`,
+      xp: f.num(Number(winner.xp)),
+      prize: f.money(BigInt(winner.coins ?? 0)),
+    }),
+  );
+  return view(
+    card({
+      accent: 'level',
+      icon: '🏆',
+      title: t('progress:season.end_title', { season }),
+      body: [
+        podium.length ? podium.join('\n') : t('progress:season.end_none'),
+        next ? `-# ${t('progress:season.end_next', { season: next })}` : null,
+      ],
+    }),
+  );
+}

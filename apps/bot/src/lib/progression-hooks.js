@@ -1,12 +1,12 @@
-import { createLogger, setting, users } from '@mintora/core';
+import { createLogger, notifier, setting, users } from '@mintora/core';
 import { DAILY_COOLDOWN } from '@mintora/core/economy/rewards.js';
 import { payAchievementRewards } from '@mintora/core/progression/achievements.js';
 import { addXp } from '@mintora/core/progression/levels.js';
 import { ensureQuests, questPeriodKeys, questsCompletedSince } from '@mintora/core/progression/quests.js';
 import { scheduleReminder } from '@mintora/core/progression/reminders.js';
-import { button, card, cid, view } from '@mintora/discord-ui';
+import { button, card, cid, renderNotification, view } from '@mintora/discord-ui';
 import { levelUpCard } from '@mintora/discord-ui/canvas/index.js';
-import { AttachmentBuilder } from 'discord.js';
+import { AttachmentBuilder, MessageFlags } from 'discord.js';
 import { achievementLabel, questTitle } from './progress.js';
 
 /**
@@ -121,6 +121,7 @@ export async function afterInteraction(ctx, entry, { command = false } = {}) {
   }
 
   lines.push(...ctx.notices);
+  await deliverInbox(ctx);
   if (!lines.length && !files.length) return;
   body.push(lines.join('\n'));
   await ctx.followUp(
@@ -129,6 +130,26 @@ export async function afterInteraction(ctx, entry, { command = false } = {}) {
       files,
     }),
   );
+}
+
+/**
+ * Notifications whose DM could not be delivered (season prize, lottery win,
+ * contract payout…) are shown privately after the player's next interaction.
+ */
+async function deliverInbox(ctx) {
+  if (!ctx.user?.flags?.inbox?.length) return;
+  const inbox = await notifier.takeInbox(ctx.userId).catch((error) => {
+    log.warn({ err: error, user: ctx.userId }, 'inbox read failed');
+    return [];
+  });
+  for (const entry of inbox) {
+    try {
+      const payload = renderNotification(entry.type, { ...entry.data, locale: ctx.locale });
+      if (payload) await ctx.followUp({ ...payload, flags: (payload.flags ?? 0) | MessageFlags.Ephemeral });
+    } catch (error) {
+      log.debug({ err: error, type: entry.type }, 'inbox entry failed');
+    }
+  }
 }
 
 export function installProgressionHooks(registry) {

@@ -224,16 +224,9 @@
     "invites": "Davet bağlantıları",
     "logged": "AutoMod {{user}} için devreye girdi · {{rule}}"
   },
-  "admin": {
-    "setup_done": "Destek sunucusu hazır",
-    "setup_counts": "{{created}} oluşturuldu · {{reused}} yeniden kullanıldı (hiçbir şey silinmedi)",
-    "automod_done": "AutoMod kuralları",
-    "status_title": "Destek sunucusu durumu",
-    "status_counts": "Kanallar {{channels}}/{{totalChannels}} · roller {{roles}}/{{totalRoles}}"
-  },
   "errors": {
     "wrong_guild": "Bu yalnızca destek sunucusunda çalışır.",
-    "not_set_up": "Destek sunucusu henüz kurulmadı (/admin support setup).",
+    "not_set_up": "Destek sunucusu henüz kurulmadı.",
     "not_found": "Bu gönderi artık mevcut değil."
   },
   "giveaways": {

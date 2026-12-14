@@ -31,6 +31,20 @@ export function prizeFor(rank) {
 }
 
 /**
+ * Leaderboard prizes need real participation: at least this much season XP
+ * (five tiers). Before, a player with 3 XP finished 10th of 10 and got 150k.
+ */
+export const SEASON_PRIZE_MIN_XP = 5_000;
+/** Number of qualified players for which prizes are paid in full. */
+export const SEASON_PRIZE_FULL_FIELD = 50;
+
+/**
+ * Coin prizes scale with how many players qualified, so a tiny season does
+ * not print a fortune for its few participants (10 % minimum, 100 % at 50).
+ */
+export const prizeScale = (qualified) => Math.min(1, Math.max(0.1, qualified / SEASON_PRIZE_FULL_FIELD));
+
+/**
  * Rewards of a tier (1-based): `{ free, premium }`, each
  * `{ coins?: number, item?: string, qty?: number, title?: string, badge?: string }`.
  */

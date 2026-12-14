@@ -548,6 +548,7 @@
     "tabs": {
       "commands": "Commands",
       "audit": "Audit log",
+      "votes": "Votes",
       "errors": "Errors",
       "security": "Security"
     },
@@ -586,6 +587,25 @@
       "human_check": "Failed human check",
       "rate_limit": "Rate limit abuse",
       "suspicious_win": "Suspicious winnings"
+    },
+    "votes": {
+      "day": "Votes · 24 h",
+      "week": "Votes · 7 days",
+      "voters": "Voters · 7 days",
+      "coins": "Vote rewards · 7 days",
+      "total": "{{count}} votes credited in total",
+      "all": "All statuses",
+      "reward": "Reward",
+      "streak": "Streak",
+      "weight": "Weight",
+      "crate": "Crate",
+      "empty": "No top.gg votes yet.",
+      "status": {
+        "credited": "Credited",
+        "duplicate": "Duplicate",
+        "unknown_user": "Unknown player",
+        "test": "Test"
+      }
     }
   },
   "moderation": {
@@ -747,7 +767,7 @@
     "automation_hint": "Automatic events and giveaways only run inside the active hours.",
     "channels": "Channels",
     "roles": "Roles",
-    "run_setup": "Run /admin support setup in the support server to create them.",
+    "run_setup": "The bot creates them when it starts with SUPPORT_AUTO_SETUP=true (restart the bot).",
     "tickets": "Open tickets ({{count}})",
     "category": "Category",
     "subject": "Subject",

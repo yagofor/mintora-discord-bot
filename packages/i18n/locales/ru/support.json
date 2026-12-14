@@ -224,16 +224,9 @@
     "invites": "Ссылки-приглашения",
     "logged": "AutoMod сработал на {{user}} · {{rule}}"
   },
-  "admin": {
-    "setup_done": "Сервер поддержки готов",
-    "setup_counts": "Создано {{created}} · использовано повторно {{reused}} (ничего не удалено)",
-    "automod_done": "Правила AutoMod",
-    "status_title": "Статус сервера поддержки",
-    "status_counts": "Каналы {{channels}}/{{totalChannels}} · роли {{roles}}/{{totalRoles}}"
-  },
   "errors": {
     "wrong_guild": "Это работает только на сервере поддержки.",
-    "not_set_up": "Сервер поддержки ещё не настроен (/admin support setup).",
+    "not_set_up": "Сервер поддержки ещё не настроен.",
     "not_found": "Эта публикация больше недоступна."
   },
   "giveaways": {

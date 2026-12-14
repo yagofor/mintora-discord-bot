@@ -6,6 +6,7 @@
   "auto": "Automatique (langue de Discord)",
   "dm_transfers": "MP de virements",
   "reminders": "Rappels",
+  "vote_reminders": "Rappels de vote",
   "hide_leaderboard": "Me cacher des classements",
   "passive": "Mode passif",
   "passive_hint": "Le mode passif te protège des vols, mais tu ne peux pas voler les autres. Changer de mode a un délai de 24 h.",
@@ -18,7 +19,7 @@
     "modules_placeholder": "Désactiver des fonctions sur ce serveur…",
     "all_enabled": "Tout est activé",
     "announcements": "Salon d'annonces",
-    "announcements_placeholder": "Salon pour les annonces de Mintora…",
+    "announcements_placeholder": "Salon pour les mises à jour de Mintora et les résultats de saison…",
     "leaderboard": "Classement du serveur",
     "hint": "L'économie est mondiale : ces options changent seulement le comportement de Mintora sur ce serveur."
   },

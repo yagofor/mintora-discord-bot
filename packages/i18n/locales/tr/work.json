@@ -293,9 +293,10 @@
     "deliver": "{{item}} teslim et",
     "delivered": "{{item}} teslim edildi.",
     "fulfilled": "İhale tamamlandı! Ödüller dağıtıldı ve 24 saat sunucu çapında bonus aktif.",
+    "fulfilled_solo": "İhale tamamlandı! Ödüller dağıtıldı. {{min}} oyuncudan az katıldığı için bu sefer sunucu çapında bonus yok.",
     "none": "Şu anda aktif ihale yok. Birkaç saatte bir yenileri gelir.",
     "closed": "Bu ihale kapandı.",
-    "footer": "Tamamlanan ihaleler herkese 24 saatlik bonus açar",
+    "footer": "En az {{min}} oyuncuyla tamamlanan ihaleler herkese 24 saatlik bonus açar",
     "buffs": {
       "work_bonus": "+%10 maaş",
       "double_xp": "+%50 XP",

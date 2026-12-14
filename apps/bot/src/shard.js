@@ -7,6 +7,7 @@ import { registerEvents } from './events/index.js';
 import { loadRegistry } from './framework/registry.js';
 import { createRouter } from './framework/router.js';
 import { registerHooks } from './lib/hooks.js';
+import { isNetworkError, retryOnNetwork } from './lib/network.js';
 
 requireEnv('DISCORD_TOKEN');
 const env = getEnv();
@@ -33,7 +34,9 @@ async function start(withMembers = true) {
   client.membersIntent = withMembers;
   registerEvents(client, { registry, router });
   try {
-    await client.login(env.DISCORD_TOKEN);
+    // Discord unreachable (timeouts, connection resets): keep trying with
+    // backoff rather than dying before ready and crash-looping the manager.
+    await retryOnNetwork(() => client.login(env.DISCORD_TOKEN), { log, what: 'login' });
     return client;
   } catch (error) {
     const disallowed = /disallowed intent/i.test(String(error?.message)) || error?.code === 4014;
@@ -60,3 +63,14 @@ const shutdown = async () => {
 process.on('SIGINT', shutdown);
 process.on('SIGTERM', shutdown);
 process.on('unhandledRejection', (error) => log.error({ err: error }, 'unhandled rejection'));
+// A dropped socket (e.g. `read ECONNRESET` on a REST or database connection)
+// used to kill the shard. Network errors are logged and the gateway reconnects
+// by itself; anything else is still fatal so the process restarts cleanly.
+process.on('uncaughtException', (error) => {
+  if (isNetworkError(error)) {
+    log.error({ err: error }, 'uncaught network error — continuing');
+    return;
+  }
+  log.fatal({ err: error }, 'uncaught exception');
+  process.exit(1);
+});

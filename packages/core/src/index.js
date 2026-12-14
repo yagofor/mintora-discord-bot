@@ -32,4 +32,5 @@ export * as users from './users/index.js';
 export * as money from './util/money.js';
 export * as random from './util/random.js';
 export * as time from './util/time.js';
+export * as votes from './votes/index.js';
 export * as world from './world/index.js';

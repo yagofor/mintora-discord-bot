@@ -29,7 +29,7 @@ defaults from `packages/core/src/settings/defaults.js`. Staff can change them in
 
 - **Genesis:** `GENESIS_SUPPLY` (default 10 billion) is minted into the treasury once, on
   the first seed.
-- **Printing** (`/admin economy mint` or the panel) needs the `economy.mint` permission. It
+- **Printing** (panel → Economy) needs the `economy.mint` permission. It
   always shows a preview first: projected CPI, interest rate, confidence and gold price.
   The costs are real:
   - an immediate price jump (`mintShockAlpha` × supply growth);

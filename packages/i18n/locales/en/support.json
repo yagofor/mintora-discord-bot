@@ -224,16 +224,9 @@
     "invites": "Invite links",
     "logged": "AutoMod acted on {{user}} · {{rule}}"
   },
-  "admin": {
-    "setup_done": "Support server ready",
-    "setup_counts": "{{created}} created · {{reused}} reused (nothing was deleted)",
-    "automod_done": "AutoMod rules",
-    "status_title": "Support server status",
-    "status_counts": "Channels {{channels}}/{{totalChannels}} · roles {{roles}}/{{totalRoles}}"
-  },
   "errors": {
     "wrong_guild": "This only works in the support server.",
-    "not_set_up": "The support server is not set up yet (/admin support setup).",
+    "not_set_up": "The support server is not set up yet.",
     "not_found": "This post is no longer available."
   },
   "giveaways": {

@@ -26,6 +26,7 @@ import {
 } from '@mintora/core/casino/pvp.js';
 import { alert, view } from '@mintora/discord-ui';
 import { defineCommand, o } from '../../framework/define.js';
+import { casinoAvailable } from '../../lib/amounts.js';
 import { amountModal, balances, parseAmountInput } from '../../lib/ui.js';
 import {
   blackjackView,
@@ -53,9 +54,9 @@ export function __setRaceFrameMs(ms) {
 
 /* ───────────────────────────── helpers ───────────────────────────── */
 
+/** "all" / "half" / "25%" resolve against the largest bet allowed, not the whole wallet. */
 async function parseBet(ctx, input) {
-  const { wallet } = await balances(ctx.userId);
-  return parseAmountInput(input, wallet);
+  return parseAmountInput(input, await casinoAvailable(ctx.userId));
 }
 
 const send = (ctx, payload, update) => (update ? ctx.update(payload) : ctx.reply(payload));
@@ -218,27 +219,30 @@ export default defineCommand({
   module: 'casino',
   options: [
     o.sub('lobby'),
-    o.sub('coinflip', [o.amount('bet'), o.string('side', { required: true, choices: ['heads', 'tails'] })]),
+    o.sub('coinflip', [
+      o.amount('bet', { amountSource: 'casino' }),
+      o.string('side', { required: true, choices: ['heads', 'tails'] }),
+    ]),
     o.sub('dice', [
-      o.amount('bet'),
+      o.amount('bet', { amountSource: 'casino' }),
       o.int('chance', { min: 2, max: 95 }),
       o.string('direction', { choices: ['under', 'over'] }),
     ]),
-    o.sub('slots', [o.amount('bet')]),
+    o.sub('slots', [o.amount('bet', { amountSource: 'casino' })]),
     o.sub('roulette', [
-      o.amount('bet'),
+      o.amount('bet', { amountSource: 'casino' }),
       o.string('on', { required: true, choices: [...ROULETTE_BETS] }),
       o.int('number', { min: 0, max: 36 }),
     ]),
-    o.sub('wheel', [o.amount('bet')]),
-    o.sub('blackjack', [o.amount('bet')]),
-    o.sub('mines', [o.amount('bet'), o.int('mines', { min: 1, max: 20 })]),
-    o.sub('highlow', [o.amount('bet')]),
-    o.sub('crash', [o.amount('bet'), o.number('auto', { min: 1.01, max: 100 })]),
+    o.sub('wheel', [o.amount('bet', { amountSource: 'casino' })]),
+    o.sub('blackjack', [o.amount('bet', { amountSource: 'casino' })]),
+    o.sub('mines', [o.amount('bet', { amountSource: 'casino' }), o.int('mines', { min: 1, max: 20 })]),
+    o.sub('highlow', [o.amount('bet', { amountSource: 'casino' })]),
+    o.sub('crash', [o.amount('bet', { amountSource: 'casino' }), o.number('auto', { min: 1.01, max: 100 })]),
     o.sub('race'),
     o.sub('duel', [
       o.user('user', { required: true }),
-      o.amount('bet'),
+      o.amount('bet', { amountSource: 'casino' }),
       o.string('game', { choices: ['coinflip', 'dice'] }),
     ]),
     o.sub('limits'),

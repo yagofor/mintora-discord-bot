@@ -311,7 +311,7 @@
     "all_tiers": "Todos os níveis",
     "top": "Top 10 da temporada",
     "columns": "Grátis ┃ Premium · ✅ resgatado · 🎁 pronto · 🔒 só premium",
-    "prizes_hint": "Os 25 melhores ganham prêmios no fim da temporada; o nº 1 vira Campeão da temporada.",
+    "prizes_hint": "Os 25 melhores com pelo menos {{min}} XP de temporada ganham prêmios no fim da temporada; o nº 1 vira Campeão da temporada.",
     "claimed": "{{count}} recompensa(s) resgatada(s)!",
     "bought": "Passe premium liberado por {{price}}.",
     "confirm_title": "Liberar o passe premium?",
@@ -328,7 +328,11 @@
       "deep_sea": "Mar profundo",
       "skyline": "Arranha-céus",
       "harvest": "Colheita"
-    }
+    },
+    "end_title": "A temporada {{season}} acabou!",
+    "end_winner": "{{rank}} {{user}} · {{xp}} XP · {{prize}}",
+    "end_none": "Ninguém atingiu o mínimo para prêmios nesta temporada.",
+    "end_next": "A temporada {{season}} começou — suba com /temporada."
   },
   "leaderboard": {
     "boards": {
@@ -357,6 +361,27 @@
     "daily": "Resgate com /daily para manter sua sequência.",
     "energy_title": "Sua energia está cheia",
     "energy": "Hora de outro turno — /work.",
+    "vote_title": "Você pode votar de novo",
+    "vote": "Vote no top.gg por moedas, energia e sua sequência — /vote.",
     "footer": "Você pode desligar os lembretes em /settings."
+  },
+  "vote": {
+    "title": "Vote no Mintora",
+    "subtitle": "Uma vez a cada 12 horas no top.gg",
+    "body": "Votar ajuda o Mintora a alcançar novos jogadores, e cada voto te dá:",
+    "reward": "{{coins}} · +{{energy}} ⚡ · +{{xp}} XP",
+    "crate_next": "Seu próximo voto também dá uma {{crate}}.",
+    "weekend": "No multiplicador de fim de semana do top.gg, as recompensas dobram.",
+    "ready": "✅ Você já pode votar!",
+    "next": "⏳ Próximo voto {{when}}",
+    "streak": "🔥 Sequência de votos: **{{streak}}** · vote de novo antes de {{when}} para mantê-la",
+    "streak_none": "🔥 Vote em até 36 horas depois do último voto para criar uma sequência: +10 % por voto, até +100 %, e caixas a cada 3º e 7º voto.",
+    "total": "Total de votos: {{total}}",
+    "button": "Votar no top.gg",
+    "notify_title": "Obrigado por votar! 💚",
+    "notify": "Você recebeu **{{coins}}** e **+{{energy}} ⚡**.",
+    "notify_crate": "Bônus de sequência: **{{crate}}** foi adicionada ao seu inventário.",
+    "notify_streak": "Sequência de votos: **{{streak}}** · você pode votar de novo em 12 horas.",
+    "notify_weekend": "Bônus de fim de semana: recompensas ×2"
   }
 }
