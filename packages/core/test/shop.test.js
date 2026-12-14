@@ -118,7 +118,8 @@ describe.skipIf(!dbAvailable())('shop & cosmetics', () => {
   });
 
   it('daily deals: discount, stock and per-user limits', async () => {
-    const user = await player();
+    // deals are picked at random and may need a high level (up to 60)
+    const user = await player({ level: 100 });
     const created = await refreshDailyDeals();
     expect(created).toHaveLength(4);
     expect(await refreshDailyDeals()).toHaveLength(0); // already active
