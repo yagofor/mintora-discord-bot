@@ -172,6 +172,16 @@ describe('economy desk: players money, liquidity and the real-rate floor', () =>
     expect(m.liquidityFactor({ money: 0, perCapitaMoney: null }, cfg)).toBe(1);
   });
 
+  it('idle business revenue shrinks on a small population, never below the floor', () => {
+    const min = cfg.money.businessPopulationMin;
+    expect(m.businessPopulationFactor(cfg.money.minUsers, cfg)).toBe(1);
+    expect(m.businessPopulationFactor(500, cfg)).toBe(1);
+    expect(m.businessPopulationFactor(cfg.money.minUsers * 0.7, cfg)).toBeCloseTo(0.7);
+    expect(m.businessPopulationFactor(1, cfg)).toBe(min);
+    expect(m.businessPopulationFactor(Number.NaN, cfg)).toBe(1);
+    expect(m.businessPopulationFactor(3, { money: { minUsers: 10 } })).toBe(1);
+  });
+
   it('deposits always beat inflation (real-rate floor), within the cap', () => {
     for (const inflation7d of [-0.05, 0, 0.002, 0.01, 0.03, 0.08]) {
       const rate = m.policyRate({ inflation7d, outputGrowth: 0, depositSpread: bank.depositSpread }, cfg);

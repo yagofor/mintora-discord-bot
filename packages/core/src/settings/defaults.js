@@ -96,6 +96,12 @@ export const DEFAULT_SETTINGS = {
       /** Rewards can shrink to half while players hold far more money than prices absorbed. */
       liquidityMin: 0.5,
       liquidityMax: 1.2,
+      /**
+       * Idle business revenue scales with activeEma / minUsers down to this
+       * floor: while few players are active (economy-wide) one owner's businesses would otherwise print
+       * more money than the whole population is expected to hold.
+       */
+      businessPopulationMin: 0.5,
     },
     population: { baseline: 1000, elasticity: 0.3, maxGrowth: 4 },
     autoExpansion: true,

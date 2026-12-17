@@ -1,5 +1,14 @@
 # Değişiklik günlüğü
 
+## 1.2.1 - 2026-12-17
+
+### ⚖️ Denge
+
+- **İşletme geliri:** işletme geliri artık Mintora'da ne kadar kişinin oynadığına göre belirleniyor: az oyuncu aktifken daha düşük olur, daha çok kişi oynadıkça yeniden tam ödenir.
+- Banka mevduat faizi artık enflasyonla birlikte yükselmiyor; fiyatlar artarken krediler yine pahalılaşır.
+- Oyuncuların elindeki para fiyatların karşıladığından çok fazlaysa ödüller yarıya kadar (önceden %80'e kadar) azalabilir.
+- Bir haftadır oynamayan oyuncuların parası artık herkes için fiyatları yükseltmiyor.
+
 ## 1.2.0 - 2026-12-14
 
 ### ✨ Yeni

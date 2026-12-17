@@ -4,6 +4,15 @@ Every release is a `## <version> - <date>` section. When the version in
 `package.json` changes, the bot posts that section to the support server's
 #changelog channel automatically (translations: `CHANGELOG.<locale>.md`).
 
+## 1.2.1 - 2026-12-17
+
+### ⚖️ Balance
+
+- **Business income:** idle business revenue now follows how many people are playing Mintora: it is lower while few players are active and returns to full as more people play.
+- Bank deposit interest no longer rises with inflation; loans still get more expensive when prices climb.
+- Rewards can shrink to half (was 80 %) while players hold far more money than prices have absorbed.
+- Money of players who have not played for a week no longer pushes prices up for everyone else.
+
 ## 1.2.0 - 2026-12-14
 
 ### ✨ New

@@ -16,7 +16,7 @@ import { payIncome } from '../income/index.js';
 import { countItem, removeItem } from '../items/index.js';
 import { claimOperation, post, sys, wallet } from '../ledger/index.js';
 import { monetarySnapshot, price, recordActivity, reward } from '../monetary/index.js';
-import { PHASE_MULTIPLIERS } from '../monetary/model.js';
+import { businessPopulationFactor, PHASE_MULTIPLIERS } from '../monetary/model.js';
 import { incStat } from '../progression/stats.js';
 import { setting } from '../settings/index.js';
 import { lockUser } from '../users/index.js';
@@ -44,8 +44,14 @@ export function pendingRevenue(row, now = new Date()) {
   const business = BUSINESS_MAP.get(row.businessKey);
   if (!business) return { hours: 0, gross: 0n, full: false };
   const hours = Math.min(business.capHours, Math.max(0, (now - row.lastCollectedAt) / HOUR));
-  const phase = PHASE_MULTIPLIERS[monetarySnapshot().phase] ?? 1;
-  const value = business.revenue * hours * levelMultiplier(row.level) * phase * (1 - UPKEEP);
+  const state = monetarySnapshot();
+  const phase = PHASE_MULTIPLIERS[state.phase] ?? 1;
+  const monetaryCfg = setting('monetary');
+  const population =
+    monetaryCfg.moneyDefinition === 'players'
+      ? businessPopulationFactor(Number(state.activeEma), monetaryCfg)
+      : 1;
+  const value = business.revenue * hours * levelMultiplier(row.level) * phase * population * (1 - UPKEEP);
   // reward() never returns 0, so fractions of a coin are not worth collecting yet
   return { hours, gross: value >= 1 ? reward(value) : 0n, full: hours >= business.capHours, business };
 }

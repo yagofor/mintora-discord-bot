@@ -106,6 +106,18 @@ export function stepPerCapita(previous, current, hours, cfg) {
 export const floorMoney = (activeEma, cpi, cfg) =>
   cfg.money.perCapitaFloor * effectiveUsers(activeEma, cfg) * (cpi / 100);
 
+/**
+ * Idle business revenue multiplier while few players are active economy-wide:
+ * activeEma / minUsers, bounded to [businessPopulationMin, 1]. At minUsers or more it pays in full.
+ */
+export function businessPopulationFactor(activeEma, cfg) {
+  const money = cfg?.money;
+  if (!money?.minUsers) return 1;
+  const min = money.businessPopulationMin ?? 1;
+  const ratio = Number.isFinite(activeEma) ? activeEma / money.minUsers : 1;
+  return clamp(ratio, min, 1);
+}
+
 /** Real money the active population is expected to hold. */
 export const referenceMoney = (perCapita, activeEma, cfg) => perCapita * effectiveUsers(activeEma, cfg);
 
