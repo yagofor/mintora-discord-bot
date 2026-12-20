@@ -1,5 +1,13 @@
-import { companies, ipoSubscriptions, stockHoldings, stockOrders, stockTrades, users } from '@mintora/db';
-import { and, desc, eq, inArray, sql } from 'drizzle-orm';
+import {
+  companies,
+  ipoSubscriptions,
+  stockCandles,
+  stockHoldings,
+  stockOrders,
+  stockTrades,
+  users,
+} from '@mintora/db';
+import { and, desc, eq, gte, inArray, sql } from 'drizzle-orm';
 import { getDb } from '../db.js';
 import { AppError, ValidationError } from '../errors.js';
 import { affordable } from '../income/index.js';
@@ -234,6 +242,57 @@ export async function listCompanies(executor, { kind } = {}) {
   const db = executor ?? getDb();
   const where = kind ? and(eq(companies.kind, kind)) : undefined;
   return db.select().from(companies).where(where).orderBy(companies.ticker);
+}
+
+/** Downsamples a series to at most `max` points while preserving endpoints. */
+function downsample(values, max) {
+  if (values.length <= max) return values;
+  if (max < 2) return values.slice(-1);
+  const out = [];
+  const step = (values.length - 1) / (max - 1);
+  for (let i = 0; i < max; i++) out.push(values[Math.round(i * step)]);
+  return out;
+}
+
+/**
+ * Stock exchange board: listed stocks (with 24h sparklines, change and halt
+ * status) plus open IPOs, fetched in two queries (no N+1).
+ */
+export async function stockBoard(executor, { hours = 24, maxPoints = 24, now = new Date() } = {}) {
+  const db = executor ?? getDb();
+  const list = await db.select().from(companies).where(eq(companies.kind, 'stock')).orderBy(companies.ticker);
+  const listedCompanies = list.filter((company) => company.listed);
+  const ipos = list.filter((company) => !company.listed && company.ipo && !company.ipo.settled);
+
+  const tickers = listedCompanies.map((company) => company.ticker);
+  const history = new Map();
+  if (tickers.length) {
+    const since = new Date(now.getTime() - hours * 3_600_000);
+    const rows = await db
+      .select({
+        ticker: stockCandles.ticker,
+        bucket: stockCandles.bucket,
+        close: stockCandles.close,
+      })
+      .from(stockCandles)
+      .where(and(inArray(stockCandles.ticker, tickers), gte(stockCandles.bucket, since)))
+      .orderBy(stockCandles.ticker, stockCandles.bucket);
+    for (const row of rows) {
+      if (!history.has(row.ticker)) history.set(row.ticker, []);
+      history.get(row.ticker).push(Number(row.close));
+    }
+  }
+
+  const listed = listedCompanies.map((company) => {
+    const series = [...(history.get(company.ticker) ?? [])];
+    if (!series.length || series[series.length - 1] !== company.price) series.push(company.price);
+    const points = downsample(series, maxPoints);
+    const change = company.prevClose > 0 ? company.price / company.prevClose - 1 : 0;
+    const halted = Boolean(company.haltedUntil && company.haltedUntil > now);
+    return { company, price: company.price, change, points, halted };
+  });
+
+  return { listed, ipos };
 }
 
 export async function getCompany(executor, ticker) {

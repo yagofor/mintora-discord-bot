@@ -1,5 +1,31 @@
 # Değişiklik günlüğü
 
+## 1.3.0 - 2026-12-21
+
+### ✨ Yeni
+
+- **Bildirim ayarları:** `/ayarlar` ekranında yeni bir **Bildirimler** sekmesi var. Hangi DM'leri alacağını tek tek seç: para transferleri, banka, soygunlar, piyasalar, ödüller ve günlük, enerji ve oy hatırlatıcıları. Hızlı düğmelerle hepsini açabilir, yalnızca önemlileri bırakabilir ya da hepsini kapatabilirsin. Yasaklama ve itiraz mesajları her zaman gelir.
+- **Yeni `/borsa` panosu:** borsa artık `/pazar` gibi görünüyor ve çalışıyor: her şirket için fiyat, 24 saatlik değişim ve mini grafik içeren görsel pano; tüm hisseler, üretim, hizmetler ve kendi hisselerin için sekmeler; sayfalar; en çok yükselen ve en çok düşen özeti. Alış, satış, emirler, halka arzlar ve grafikler eskisi gibi çalışır.
+
+### ⚖️ Denge
+
+Mintora ekonomisi şansa ve pasif gelire, gerçekten oynamaktan çok daha fazla para ödüyordu. Bu güncellemeyle çalışmak, ihaleler, üretim ve pazar ana kazanç yolu oluyor.
+
+- **Çalışmak daha çok kazandırıyor:** hizmet mesleklerinin maaşları %60 arttı; madenci, çiftçi, oduncu ve balıkçılar vardiya başına yaklaşık %50 daha fazla topluyor. Mağazadaki yiyecekler %50 pahalandı, böylece enerjinin değeri aynı kalıyor.
+- **İşletmeler:** gelir yaklaşık %70 düştü, işletme giderleri %25'e çıktı. Bir işletme artık birkaç gün yerine yaklaşık 3–4 haftada kendini amorti ediyor. Her işletmeden yalnızca bir tane sahibi olabilirsin; otomatik yönetici 300.000'e çıktı ve yalnızca son 48 saatte oynamış oyuncular için toplama yapıyor.
+- **Kasalar:** kasalardan çıkan para keseleri çok daha küçük (efsanevi 60k–200k, destansı 15k–45k, sezon 20k–60k, nadir 3k–9k, sıradan 500–1.500); eşya düşüşleri değişmedi. Destansı ve efsanevi kasalar mağazada ucuzladı (200k ve 1M). Kasalar artık günlük fırsatlarda çıkmıyor, kara borsa da efsanevi kasayı mağaza fiyatının altında satmıyor.
+- **Sezon:** sezon ödülleri artık 250k / 125k / 50k / 20k. Ücretsiz yol sıradan, nadir ve destansı kasa veriyor; premium bilet 250.000 ve daha az üst seviye kasa veriyor, yine efsanevi kasayla bitiyor.
+- **Oylar:** bir oy 1.000 para veriyor; oy kasaları her 5. (sıradan) ve 14. (nadir) oyda geliyor.
+- Haftalık ödül 5.000, aylık ödül 15.000. Başarımların üst kademelerindeki para ödülleri düştü.
+- Casino'da başlangıç bahis limiti 10.000.
+
+### 🐛 Düzeltmeler
+
+- Aynı borsa haberi (işlem durdurma) her on dakikada bir yeniden gönderiliyordu. Durdurulan bir hisse aynı hareket yüzünden tekrar durdurulmuyor ve hiçbir haber iki kez gönderilmiyor.
+- Sektör haberleri sakinleşti: daha az manşet, aynı sektör hakkında birkaç saat içinde zıt haber yok ve fiyat sıçramaları daha küçük.
+- Çekiliş kazançları artık DM ile bildiriliyor.
+- DM'lerin kapalıysa geciken kredi uyarıları gelen kutunda tutuluyor.
+
 ## 1.2.1 - 2026-12-17
 
 ### ⚖️ Denge

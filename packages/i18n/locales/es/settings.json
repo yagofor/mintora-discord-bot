@@ -11,6 +11,42 @@
   "passive": "Modo pasivo",
   "passive_hint": "El modo pasivo te protege de los robos, pero tampoco puedes robar a otros. Cambiarlo tiene una espera de 24 h.",
   "passive_locked": "podrás cambiarlo de nuevo {{when}}",
+  "tabs": {
+    "general": "General",
+    "notifications": "Notificaciones"
+  },
+  "notifications_summary": "{{enabled}}/{{total}} activas",
+  "notifications": {
+    "placeholder": "Elige qué notificaciones por MD quieres recibir…",
+    "events_heading": "Notificaciones de eventos",
+    "reminders_heading": "Recordatorios",
+    "moderation_note": "Los MD de moderación (sanciones, apelaciones) no se pueden desactivar. Los avisos importantes silenciados siguen llegando a tu bandeja.",
+    "presets": {
+      "all": "Activar todo",
+      "essential": "Solo esenciales",
+      "none": "Silenciar todo"
+    },
+    "categories": {
+      "transfers": "Transferencias",
+      "banking": "Banca e impuestos",
+      "crime": "Crimen y robos",
+      "markets": "Mercados y bolsa",
+      "rewards": "Premios y sorteos",
+      "reminderDaily": "Recompensa diaria",
+      "reminderEnergy": "Energía llena",
+      "reminderVote": "Recordatorio de voto"
+    },
+    "desc": {
+      "transfers": "Cuando alguien te envía dinero",
+      "banking": "Depósitos vencidos, préstamos atrasados e impuesto patrimonial",
+      "crime": "Cuando alguien intenta robarte",
+      "markets": "Ventas de subastas, OPV y pagos de contratos",
+      "rewards": "Premios de temporada, lotería, referidos, sorteos y votos",
+      "reminderDaily": "Avísame cuando mi recompensa diaria esté lista",
+      "reminderEnergy": "Avísame cuando mi energía esté al máximo",
+      "reminderVote": "Avísame cuando pueda volver a votar"
+    }
+  },
   "server": {
     "title": "Ajustes del servidor",
     "language": "Idioma predeterminado",

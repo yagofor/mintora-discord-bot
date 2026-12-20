@@ -4,7 +4,7 @@ import { SECTOR_TICKERS } from '../content/companies.js';
 import { getDb } from '../db.js';
 import { monetarySnapshot } from '../monetary/index.js';
 import { PHASE_MULTIPLIERS } from '../monetary/model.js';
-import { createNews } from '../news/index.js';
+import { createNews, recentNews } from '../news/index.js';
 import { setting } from '../settings/index.js';
 import { gaussian, random } from '../util/random.js';
 
@@ -94,14 +94,46 @@ export async function recordCandle(executor, ticker, price, volume = 0, at = new
     });
 }
 
-/** Random sector news (≈ one every half hour across the market). */
-async function maybeNews(db, list) {
-  if (random() > 1 / 30) return null;
-  const stocks = list.filter((company) => company.kind === 'stock' && company.listed);
+/** Random sector news with global and per-sector cooldowns. */
+export async function maybeNews(db, list, { now = new Date(), rng = random } = {}) {
+  const cfg = setting('stocks');
+  const chance = cfg.sectorNewsChance ?? 1 / 60;
+  if (rng() >= chance) return null;
+  const stocks = list.filter(
+    (company) =>
+      company.kind === 'stock' && company.listed && (!company.haltedUntil || company.haltedUntil <= now),
+  );
   if (!stocks.length) return null;
-  const company = stocks[Math.floor(random() * stocks.length)];
-  const good = random() < 0.5;
-  const impact = (good ? 1 : -1) * (0.03 + random() * 0.09);
+  const globalCooldownMin = cfg.sectorNewsGlobalCooldownMinutes ?? 45;
+  const sectorCooldownMin = cfg.sectorNewsSectorCooldownMinutes ?? 240;
+  const lookbackMin = Math.max(globalCooldownMin, sectorCooldownMin);
+  const recent =
+    lookbackMin > 0
+      ? await recentNews(db, {
+          kind: 'sector',
+          since: new Date(now.getTime() - lookbackMin * 60_000),
+        })
+      : [];
+  const globalCutoff = now.getTime() - globalCooldownMin * 60_000;
+  if (globalCooldownMin > 0 && recent.some((item) => item.createdAt.getTime() > globalCutoff)) {
+    return null;
+  }
+  const sectorCutoff = now.getTime() - sectorCooldownMin * 60_000;
+  const blockedSectors = new Set(
+    sectorCooldownMin > 0
+      ? recent
+          .filter((item) => item.sector && item.createdAt.getTime() > sectorCutoff)
+          .map((item) => item.sector)
+      : [],
+  );
+  const eligible = stocks.filter((company) => !blockedSectors.has(company.sector));
+  if (!eligible.length) return null;
+  const sectors = [...new Set(eligible.map((company) => company.sector))];
+  const chosenSector = sectors[Math.floor(rng() * sectors.length)];
+  const sectorStocks = eligible.filter((company) => company.sector === chosenSector);
+  const company = sectorStocks[Math.floor(rng() * sectorStocks.length)];
+  const good = rng() < 0.5;
+  const impact = (good ? 1 : -1) * (0.03 + rng() * 0.05);
   // The news is priced in at once and permanently (fundamental + price, in the
   // same transaction as the headline). Writing it to sentiment only let traders
   // read /news, buy, and ride the slow mean reversion for a predictable profit.
@@ -114,7 +146,7 @@ async function maybeNews(db, list) {
       })
       .where(eq(companies.ticker, company.ticker))
       .returning({ price: companies.price });
-    await recordCandle(tx, company.ticker, row.price, 0);
+    await recordCandle(tx, company.ticker, row.price, 0, now);
     return createNews(tx, {
       kind: 'sector',
       headlineKey: `news:sector.${good ? 'good' : 'bad'}.${company.sector}`,
@@ -130,16 +162,18 @@ async function maybeNews(db, list) {
       ticker: company.ticker,
       impact,
       ttlHours: 12,
+      now,
     });
   });
 }
 
 /** One market tick for every listed company. */
-export async function stockTick({ db = getDb(), now = new Date() } = {}) {
+export async function stockTick({ db = getDb(), now = new Date(), rng = random } = {}) {
   const list = await db.select().from(companies).where(eq(companies.listed, true));
   const signals = await sectorSignals(db);
   const state = monetarySnapshot();
   const cfg = setting('stocks');
+  const haltCooldownMs = (cfg.haltCooldownMinutes ?? 60) * 60_000;
   const halted = [];
   for (const company of list) {
     if (company.haltedUntil && company.haltedUntil > now) continue;
@@ -149,23 +183,39 @@ export async function stockTick({ db = getDb(), now = new Date() } = {}) {
       cpi: state.cpi,
       confidence: state.confidence,
       phase: state.phase,
+      rng,
     });
-    // circuit breaker vs. the price one hour ago
-    const [hourAgo] = await db
-      .select({ close: stockCandles.close })
-      .from(stockCandles)
-      .where(
-        and(eq(stockCandles.ticker, company.ticker), gte(stockCandles.bucket, new Date(now - 65 * 60_000))),
-      )
-      .orderBy(stockCandles.bucket)
-      .limit(1);
-    let haltedUntil = null;
-    if (
-      hourAgo &&
-      Math.abs(next.price / hourAgo.close - 1) > cfg.circuitBreaker &&
-      company.kind === 'stock'
-    ) {
+    // circuit breaker vs. the price one hour ago, anchored after any previous halt
+    const inHaltCooldown =
+      Boolean(company.haltedUntil) && now.getTime() - company.haltedUntil.getTime() < haltCooldownMs;
+    let hourAgo = null;
+    if (!inHaltCooldown && company.kind === 'stock') {
+      const windowStart = new Date(now.getTime() - 65 * 60_000);
+      const since =
+        company.haltedUntil && company.haltedUntil > windowStart ? company.haltedUntil : windowStart;
+      [hourAgo] = await db
+        .select({ close: stockCandles.close })
+        .from(stockCandles)
+        .where(and(eq(stockCandles.ticker, company.ticker), gte(stockCandles.bucket, since)))
+        .orderBy(stockCandles.bucket)
+        .limit(1);
+    }
+    let haltedUntil = company.haltedUntil;
+    const tripped = Boolean(hourAgo && Math.abs(next.price / hourAgo.close - 1) > cfg.circuitBreaker);
+    const recentHalt =
+      tripped &&
+      haltCooldownMs > 0 &&
+      (
+        await recentNews(db, {
+          kind: 'stock',
+          headlineKey: 'news:stock.halt',
+          ticker: company.ticker,
+          since: new Date(now.getTime() - haltCooldownMs),
+        })
+      ).some((item) => now.getTime() - item.createdAt.getTime() < haltCooldownMs);
+    if (tripped && !recentHalt) {
       haltedUntil = new Date(now.getTime() + cfg.haltMinutes * 60_000);
+      company.haltedUntil = haltedUntil;
       halted.push(company);
       await createNews(db, {
         kind: 'stock',
@@ -182,6 +232,7 @@ export async function stockTick({ db = getDb(), now = new Date() } = {}) {
         importance: 2,
         ticker: company.ticker,
         ttlHours: 6,
+        now,
       });
     }
     await db
@@ -196,7 +247,7 @@ export async function stockTick({ db = getDb(), now = new Date() } = {}) {
       .where(eq(companies.ticker, company.ticker));
     await recordCandle(db, company.ticker, next.price, 0, now);
   }
-  await maybeNews(db, list);
+  await maybeNews(db, list, { now, rng });
   return { companies: list.length, halted: halted.length };
 }
 

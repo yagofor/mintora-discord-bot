@@ -85,10 +85,11 @@ function sparkline(ctx, points, box, color) {
 }
 
 /**
- * Market board: a grid of price tiles (icon, name, price, 24h change,
- * sparkline, stock and what the member owns).
+ * Market / stock board: a grid of price tiles (icon, name, price, 24h change,
+ * sparkline, stock/subtitle and what the member owns).
  * @param {{ tiles: { emoji: string, name: string, price: string, change: number, points: number[],
- *   stock: string, owned?: string, highlight?: boolean }[], columns?: number, title?: string, subtitle?: string }} options
+ *   stock?: string, sub?: string, owned?: string, highlight?: boolean, halted?: boolean,
+ *   borderColor?: string }[], columns?: number, title?: string, subtitle?: string }} options
  */
 export async function marketBoardImage({ tiles, columns = 3, title, subtitle }) {
   const tileW = 372;
@@ -123,8 +124,11 @@ export async function marketBoardImage({ tiles, columns = 3, title, subtitle }) 
     ctx.fillStyle = THEME.panel;
     roundRect(ctx, x, y, tileW, tileH, 18);
     ctx.fill();
-    if (tile.highlight) {
-      ctx.strokeStyle = 'rgba(62,180,137,0.75)';
+    const borderColor =
+      tile.borderColor ??
+      (tile.halted ? 'rgba(245,158,11,0.85)' : tile.highlight ? 'rgba(62,180,137,0.75)' : null);
+    if (borderColor) {
+      ctx.strokeStyle = borderColor;
       ctx.lineWidth = 2;
       roundRect(ctx, x + 1, y + 1, tileW - 2, tileH - 2, 17);
       ctx.stroke();
@@ -150,28 +154,37 @@ export async function marketBoardImage({ tiles, columns = 3, title, subtitle }) 
     ctx.fillStyle = THEME.text;
     ctx.font = `700 20px ${FONT}`;
     ctx.fillText(fit(ctx, tile.name, tileW - 96 - pillW), x + 76, y + 36);
-    ctx.fillStyle = THEME.muted;
+
+    const subText = tile.sub ?? tile.stock ?? '';
+    let ownW = 0;
+    if (tile.owned) {
+      ctx.font = `700 13px ${FONT}`;
+      ownW = ctx.measureText(tile.owned).width + 16;
+    }
+    const subMaxW = tile.owned ? Math.max(40, tileW - 90 - ownW - 8) : tileW - 90;
+    ctx.fillStyle = tile.halted ? '#f59e0b' : THEME.muted;
     ctx.font = `500 14px ${FONT}`;
-    ctx.fillText(fit(ctx, tile.stock, tileW - 96 - pillW), x + 76, y + 58);
+    const fittedSub = fit(ctx, subText, subMaxW);
+    ctx.fillText(fittedSub, x + 76, y + 58);
+
+    if (tile.owned) {
+      const subW = ctx.measureText(fittedSub).width;
+      ctx.font = `700 13px ${FONT}`;
+      ctx.fillStyle = 'rgba(62,180,137,0.2)';
+      roundRect(ctx, x + 76 + subW + 8, y + 44, ownW, 20, 10);
+      ctx.fill();
+      ctx.fillStyle = '#7fe8c0';
+      ctx.fillText(tile.owned, x + 76 + subW + 16, y + 58);
+    }
 
     if (coin) ctx.drawImage(coin, x + 14, y + 92, 30, 30);
     ctx.fillStyle = THEME.text;
     ctx.font = `800 26px ${FONT}`;
     ctx.fillText(fit(ctx, tile.price, 150), x + 50, y + 117);
 
-    if (tile.owned) {
-      ctx.font = `500 14px ${FONT}`;
-      const stockW = Math.min(ctx.measureText(tile.stock).width, tileW - 96 - pillW);
-      ctx.font = `700 13px ${FONT}`;
-      const ownW = ctx.measureText(tile.owned).width + 16;
-      ctx.fillStyle = 'rgba(62,180,137,0.2)';
-      roundRect(ctx, x + 76 + stockW + 8, y + 44, ownW, 20, 10);
-      ctx.fill();
-      ctx.fillStyle = '#7fe8c0';
-      ctx.fillText(tile.owned, x + 76 + stockW + 16, y + 58);
-    }
-
     sparkline(ctx, tile.points ?? [], { x: x + 206, y: y + 74, w: tileW - 222, h: 56 }, color);
   }
   return toPng(canvas);
 }
+
+export const boardGridImage = marketBoardImage;

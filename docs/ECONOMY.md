@@ -149,7 +149,7 @@ Taxes go to the treasury, and `burnShare` (10%) of each one is destroyed.
   - taxes and VAT;
   - shop purchases, including food (food refills energy, which feeds the work loop);
   - tool repairs;
-  - the premium season pass (150k; half of it is burned);
+  - the premium season pass (250k; half of it is burned);
   - fines;
   - the casino house edge;
   - lottery burns;

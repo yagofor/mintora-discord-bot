@@ -190,6 +190,7 @@
     "errors": {
       "unknown": "Unknown business.",
       "slots": "All {{slots}} business slots are in use. Licenses add more.",
+      "duplicate": "You already own this business. Each business can be owned only once.",
       "nothing": "Nothing to collect yet.",
       "not_owned": "You don't own that business.",
       "max_level": "Already at the maximum level ({{max}})."

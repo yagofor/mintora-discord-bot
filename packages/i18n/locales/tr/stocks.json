@@ -18,7 +18,19 @@
     "title": "Borsa",
     "subtitle": "Fiyatlar haberlere, ekonomik döngüye ve gerçek oyuncu aktivitesine tepki verir",
     "choose": "Bir hisse aç…",
-    "hint": "Oyuncular çok maden kazınca madencilik hisseleri, çok yemek yiyince gıda hisseleri yükselir — borsa gerçek ekonomiyi yansıtır."
+    "hint": "Oyuncular çok maden kazınca madencilik hisseleri, çok yemek yiyince gıda hisseleri yükselir — borsa gerçek ekonomiyi yansıtır.",
+    "tabs": {
+      "all": "Tümü",
+      "production": "Üretim",
+      "services": "Hizmetler",
+      "mine": "Hisselerim"
+    },
+    "page": "Sayfa {{page}}/{{pages}}",
+    "top_up": "En çok yükselen",
+    "top_down": "En çok düşen",
+    "mine_value": "Portföy: **{{amount}}** ({{pnl}})",
+    "board_hint": "Alım satım yapmak veya grafiği görmek için bir hisse seç. Fiyatlar haberlere ve gerçek oyuncu aktivitesine göre değişir.",
+    "halted_short": "Durduruldu"
   },
   "view": {
     "chart_24h": "Son 24 saat",

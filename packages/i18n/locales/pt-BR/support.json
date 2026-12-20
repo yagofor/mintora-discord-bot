@@ -243,6 +243,8 @@
     "left": "Você saiu do sorteio.",
     "rerolled": "Novo(s) ganhador(es): {{users}}",
     "congrats": "🎉 Parabéns, {{users}} — vocês ganharam **{{title}}**! O prêmio já está na carteira.",
+    "notify_title": "Você ganhou um sorteio!",
+    "notify": "Você ganhou **{{title}}** — seu prêmio já foi entregue.",
     "started": "Sorteio #{{id}} iniciado.",
     "ended_manual": "Sorteio encerrado com {{count}} ganhador(es).",
     "titles": {

@@ -100,15 +100,14 @@ export async function sendMoney({ senderId, recipientId, amount, note, operation
     return { amount, tax, total: amount + tax, recipient, sender };
   });
   checkFunnel(null, { recipientId }).catch(() => {});
-  if (result.recipient.settings?.dmTransfers !== false) {
-    notify('transfer_received', {
-      userId: result.recipient.id,
-      locale: userLocale(result.recipient),
-      senderId: result.sender.id,
-      senderName: result.sender.displayName || result.sender.username,
-      amount: result.amount,
-      note: note ?? null,
-    }).catch(() => {});
-  }
+  notify('transfer_received', {
+    userId: result.recipient.id,
+    locale: userLocale(result.recipient),
+    senderId: result.sender.id,
+    senderName: result.sender.displayName || result.sender.username,
+    amount: result.amount,
+    note: note ?? null,
+    _settings: result.recipient.settings,
+  }).catch(() => {});
   return result;
 }

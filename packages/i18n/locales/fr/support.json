@@ -243,6 +243,8 @@
     "left": "Tu as quitté le concours.",
     "rerolled": "Nouveau(x) gagnant(s) : {{users}}",
     "congrats": "🎉 Félicitations {{users}} — vous avez gagné **{{title}}** ! Le prix est déjà dans votre portefeuille.",
+    "notify_title": "Tu as gagné un concours !",
+    "notify": "Tu as gagné **{{title}}** — ta récompense a été ajoutée à ton compte.",
     "started": "Concours #{{id}} lancé.",
     "ended_manual": "Concours terminé avec {{count}} gagnant(s).",
     "titles": {

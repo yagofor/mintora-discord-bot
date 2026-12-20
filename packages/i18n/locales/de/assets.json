@@ -190,6 +190,7 @@
     "errors": {
       "unknown": "Unbekanntes Unternehmen.",
       "slots": "Alle {{slots}} Unternehmensplätze sind belegt. Gewerbescheine bringen mehr.",
+      "duplicate": "Dieses Unternehmen gehört dir bereits. Jedes Unternehmen kannst du nur einmal besitzen.",
       "nothing": "Noch nichts zum Einsammeln.",
       "not_owned": "Dieses Unternehmen gehört dir nicht.",
       "max_level": "Bereits auf dem maximalen Level ({{max}})."

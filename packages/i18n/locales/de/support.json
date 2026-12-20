@@ -243,6 +243,8 @@
     "left": "Du hast das Gewinnspiel verlassen.",
     "rerolled": "Neue Gewinner: {{users}}",
     "congrats": "🎉 Glückwunsch {{users}} — ihr habt **{{title}}** gewonnen! Der Preis ist bereits in eurer Geldbörse.",
+    "notify_title": "Du hast ein Gewinnspiel gewonnen!",
+    "notify": "Du hast **{{title}}** gewonnen — dein Preis wurde gutgeschrieben.",
     "started": "Gewinnspiel #{{id}} gestartet.",
     "ended_manual": "Gewinnspiel mit {{count}} Gewinner(n) beendet.",
     "titles": {

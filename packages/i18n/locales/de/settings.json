@@ -11,6 +11,42 @@
   "passive": "Passivmodus",
   "passive_hint": "Der Passivmodus schützt dich vor Überfällen, aber du kannst selbst niemanden ausrauben. Ein Wechsel hat 24 h Abklingzeit.",
   "passive_locked": "du kannst {{when}} wieder wechseln",
+  "tabs": {
+    "general": "Allgemein",
+    "notifications": "Benachrichtigungen"
+  },
+  "notifications_summary": "{{enabled}}/{{total}} aktiv",
+  "notifications": {
+    "placeholder": "Wähle aus, welche DM-Benachrichtigungen du erhalten möchtest…",
+    "events_heading": "Ereignis-Benachrichtigungen",
+    "reminders_heading": "Erinnerungen",
+    "moderation_note": "Moderations-DMs (Sperren, Einsprüche) lassen sich nicht deaktivieren. Wichtige stummgeschaltete Ereignisse erscheinen weiterhin im Postfach.",
+    "presets": {
+      "all": "Alle aktivieren",
+      "essential": "Nur Wichtiges",
+      "none": "Alle stummschalten"
+    },
+    "categories": {
+      "transfers": "Überweisungen",
+      "banking": "Bank & Steuern",
+      "crime": "Verbrechen & Überfälle",
+      "markets": "Märkte & Börse",
+      "rewards": "Belohnungen & Gewinnspiele",
+      "reminderDaily": "Tägliche Belohnung",
+      "reminderEnergy": "Volle Energie",
+      "reminderVote": "Abstimmungs-Erinnerung"
+    },
+    "desc": {
+      "transfers": "Wenn dir jemand Geld überweist",
+      "banking": "Fällige Einlagen, überfällige Kredite und Vermögenssteuer",
+      "crime": "Wenn jemand versucht, dich auszurauben",
+      "markets": "Auktionsverkäufe, Börsengänge und Auftragszahlungen",
+      "rewards": "Saisonpreise, Lotterie, Empfehlungen, Gewinnspiele und Votes",
+      "reminderDaily": "Erinnere mich, wenn meine tägliche Belohnung bereit ist",
+      "reminderEnergy": "Erinnere mich, wenn meine Energie voll ist",
+      "reminderVote": "Erinnere mich, wenn ich wieder abstimmen kann"
+    }
+  },
   "server": {
     "title": "Server-Einstellungen",
     "language": "Standardsprache",

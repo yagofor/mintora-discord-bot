@@ -11,6 +11,42 @@
   "passive": "Pasif mod",
   "passive_hint": "Pasif mod seni soygunlardan korur ama sen de kimseyi soyamazsın. Değiştirmenin 24 saatlik bekleme süresi var.",
   "passive_locked": "{{when}} tekrar değiştirebilirsin",
+  "tabs": {
+    "general": "Genel",
+    "notifications": "Bildirimler"
+  },
+  "notifications_summary": "{{enabled}}/{{total}} açık",
+  "notifications": {
+    "placeholder": "DM bildirimi almak istediğin kategorileri seç…",
+    "events_heading": "Olay bildirimleri",
+    "reminders_heading": "Hatırlatıcılar",
+    "moderation_note": "Moderasyon bildirimleri (yasaklama, itiraz) kapatılamaz. Kapalı kategorilerdeki önemli olaylar yine gelen kutunda görünür.",
+    "presets": {
+      "all": "Tümünü aç",
+      "essential": "Sadece önemli",
+      "none": "Tümünü kapat"
+    },
+    "categories": {
+      "transfers": "Transferler",
+      "banking": "Banka ve vergi",
+      "crime": "Suç ve soygun",
+      "markets": "Pazar, ihale ve borsa",
+      "rewards": "Ödüller ve çekilişler",
+      "reminderDaily": "Günlük ödül",
+      "reminderEnergy": "Enerji dolumu",
+      "reminderVote": "Oy hatırlatıcısı"
+    },
+    "desc": {
+      "transfers": "Birinden para transferi aldığında",
+      "banking": "Vadeli mevduat, kredi gecikmesi ve servet vergisi",
+      "crime": "Biri seni soymaya çalıştığında",
+      "markets": "İhale satışları, halka arz ve sözleşme ödemeleri",
+      "rewards": "Sezon, piyango, davet, çekiliş ve oy ödülleri",
+      "reminderDaily": "Günlük ödülün hazır olduğunda hatırlat",
+      "reminderEnergy": "Enerjin tamamen dolduğunda hatırlat",
+      "reminderVote": "Tekrar oy verebileceğin zaman hatırlat"
+    }
+  },
   "server": {
     "title": "Sunucu ayarları",
     "language": "Varsayılan dil",

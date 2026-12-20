@@ -8,6 +8,7 @@ import { affordable, trackWeekly } from '../income/index.js';
 import { addItem } from '../items/index.js';
 import { claimOperation, post, sys, wallet } from '../ledger/index.js';
 import { reward } from '../monetary/index.js';
+import { buildNotificationSettingsPatch } from '../notifications/prefs.js';
 import { notify } from '../ports/notifier.js';
 import { addXp } from '../progression/levels.js';
 import { cancelReminder, scheduleReminder } from '../progression/reminders.js';
@@ -28,14 +29,14 @@ export const VOTE_STREAK_WINDOW_MS = 36 * 3_600_000;
 /** Minimum gap between two counted votes (top.gg retries a webhook several times). */
 const DUPLICATE_GAP_MS = 11 * 3_600_000;
 /** Real (CPI 100) coin reward of a single vote, before the streak bonus. */
-export const VOTE_REWARD = 1_500;
+export const VOTE_REWARD = 1_000;
 export const VOTE_ENERGY = 25;
 export const VOTE_XP = 30;
 /** +10 % per streak step, at most +100 %. */
 export const voteStreakBonus = (streak) => Math.min(1, Math.max(0, streak - 1) * 0.1);
-/** Crate dropped at a streak milestone (every 7th vote a rare one, every 3rd a common one). */
+/** Crate dropped at a streak milestone (every 14th vote a rare one, every 5th a common one). */
 export const voteCrate = (streak) =>
-  streak % 7 === 0 ? 'crate_rare' : streak % 3 === 0 ? 'crate_common' : null;
+  streak % 14 === 0 ? 'crate_rare' : streak % 5 === 0 ? 'crate_common' : null;
 
 export const voteUrl = (clientId = getEnv().DISCORD_CLIENT_ID) => `https://top.gg/bot/${clientId}/vote`;
 
@@ -160,15 +161,16 @@ export async function recordVote({
  * player can already vote.
  */
 export async function setVoteReminders(userId, enabled, { now = new Date() } = {}) {
-  await mergeUserJson(null, String(userId), 'settings', { voteReminders: Boolean(enabled) });
-  if (!enabled) {
-    await cancelReminder(null, userId, 'vote');
-    return { enabled: false, dueAt: null };
-  }
   const [user] = await getDb()
     .select()
     .from(users)
     .where(eq(users.id, String(userId)));
+  const patch = buildNotificationSettingsPatch(user?.settings, { reminderVote: Boolean(enabled) });
+  await mergeUserJson(null, String(userId), 'settings', patch);
+  if (!enabled) {
+    await cancelReminder(null, userId, 'vote');
+    return { enabled: false, dueAt: null };
+  }
   const status = voteStatus(user, now);
   const dueAt = status.canVote ? new Date(now.getTime() + 3 * 3_600_000) : status.nextAt;
   await scheduleReminder(null, userId, 'vote', dueAt, { url: voteUrl() });

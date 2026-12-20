@@ -1,9 +1,9 @@
-import { companies } from '@mintora/db';
-import { eq, sql } from 'drizzle-orm';
+import { companies, news } from '@mintora/db';
+import { and, eq, sql } from 'drizzle-orm';
 import { afterAll, beforeEach, describe, expect, it } from 'vitest';
 import { addItem } from '../src/items/index.js';
 import { auditLedger, getUserBalances, post, sys, wallet } from '../src/ledger/index.js';
-import { stepCompany, stockTick } from '../src/stocks/engine.js';
+import { maybeNews, recordCandle, stepCompany, stockTick } from '../src/stocks/engine.js';
 import {
   buyShares,
   cancelOrder,
@@ -157,5 +157,90 @@ describe.skipIf(!dbAvailable())('stock market', () => {
     expect(aero.listed).toBe(true);
     expect((await portfolio(null, user.id)).positions[0].shares).toBe(1000);
     expect((await auditLedger()).ok).toBe(true);
+  });
+
+  it('circuit breaker halts once and does not re-halt when the halt expires', async () => {
+    const db = getDb();
+    const t0 = new Date('2026-06-01T12:00:00.000Z');
+    const calmRng = () => 0.25;
+    await recordCandle(db, 'IRPK', 100, 0, new Date(t0.getTime() - 30 * 60_000));
+    await db
+      .update(companies)
+      .set({ price: 120, fundamental: 120, sentiment: 1, haltedUntil: null })
+      .where(eq(companies.ticker, 'IRPK'));
+
+    const first = await stockTick({ db, now: t0, rng: calmRng });
+    expect(first.halted).toBe(1);
+    const haltedRow = await getCompany(db, 'IRPK');
+    expect(haltedRow.haltedUntil?.getTime()).toBe(t0.getTime() + 10 * 60_000);
+
+    // During the halt, right after it expires (while the pre-shock candle is
+    // still inside the 65 min window), and on subsequent ticks within cooldown,
+    // the same historical move must not re-trigger the circuit breaker.
+    expect((await stockTick({ db, now: new Date(t0.getTime() + 5 * 60_000), rng: calmRng })).halted).toBe(0);
+    expect((await stockTick({ db, now: new Date(t0.getTime() + 11 * 60_000), rng: calmRng })).halted).toBe(0);
+    expect((await getCompany(db, 'IRPK')).haltedUntil?.getTime()).toBe(t0.getTime() + 10 * 60_000);
+    expect((await stockTick({ db, now: new Date(t0.getTime() + 22 * 60_000), rng: calmRng })).halted).toBe(0);
+
+    const haltNewsAfter = await db
+      .select()
+      .from(news)
+      .where(and(eq(news.ticker, 'IRPK'), eq(news.headlineKey, 'news:stock.halt')));
+    expect(haltNewsAfter).toHaveLength(1);
+
+    // After the 60 min halt cooldown passes, a genuine new >15% move from a
+    // post-halt candle can halt the stock again.
+    const t1 = new Date(t0.getTime() + 75 * 60_000);
+    await db
+      .update(companies)
+      .set({ price: 150, fundamental: 150, sentiment: 1 })
+      .where(eq(companies.ticker, 'IRPK'));
+    expect((await stockTick({ db, now: t1, rng: calmRng })).halted).toBe(1);
+    const allHaltNews = await db
+      .select()
+      .from(news)
+      .where(and(eq(news.ticker, 'IRPK'), eq(news.headlineKey, 'news:stock.halt')));
+    expect(allHaltNews).toHaveLength(2);
+  });
+
+  it('maybeNews enforces global and per-sector cooldowns and skips halted stocks', async () => {
+    const db = getDb();
+    const t0 = new Date('2026-06-01T12:00:00.000Z');
+    const list = await db.select().from(companies).where(eq(companies.listed, true));
+
+    // Halted stocks are never eligible.
+    const allHalted = list.map((company) => ({
+      ...company,
+      haltedUntil: new Date(t0.getTime() + 10 * 60_000),
+    }));
+    expect(await maybeNews(db, allHalted, { now: t0, rng: () => 0 })).toBeNull();
+
+    // First sector news succeeds with impact in [0.03, 0.08].
+    const first = await maybeNews(db, list, { now: t0, rng: () => 0 });
+    expect(first).not.toBeNull();
+    expect(first.kind).toBe('sector');
+    expect(Math.abs(first.impact)).toBeGreaterThanOrEqual(0.03);
+    expect(Math.abs(first.impact)).toBeLessThanOrEqual(0.08);
+
+    // Global 45 min cooldown blocks back-to-back sector news.
+    expect(await maybeNews(db, list, { now: new Date(t0.getTime() + 3 * 60_000), rng: () => 0 })).toBeNull();
+
+    // After global cooldown (50 min), another sector can fire while the first
+    // sector remains on its 240 min per-sector cooldown.
+    const second = await maybeNews(db, list, { now: new Date(t0.getTime() + 50 * 60_000), rng: () => 0 });
+    expect(second).not.toBeNull();
+    expect(second.sector).not.toBe(first.sector);
+
+    // Same sector is still blocked at 239 min, then eligible again at 240 min.
+    const onlyFirstSector = list.filter((company) => company.sector === first.sector);
+    expect(
+      await maybeNews(db, onlyFirstSector, { now: new Date(t0.getTime() + 239 * 60_000), rng: () => 0 }),
+    ).toBeNull();
+    const third = await maybeNews(db, onlyFirstSector, {
+      now: new Date(t0.getTime() + 240 * 60_000),
+      rng: () => 0,
+    });
+    expect(third).not.toBeNull();
+    expect(third.sector).toBe(first.sector);
   });
 });

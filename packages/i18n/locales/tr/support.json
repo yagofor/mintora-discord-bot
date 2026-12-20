@@ -243,6 +243,8 @@
     "left": "Çekilişten ayrıldın.",
     "rerolled": "Yeni kazanan(lar): {{users}}",
     "congrats": "🎉 Tebrikler {{users}} — **{{title}}** çekilişini kazandınız! Ödül cüzdanınızda.",
+    "notify_title": "Çekilişi kazandın!",
+    "notify": "**{{title}}** çekilişini kazandın — ödülün hesabına eklendi.",
     "started": "#{{id}} numaralı çekiliş başladı.",
     "ended_manual": "Çekiliş {{count}} kazananla bitti.",
     "titles": {

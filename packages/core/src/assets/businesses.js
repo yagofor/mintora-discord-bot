@@ -1,5 +1,5 @@
 import { userBusinesses, users } from '@mintora/db';
-import { and, asc, eq, sql } from 'drizzle-orm';
+import { and, asc, eq, gt, sql } from 'drizzle-orm';
 import {
   BUSINESS_MAP,
   BUSINESSES,
@@ -31,6 +31,7 @@ import { random } from '../util/random.js';
  * business is insured.
  */
 const HOUR = 3_600_000;
+const AUTO_COLLECT_ACTIVE_MS = 48 * HOUR;
 export const INCIDENT_CHANCE = 0.03;
 export const INCIDENT_LOSS = 0.3;
 
@@ -81,6 +82,7 @@ export async function buyBusiness({ userId, key, operationId, db = getDb() }) {
     if (user.level < business.level && !(user.prestige > 0))
       throw new AppError('common:level_locked', { level: business.level, current: user.level });
     const owned = await tx.select().from(userBusinesses).where(eq(userBusinesses.userId, user.id));
+    if (owned.some((row) => row.businessKey === key)) throw new AppError('assets:business.errors.duplicate');
     const slots = await businessSlots(tx, user);
     if (owned.length >= slots) throw new AppError('assets:business.errors.slots', { slots });
     const cost = businessPrice(business);
@@ -237,12 +239,18 @@ export function installBusinessHandlers(register) {
   register('auto_manager', hireManager);
 }
 
-/** Worker (hourly): collects for players with an active auto manager. */
+/** Worker (hourly): collects for players with an active auto manager who played recently. */
 export async function autoCollectBusinesses({ db = getDb(), now = new Date(), limit = 500 } = {}) {
+  const activeSince = new Date(now.getTime() - AUTO_COLLECT_ACTIVE_MS);
   const managed = await db
     .select({ id: users.id })
     .from(users)
-    .where(sql`(${users.flags}->>'autoManagerUntil')::timestamptz > ${now}`)
+    .where(
+      and(
+        sql`(${users.flags}->>'autoManagerUntil')::timestamptz > ${now}`,
+        gt(users.lastActiveAt, activeSince),
+      ),
+    )
     .limit(limit);
   let collected = 0;
   for (const { id } of managed) {

@@ -1,4 +1,4 @@
-import { users, votes } from '@mintora/core';
+import { notifications, users, votes } from '@mintora/core';
 import { getItem, itemLabel } from '@mintora/core/items/index.js';
 import { button, card, view } from '@mintora/discord-ui';
 import { defineCommand } from '../../framework/define.js';
@@ -12,7 +12,7 @@ export async function voteView(ctx) {
   const { t, f } = ctx;
   const user = await users.getUser(ctx.userId);
   const status = votes.voteStatus(user);
-  const reminders = user?.settings?.voteReminders === true;
+  const reminders = notifications.resolveNotificationPrefs(user?.settings).reminderVote;
   const crate = status.next.crate ? getItem(status.next.crate) : null;
   return view(
     card({
@@ -68,7 +68,8 @@ export default defineCommand({
   components: {
     async remind(ctx) {
       const user = await users.getUser(ctx.userId);
-      await votes.setVoteReminders(ctx.userId, user?.settings?.voteReminders !== true);
+      const current = notifications.resolveNotificationPrefs(user?.settings).reminderVote;
+      await votes.setVoteReminders(ctx.userId, !current);
       return ctx.update(await voteView(ctx));
     },
     async refresh(ctx) {

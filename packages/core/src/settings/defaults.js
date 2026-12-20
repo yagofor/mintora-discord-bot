@@ -46,8 +46,8 @@ export const DEFAULT_SETTINGS = {
 
   rewards: {
     daily: 1_000,
-    weekly: 7_500,
-    monthly: 30_000,
+    weekly: 5_000,
+    monthly: 15_000,
     streakBonus: 0.05,
     streakMaxBonus: 1.5,
     levelUpBase: 250,
@@ -147,7 +147,7 @@ export const DEFAULT_SETTINGS = {
     duelRake: 0.03,
     /** [minLevel, maxBet (real)] */
     vip: [
-      [1, 25_000],
+      [1, 10_000],
       [20, 250_000],
       [50, 2_000_000],
     ],
@@ -165,7 +165,7 @@ export const DEFAULT_SETTINGS = {
 
   season: {
     /** Premium pass price (real); half burned, half to the treasury. */
-    premiumPrice: 150_000,
+    premiumPrice: 250_000,
   },
 
   progression: {

@@ -72,8 +72,12 @@ describe.skipIf(!dbAvailable())('screens render valid Components V2 payloads', (
     expect(JSON.stringify(report.json)).not.toMatch(/"content":"[^"]*\bnews[:.][a-z_]+/);
   });
 
-  it('settings and tutorial', async () => {
-    expectValid(await settingsView(fakeContext(user, { prefix: 'settings' })));
-    expectValid(await startView(fakeContext(user, { prefix: 'start' })));
+  it.each(['en', 'tr'])('settings tabs and tutorial (%s)', async (locale) => {
+    const ctx = fakeContext(user, { locale, prefix: 'settings' });
+    const general = expectValid(await settingsView(ctx));
+    expect(JSON.stringify(general.json)).not.toMatch(/"content":"[^"]*\bsettings[:.][a-z_]+/);
+    const notifs = expectValid(await settingsView(ctx, 'notifications'));
+    expect(JSON.stringify(notifs.json)).not.toMatch(/"content":"[^"]*\bsettings[:.][a-z_]+/);
+    expectValid(await startView(fakeContext(user, { locale, prefix: 'start' })));
   });
 });

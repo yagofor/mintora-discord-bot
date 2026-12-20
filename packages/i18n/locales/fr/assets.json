@@ -190,6 +190,7 @@
     "errors": {
       "unknown": "Entreprise inconnue.",
       "slots": "Les {{slots}} emplacements d'entreprise sont occupés. Les licences en ajoutent.",
+      "duplicate": "Tu possèdes déjà cette entreprise. Chaque entreprise ne peut être possédée qu'une fois.",
       "nothing": "Rien à encaisser pour l'instant.",
       "not_owned": "Cette entreprise ne t'appartient pas.",
       "max_level": "Déjà au niveau maximal ({{max}})."

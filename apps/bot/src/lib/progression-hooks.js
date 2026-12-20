@@ -3,7 +3,7 @@ import { DAILY_COOLDOWN } from '@mintora/core/economy/rewards.js';
 import { payAchievementRewards } from '@mintora/core/progression/achievements.js';
 import { addXp } from '@mintora/core/progression/levels.js';
 import { ensureQuests, questPeriodKeys, questsCompletedSince } from '@mintora/core/progression/quests.js';
-import { scheduleReminder } from '@mintora/core/progression/reminders.js';
+import { reminderEnabled, scheduleReminder } from '@mintora/core/progression/reminders.js';
 import { button, card, cid, renderNotification, view } from '@mintora/discord-ui';
 import { levelUpCard } from '@mintora/discord-ui/canvas/index.js';
 import { AttachmentBuilder, MessageFlags } from 'discord.js';
@@ -45,13 +45,18 @@ async function commandXp(ctx) {
 }
 
 async function scheduleReminders(before, after) {
-  if (after.settings?.reminders !== true) return;
-  if (after.lastDailyAt && (!before.lastDailyAt || after.lastDailyAt > before.lastDailyAt)) {
+  if (
+    reminderEnabled(after, 'daily') &&
+    after.lastDailyAt &&
+    (!before.lastDailyAt || after.lastDailyAt > before.lastDailyAt)
+  ) {
     await scheduleReminder(null, after.id, 'daily', new Date(after.lastDailyAt.getTime() + DAILY_COOLDOWN));
   }
-  const energy = users.energyOf(after);
-  if (energy.fullAt && energy.energy < users.energyOf(before).energy)
-    await scheduleReminder(null, after.id, 'energy', energy.fullAt);
+  if (reminderEnabled(after, 'energy')) {
+    const energy = users.energyOf(after);
+    if (energy.fullAt && energy.energy < users.energyOf(before).energy)
+      await scheduleReminder(null, after.id, 'energy', energy.fullAt);
+  }
 }
 
 export async function afterInteraction(ctx, entry, { command = false } = {}) {

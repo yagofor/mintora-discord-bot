@@ -14,11 +14,12 @@ import {
   recentTrades,
   refineGold,
   sellShares,
+  stockBoard,
   subscribeIpo,
 } from '@mintora/core/stocks/trading.js';
 import { worldState } from '@mintora/db';
-import { alert, button, card, select, view } from '@mintora/discord-ui';
-import { lineChart } from '@mintora/discord-ui/canvas/index.js';
+import { alert, button, card, select, tabsRow, view } from '@mintora/discord-ui';
+import { lineChart, marketBoardImage } from '@mintora/discord-ui/canvas/index.js';
 import { AttachmentBuilder } from 'discord.js';
 import { eq } from 'drizzle-orm';
 import { defineCommand, o } from '../../framework/define.js';
@@ -28,49 +29,160 @@ import { amountModal, economyFooter } from '../../lib/ui.js';
 const change = (company) => (company.prevClose > 0 ? company.price / company.prevClose - 1 : 0);
 const coins = (value) => BigInt(Math.max(0, Math.round(value)));
 
-export async function marketView(ctx) {
+const PRODUCTION_SECTORS = new Set(['mining', 'farming', 'fishing', 'forestry', 'food', 'energy']);
+const TABS = ['all', 'production', 'services', 'mine'];
+const TAB_EMOJI = { all: '💹', production: '🏭', services: '🏢', mine: '💼' };
+const PAGE_SIZE = 12;
+
+/**
+ * Pure renderer for the stock exchange board (visual grid + summary + tabs +
+ * pagination + actions), matching the city market board layout.
+ */
+export async function renderMarketBoard(ctx, { category = 'all', page = 0, listed, ipos, pf }) {
   const { t, f } = ctx;
-  const list = (await listCompanies()).filter((company) => company.kind === 'stock');
-  const listed = list.filter((company) => company.listed);
-  const ipos = list.filter((company) => !company.listed && company.ipo && !company.ipo.settled);
-  const lines = listed.map((company) => {
-    const halted = company.haltedUntil && company.haltedUntil > new Date() ? ' ⏸️' : '';
-    return `${company.emoji} \`${company.ticker.padEnd(4)}\` **${f.money(coins(company.price))}** ${f.delta(change(company))}${halted}\n-# ${company.name} · ${t(`stocks:sectors.${company.sector}`)}`;
-  });
+  const tab = TABS.includes(category) ? category : 'all';
+  const owned = new Map(pf.positions.map((position) => [position.ticker, position]));
+
+  const board = listed
+    .filter(({ company }) => {
+      if (tab === 'mine') return owned.has(company.ticker);
+      if (tab === 'production') return PRODUCTION_SECTORS.has(company.sector);
+      if (tab === 'services') return !PRODUCTION_SECTORS.has(company.sector);
+      return true;
+    })
+    .sort((a, b) =>
+      tab === 'mine'
+        ? (owned.get(b.company.ticker)?.value ?? 0) - (owned.get(a.company.ticker)?.value ?? 0)
+        : (owned.has(b.company.ticker) ? 1 : 0) - (owned.has(a.company.ticker) ? 1 : 0) ||
+          a.company.ticker.localeCompare(b.company.ticker),
+    );
+
+  const pages = Math.max(1, Math.ceil(board.length / PAGE_SIZE));
+  const current = Math.min(Math.max(0, Number(page) || 0), pages - 1);
+  const shown = board.slice(current * PAGE_SIZE, (current + 1) * PAGE_SIZE);
+  const files = [];
+  const body = [];
+
+  if (shown.length) {
+    const png = await marketBoardImage({
+      tiles: shown.map(({ company, price, change: delta, points, halted }) => {
+        const pos = owned.get(company.ticker);
+        return {
+          emoji: company.emoji,
+          name: company.name,
+          sub: `${company.ticker} · ${halted ? t('stocks:market.halted_short') : t(`stocks:sectors.${company.sector}`)}`,
+          price: f.num(coins(price)),
+          change: delta,
+          points,
+          owned: pos ? `× ${f.compact(pos.shares)}` : null,
+          highlight: tab !== 'mine' && Boolean(pos),
+          halted,
+        };
+      }),
+    });
+    files.push(new AttachmentBuilder(png, { name: 'stocks.png' }));
+    body.push({ gallery: [{ url: 'attachment://stocks.png', description: t('stocks:market.title') }] });
+  }
+
+  const movers = board
+    .filter(({ change: delta }) => Math.abs(delta) > 0.001)
+    .sort((a, b) => b.change - a.change);
+  const summary = [];
+  if (movers.length && movers[0].change > 0)
+    summary.push(
+      `📈 ${t('stocks:market.top_up')} · ${movers[0].company.emoji} **${movers[0].company.name}** (${movers[0].company.ticker}) ${f.delta(movers[0].change, { icons: false })}`,
+    );
+  const last = movers[movers.length - 1];
+  if (last && last.change < 0)
+    summary.push(
+      `📉 ${t('stocks:market.top_down')} · ${last.company.emoji} **${last.company.name}** (${last.company.ticker}) ${f.delta(last.change, { icons: false })}`,
+    );
+  if (pf.positions.length)
+    summary.push(
+      `💼 ${t('stocks:market.mine_value', {
+        amount: f.money(coins(pf.value)),
+        pnl: f.delta(pf.pnl / Math.max(1, pf.cost), { icons: false }),
+      })}`,
+    );
+  if (ipos.length)
+    summary.push(`🔔 ${t('stocks:ipo.banner', { names: ipos.map((c) => c.name).join(', ') })}`);
+  if (!board.length && tab === 'mine') summary.push(t('stocks:portfolio.empty'));
+  if (summary.length) body.push(summary.join('\n'));
+  body.push(`-# ${t('stocks:market.board_hint')}`);
+
+  const rows = [
+    tabsRow(
+      TABS.map((key) => ({
+        key,
+        label: t(`stocks:market.tabs.${key}`),
+        emoji: TAB_EMOJI[key],
+      })),
+      tab,
+      (key) => ctx.id('tab', key, 0),
+    ),
+  ];
+  if (shown.length)
+    rows.push([
+      select({
+        id: ctx.id('view'),
+        placeholder: t('stocks:market.choose'),
+        options: shown.map(({ company, price, change: delta, halted }) => {
+          const pos = owned.get(company.ticker);
+          return {
+            label: `${company.ticker} · ${company.name}`.slice(0, 100),
+            value: company.ticker,
+            emoji: company.emoji,
+            description: [
+              `${f.num(coins(price))} ${ctx.brand.currencySymbol ?? ''}`.trim(),
+              delta ? f.delta(delta, { icons: false }) : null,
+              halted ? `⏸️ ${t('stocks:market.halted_short')}` : null,
+              pos ? t('common:amounts.owned', { count: f.num(pos.shares) }) : null,
+            ]
+              .filter(Boolean)
+              .join(' · ')
+              .slice(0, 100),
+          };
+        }),
+      }),
+    ]);
+  rows.push([
+    button({ id: ctx.id('pg', tab, current - 1), emoji: '◀️', disabled: current === 0 }),
+    button({
+      id: ctx.id('ref', tab, current),
+      label: t('stocks:market.page', { page: current + 1, pages }),
+      emoji: '🔄',
+    }),
+    button({ id: ctx.id('pg', tab, current + 1), emoji: '▶️', disabled: current >= pages - 1 }),
+  ]);
+  rows.push([
+    button({ id: ctx.id('pf'), label: t('stocks:portfolio.title'), emoji: '💼', style: 'primary' }),
+    button({ id: ctx.id('orders'), label: t('stocks:orders.title'), emoji: '📋' }),
+    ipos.length
+      ? button({ id: ctx.id('ipo'), label: t('stocks:ipo.title'), emoji: '🔔', style: 'success' })
+      : null,
+  ]);
+
   return view(
     card({
       accent: 'stocks',
       icon: '💹',
       title: t('stocks:market.title'),
-      subtitle: t('stocks:market.subtitle'),
-      body: [
-        lines.join('\n'),
-        ipos.length ? `🔔 ${t('stocks:ipo.banner', { names: ipos.map((c) => c.name).join(', ') })}` : null,
-        `-# ${t('stocks:market.hint')}`,
-      ],
-      rows: [
-        [
-          select({
-            id: ctx.id('view'),
-            placeholder: t('stocks:market.choose'),
-            options: listed.map((company) => ({
-              label: `${company.ticker} · ${company.name}`,
-              value: company.ticker,
-              emoji: company.emoji,
-            })),
-          }),
-        ],
-        [
-          button({ id: ctx.id('pf'), label: t('stocks:portfolio.title'), emoji: '💼', style: 'primary' }),
-          button({ id: ctx.id('orders'), label: t('stocks:orders.title'), emoji: '📋' }),
-          ipos.length
-            ? button({ id: ctx.id('ipo'), label: t('stocks:ipo.title'), emoji: '🔔', style: 'success' })
-            : null,
-        ],
-      ],
+      subtitle: t(`stocks:market.tabs.${tab}`),
+      body,
+      rows,
       footer: economyFooter(ctx),
     }),
+    { files },
   );
+}
+
+/**
+ * Stock exchange board: a visual grid of stock tiles (icon, price, 24h change,
+ * sparkline, sector/halt status, owned shares) matching the city market board.
+ */
+export async function marketView(ctx, category = 'all', page = 0) {
+  const [{ listed, ipos }, pf] = await Promise.all([stockBoard(), portfolio(null, ctx.userId)]);
+  return renderMarketBoard(ctx, { category, page, listed, ipos, pf });
 }
 
 export async function tickerView(ctx, ticker, hours = 24) {
@@ -238,13 +350,16 @@ export async function ipoView(ctx) {
         `-# ${t('stocks:ipo.hint')}`,
       ],
       rows: [
-        list.map((company) =>
-          button({
-            id: ctx.id('subm', company.ticker),
-            label: t('stocks:ipo.subscribe', { ticker: company.ticker }),
-            style: 'success',
-          }),
-        ),
+        list.length
+          ? list.map((company) =>
+              button({
+                id: ctx.id('subm', company.ticker),
+                label: t('stocks:ipo.subscribe', { ticker: company.ticker }),
+                style: 'success',
+              }),
+            )
+          : null,
+        [button({ id: ctx.id('market'), label: t('common:back'), emoji: '↩️' })],
       ],
     }),
   );
@@ -306,7 +421,20 @@ const heldShares = async (userId, ticker) =>
 
 const sharedComponents = {
   async market(ctx) {
+    await ctx.defer();
     return ctx.update(await marketView(ctx));
+  },
+  async tab(ctx) {
+    await ctx.defer();
+    return ctx.update(await marketView(ctx, ctx.args[0], 0));
+  },
+  async pg(ctx) {
+    await ctx.defer();
+    return ctx.update(await marketView(ctx, ctx.args[0], Number(ctx.args[1])));
+  },
+  async ref(ctx) {
+    await ctx.defer();
+    return ctx.update(await marketView(ctx, ctx.args[0], Number(ctx.args[1])));
   },
   async view(ctx) {
     await ctx.defer();
@@ -496,6 +624,7 @@ export default [
         case 'orders':
           return ctx.reply(await ordersView(ctx));
         default:
+          await ctx.defer();
           return ctx.reply(await marketView(ctx));
       }
     },

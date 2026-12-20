@@ -9,10 +9,10 @@ export const TIER_NUMERALS = Object.freeze(['I', 'II', 'III', 'IV', 'V']);
 /** Real-value coin and XP reward per tier index. */
 export const TIER_REWARDS = Object.freeze([
   { coins: 1_000, xp: 100 },
-  { coins: 5_000, xp: 300 },
-  { coins: 20_000, xp: 800 },
-  { coins: 75_000, xp: 2_000 },
-  { coins: 250_000, xp: 5_000 },
+  { coins: 4_000, xp: 300 },
+  { coins: 12_000, xp: 800 },
+  { coins: 40_000, xp: 2_000 },
+  { coins: 120_000, xp: 5_000 },
 ]);
 
 export const ACHIEVEMENT_CATEGORIES = Object.freeze(['career', 'finance', 'casino', 'crime', 'progress']);

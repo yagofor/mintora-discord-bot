@@ -19,6 +19,7 @@ export * as monetary from './monetary/index.js';
 export { PHASE_ICONS, PHASE_MULTIPLIERS, PHASES } from './monetary/model.js';
 export * as networth from './networth/index.js';
 export * as news from './news/index.js';
+export * as notifications from './notifications/prefs.js';
 export * as notifier from './ports/notifier.js';
 export * as levels from './progression/levels.js';
 export * as stats from './progression/stats.js';

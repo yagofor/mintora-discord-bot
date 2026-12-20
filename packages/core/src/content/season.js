@@ -19,11 +19,11 @@ export const SEASON_THEMES = Object.freeze([
 
 /** Leaderboard prizes at season end (real). */
 export const SEASON_PRIZES = Object.freeze([
-  { rank: 1, coins: 1_000_000, title: 'season_champion' },
-  { rank: 2, coins: 500_000, title: 'season_finalist' },
-  { rank: 3, coins: 500_000, title: 'season_finalist' },
-  { rank: 10, coins: 150_000 },
-  { rank: 25, coins: 50_000 },
+  { rank: 1, coins: 250_000, title: 'season_champion' },
+  { rank: 2, coins: 125_000, title: 'season_finalist' },
+  { rank: 3, coins: 125_000, title: 'season_finalist' },
+  { rank: 10, coins: 50_000 },
+  { rank: 25, coins: 20_000 },
 ]);
 
 export function prizeFor(rank) {
@@ -44,6 +44,19 @@ export const SEASON_PRIZE_FULL_FIELD = 50;
  */
 export const prizeScale = (qualified) => Math.min(1, Math.max(0.1, qualified / SEASON_PRIZE_FULL_FIELD));
 
+const PREMIUM_CRATES = Object.freeze({
+  5: 'crate_rare',
+  10: 'crate_seasonal',
+  15: 'crate_rare',
+  20: 'crate_epic',
+  25: 'crate_rare',
+  30: 'crate_seasonal',
+  35: 'crate_rare',
+  40: 'crate_epic',
+  45: 'crate_seasonal',
+  50: 'crate_legendary',
+});
+
 /**
  * Rewards of a tier (1-based): `{ free, premium }`, each
  * `{ coins?: number, item?: string, qty?: number, title?: string, badge?: string }`.
@@ -51,7 +64,9 @@ export const prizeScale = (qualified) => Math.min(1, Math.max(0.1, qualified / S
 export function tierRewards(tier) {
   const free = {};
   const premium = {};
-  if (tier % 10 === 0) free.item = tier === 50 ? 'crate_epic' : 'crate_rare';
+  if (tier === 50) free.item = 'crate_epic';
+  else if (tier % 20 === 0) free.item = 'crate_rare';
+  else if (tier % 10 === 0) free.item = 'crate_common';
   else if (tier % 5 === 0) free.item = 'xp_boost';
   else if (tier % 3 === 0) free.item = 'energy_potion';
   else free.coins = 400 + tier * 60;
@@ -61,10 +76,9 @@ export function tierRewards(tier) {
     premium.title = 'season_legend';
     premium.badge = 'season';
   } else if (tier === 25) {
-    premium.item = 'crate_seasonal';
+    premium.item = 'crate_rare';
     premium.title = 'season_veteran';
-  } else if (tier % 10 === 0) premium.item = 'crate_seasonal';
-  else if (tier % 5 === 0) premium.item = 'crate_epic';
+  } else if (PREMIUM_CRATES[tier]) premium.item = PREMIUM_CRATES[tier];
   else if (tier % 4 === 0) premium.item = 'work_boost';
   else if (tier % 7 === 0) premium.item = 'streak_freeze';
   else premium.coins = 1_200 + tier * 180;

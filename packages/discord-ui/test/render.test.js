@@ -32,6 +32,21 @@ describe('notifications', () => {
     });
     expect(inspectPayload(payload).ok).toBe(true);
   });
+
+  it.each(['en', 'tr'])('giveaway_won DM renders a valid Components V2 payload (%s)', (locale) => {
+    for (const data of [
+      { title: 'Daily giveaway', coins: '5000', item: null },
+      { title: 'Crate drop', coins: '0', item: 'crate_common' },
+      { title: 'Mega giveaway', coins: '25000', item: 'crate_rare' },
+    ]) {
+      const payload = renderNotification('giveaway_won', { ...data, locale });
+      const report = inspectPayload(payload);
+      expect(report.problems).toEqual([]);
+      const raw = JSON.stringify(report.json);
+      expect(raw).toContain(data.title);
+      expect(raw).not.toContain('support:giveaways');
+    }
+  });
 });
 
 describe('formatter', () => {

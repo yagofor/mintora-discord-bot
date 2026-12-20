@@ -18,7 +18,19 @@
     "title": "Stock Exchange",
     "subtitle": "Prices react to news, the business cycle and real player activity",
     "choose": "Open a stock…",
-    "hint": "Mining stocks rise when players mine a lot, food stocks when they eat — the market reflects the real economy."
+    "hint": "Mining stocks rise when players mine a lot, food stocks when they eat — the market reflects the real economy.",
+    "tabs": {
+      "all": "All",
+      "production": "Production",
+      "services": "Services",
+      "mine": "My shares"
+    },
+    "page": "Page {{page}}/{{pages}}",
+    "top_up": "Top riser",
+    "top_down": "Top faller",
+    "mine_value": "Portfolio: **{{amount}}** ({{pnl}})",
+    "board_hint": "Pick a stock to trade or view its chart. Prices react to news and real player activity.",
+    "halted_short": "Halted"
   },
   "view": {
     "chart_24h": "Last 24 hours",

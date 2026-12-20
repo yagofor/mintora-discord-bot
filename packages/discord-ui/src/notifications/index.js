@@ -4,4 +4,5 @@ import './casino.js';
 import './economy.js';
 import './moderation.js';
 import './progression.js';
+import './support.js';
 import './system.js';

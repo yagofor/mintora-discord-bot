@@ -18,7 +18,19 @@
     "title": "Börse",
     "subtitle": "Kurse reagieren auf Nachrichten, die Konjunktur und echte Spieleraktivität",
     "choose": "Aktie öffnen…",
-    "hint": "Bergbauaktien steigen, wenn Spieler viel abbauen, Lebensmittelaktien, wenn sie essen — der Markt spiegelt die echte Wirtschaft."
+    "hint": "Bergbauaktien steigen, wenn Spieler viel abbauen, Lebensmittelaktien, wenn sie essen — der Markt spiegelt die echte Wirtschaft.",
+    "tabs": {
+      "all": "Alle",
+      "production": "Produktion",
+      "services": "Dienste",
+      "mine": "Meine Aktien"
+    },
+    "page": "Seite {{page}}/{{pages}}",
+    "top_up": "Größter Gewinner",
+    "top_down": "Größter Verlierer",
+    "mine_value": "Depot: **{{amount}}** ({{pnl}})",
+    "board_hint": "Wähle eine Aktie zum Handeln oder für den Chart. Kurse reagieren auf Nachrichten und echte Spieleraktivität.",
+    "halted_short": "Ausgesetzt"
   },
   "view": {
     "chart_24h": "Letzte 24 Stunden",

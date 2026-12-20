@@ -190,6 +190,7 @@
     "errors": {
       "unknown": "Negócio desconhecido.",
       "slots": "Todos os {{slots}} espaços de negócio estão em uso. Alvarás liberam mais.",
+      "duplicate": "Você já tem este negócio. Cada negócio só pode ser possuído uma vez.",
       "nothing": "Ainda não há nada para coletar.",
       "not_owned": "Esse negócio não é seu.",
       "max_level": "Já está no nível máximo ({{max}})."

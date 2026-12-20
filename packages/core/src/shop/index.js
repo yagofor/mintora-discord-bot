@@ -40,11 +40,11 @@ const SECTOR_BY_CATEGORY = Object.freeze({
 /** Black market goods: items that are never in the shop, or shop items at a premium (real prices). */
 export const BLACK_MARKET = Object.freeze([
   { item: 'egg_legendary', price: 2_500_000, weight: 1 },
-  { item: 'crate_seasonal', price: 400_000, weight: 2 },
+  { item: 'crate_seasonal', price: 250_000, weight: 2 },
   { item: 'season_relic', price: 1_200_000, weight: 1 },
   { item: 'luck_potion', markup: 1.6, weight: 3 },
   { item: 'lawyer_card', markup: 1.5, weight: 3 },
-  { item: 'crate_legendary', markup: 0.85, weight: 1 },
+  { item: 'crate_legendary', markup: 1.1, weight: 1 },
   { item: 'bodyguard', markup: 1.4, weight: 2 },
 ]);
 
@@ -212,7 +212,7 @@ export async function refreshDailyDeals({ db = getDb(), now = new Date(), count 
     .limit(1);
   if (active) return [];
   const pool = allItems().filter(
-    (item) => isShopItem(item) && !['collectible', 'upgrade', 'diploma'].includes(item.category),
+    (item) => isShopItem(item) && !['collectible', 'upgrade', 'diploma', 'crate'].includes(item.category),
   );
   const picks = shuffle(pool).slice(0, count);
   const endsAt = nextDayStart(now);

@@ -225,6 +225,28 @@ describe.skipIf(!dbAvailable())('giveaway and live event screens', () => {
       ok(call.at(-1));
   });
 
+  it('worker: concurrent postNews calls never double-post and one send error does not stop the rest', async () => {
+    const api = fakeApi();
+    await createNews(null, { kind: 'record', headlineKey: 'news:jackpot', params: { amount: '50000' } });
+    const [a, b] = await Promise.all([postNews({ api }), postNews({ api })]);
+    expect(a.posted + b.posted).toBe(1);
+    expect(api.calls.filter((call) => call[0] === 'send')).toHaveLength(1);
+
+    await createNews(null, { kind: 'record', headlineKey: 'news:jackpot', params: { amount: '10000' } });
+    await createNews(null, { kind: 'record', headlineKey: 'news:jackpot', params: { amount: '20000' } });
+    let attempt = 0;
+    const partialApi = fakeApi();
+    const realSend = partialApi.send;
+    partialApi.send = async (channelId, payload) => {
+      attempt++;
+      if (attempt === 1) throw new Error('discord 500');
+      return realSend(channelId, payload);
+    };
+    expect((await postNews({ api: partialApi })).posted).toBe(1);
+    expect(partialApi.calls.filter((call) => call[0] === 'send')).toHaveLength(1);
+    expect((await postNews({ api: partialApi })).posted).toBe(0);
+  });
+
   it('worker: a network error while editing a panel never posts a duplicate', async () => {
     const api = fakeApi();
     await postLiveLeaderboard({ api }); // a stored message exists from now on

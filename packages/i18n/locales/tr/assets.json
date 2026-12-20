@@ -190,6 +190,7 @@
     "errors": {
       "unknown": "Bilinmeyen işletme.",
       "slots": "{{slots}} işletme yuvasının hepsi dolu. Lisanslar yeni yuva ekler.",
+      "duplicate": "Bu işletmeye zaten sahipsin. Her işletmeden yalnızca bir tane olabilir.",
       "nothing": "Henüz toplanacak bir şey yok.",
       "not_owned": "Bu işletme senin değil.",
       "max_level": "Zaten en yüksek seviyede ({{max}})."

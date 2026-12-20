@@ -114,8 +114,9 @@ describe('balance fixes (pure)', () => {
 
   it('vote streak milestones drop crates', () => {
     expect(voteCrate(1)).toBeNull();
-    expect(voteCrate(3)).toBe('crate_common');
-    expect(voteCrate(7)).toBe('crate_rare');
+    expect(voteCrate(3)).toBeNull();
+    expect(voteCrate(5)).toBe('crate_common');
+    expect(voteCrate(14)).toBe('crate_rare');
   });
 });
 
@@ -166,8 +167,8 @@ describe.skipIf(!dbAvailable())('balance fixes (database)', () => {
     const before = (await getUserBalances(null, idle.id)).wallet;
     const result = await rolloverSeason();
     expect(result.winners.map((winner) => winner.userId)).toEqual([active.id]);
-    // one qualified player → 10 % of the 1,000,000 champion prize (scaled like every reward)
-    expect(BigInt(result.winners[0].coins)).toBeLessThan(200_000n);
+    // one qualified player → 10 % of the 250,000 champion prize (scaled like every reward)
+    expect(BigInt(result.winners[0].coins)).toBeLessThan(50_000n);
     expect((await getUserBalances(null, idle.id)).wallet).toBe(before);
     const progress = await getDb().select().from(seasonProgress).where(eq(seasonProgress.userId, idle.id));
     expect(progress.length).toBeGreaterThan(0);

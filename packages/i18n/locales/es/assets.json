@@ -190,6 +190,7 @@
     "errors": {
       "unknown": "Negocio desconocido.",
       "slots": "Los {{slots}} huecos de negocio están ocupados. Las licencias añaden más.",
+      "duplicate": "Ya tienes este negocio. Cada negocio solo se puede tener una vez.",
       "nothing": "Todavía no hay nada que cobrar.",
       "not_owned": "Ese negocio no es tuyo.",
       "max_level": "Ya está en el nivel máximo ({{max}})."

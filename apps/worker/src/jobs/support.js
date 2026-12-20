@@ -279,20 +279,20 @@ export async function postNews({ api = rest(), db = getDb() } = {}) {
   if (!ready(api)) return { skipped: true };
   const channelId = supportChannel('news');
   if (!channelId) return { skipped: true };
-  const items = await news.unpostedNews(db, { limit: 5 });
-  for (const item of items)
-    await api
-      .send(
+  const items = await news.claimUnpostedNews(db, { limit: 5 });
+  let posted = 0;
+  for (const item of items) {
+    try {
+      await api.send(
         channelId,
         newsArticleView(i18n(), item, { rows: [[translateSelect(i18n().t, 'news', item.id)]] }),
-      )
-      .catch((error) => log.debug({ err: error }, 'news post failed'));
-  if (items.length)
-    await news.markNewsPosted(
-      db,
-      items.map((item) => item.id),
-    );
-  return { posted: items.length };
+      );
+      posted++;
+    } catch (error) {
+      log.debug({ err: error, newsId: item.id }, 'news post failed');
+    }
+  }
+  return { posted };
 }
 
 export async function postDailyReport({ api = rest() } = {}) {

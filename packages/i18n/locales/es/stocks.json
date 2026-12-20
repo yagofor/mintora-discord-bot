@@ -18,7 +18,19 @@
     "title": "Bolsa de valores",
     "subtitle": "Los precios reaccionan a las noticias, al ciclo económico y a la actividad real de los jugadores",
     "choose": "Abrir una acción…",
-    "hint": "Las acciones mineras suben cuando los jugadores minan mucho y las de alimentación cuando comen: el mercado refleja la economía real."
+    "hint": "Las acciones mineras suben cuando los jugadores minan mucho y las de alimentación cuando comen: el mercado refleja la economía real.",
+    "tabs": {
+      "all": "Todas",
+      "production": "Producción",
+      "services": "Servicios",
+      "mine": "Mis acciones"
+    },
+    "page": "Página {{page}}/{{pages}}",
+    "top_up": "Mayor subida",
+    "top_down": "Mayor caída",
+    "mine_value": "Cartera: **{{amount}}** ({{pnl}})",
+    "board_hint": "Elige una acción para operar o ver su gráfico. Los precios reaccionan a las noticias y a la actividad real.",
+    "halted_short": "Suspendida"
   },
   "view": {
     "chart_24h": "Últimas 24 horas",

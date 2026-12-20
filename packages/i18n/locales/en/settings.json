@@ -11,6 +11,42 @@
   "passive": "Passive mode",
   "passive_hint": "Passive mode protects you from robberies but you can't rob others. Switching has a 24h cooldown.",
   "passive_locked": "you can switch again {{when}}",
+  "tabs": {
+    "general": "General",
+    "notifications": "Notifications"
+  },
+  "notifications_summary": "{{enabled}}/{{total}} enabled",
+  "notifications": {
+    "placeholder": "Choose which DM notifications to receive…",
+    "events_heading": "Event notifications",
+    "reminders_heading": "Reminders",
+    "moderation_note": "Moderation DMs (bans, appeals) cannot be turned off. Important muted events still appear in your inbox.",
+    "presets": {
+      "all": "Enable all",
+      "essential": "Essential only",
+      "none": "Mute all"
+    },
+    "categories": {
+      "transfers": "Transfers",
+      "banking": "Banking & tax",
+      "crime": "Crime & robberies",
+      "markets": "Markets & stocks",
+      "rewards": "Rewards & giveaways",
+      "reminderDaily": "Daily reward",
+      "reminderEnergy": "Energy full",
+      "reminderVote": "Vote reminder"
+    },
+    "desc": {
+      "transfers": "When someone sends you money",
+      "banking": "Matured deposits, overdue loans, and wealth tax",
+      "crime": "When someone tries to rob you",
+      "markets": "Auction sales, IPO allocations, and contract payouts",
+      "rewards": "Season prizes, lottery, referrals, giveaways, and votes",
+      "reminderDaily": "Remind me when my daily reward is ready",
+      "reminderEnergy": "Remind me when my energy is full",
+      "reminderVote": "Remind me when I can vote again"
+    }
+  },
   "server": {
     "title": "Server settings",
     "language": "Default language",

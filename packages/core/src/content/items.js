@@ -165,16 +165,16 @@ export const ITEMS = [
   material('jewelry', '💍', 3_200, 'mining', 'epic'),
 
   /* ── Food (energy) ── */
-  food('apple', '🍎', 40, 8),
-  food('bread', '🍞', 70, 14),
-  food('fries', '🍟', 90, 16),
-  food('salad', '🥗', 120, 22),
-  food('coffee_cup', '☕', 140, 18, 'common', { data: { xpBoost: 0.05 } }),
-  food('fish_sandwich', '🥪', 200, 32, 'uncommon'),
-  food('pizza', '🍕', 260, 40, 'uncommon'),
-  food('sushi', '🍱', 420, 55, 'rare', { level: 10 }),
-  food('strawberry_cake', '🍰', 380, 50, 'rare'),
-  food('energy_drink', '🥤', 650, 60, 'rare', { level: 5, data: { overflow: true } }),
+  food('apple', '🍎', 60, 8),
+  food('bread', '🍞', 110, 14),
+  food('fries', '🍟', 140, 16),
+  food('salad', '🥗', 180, 22),
+  food('coffee_cup', '☕', 210, 18, 'common', { data: { xpBoost: 0.05 } }),
+  food('fish_sandwich', '🥪', 300, 32, 'uncommon'),
+  food('pizza', '🍕', 390, 40, 'uncommon'),
+  food('sushi', '🍱', 630, 55, 'rare', { level: 10 }),
+  food('strawberry_cake', '🍰', 570, 50, 'rare'),
+  food('energy_drink', '🥤', 980, 60, 'rare', { level: 5, data: { overflow: true } }),
   food('golden_feast', '🍗', 4_000, 100, 'legendary', { shop: false, data: { overflow: true } }),
 
   /* ── Tools ── */
@@ -391,7 +391,7 @@ export const ITEMS = [
     category: 'consumable',
     emoji: '🤵',
     rarity: 'epic',
-    price: 120_000,
+    price: 300_000,
     shop: true,
     level: 15,
     data: { autoCollectDays: 7 },
@@ -460,8 +460,8 @@ export const ITEMS = [
   ...[
     ['crate_common', '📦', 5_000, 'common'],
     ['crate_rare', '🎁', 40_000, 'rare'],
-    ['crate_epic', '🧰', 250_000, 'epic'],
-    ['crate_legendary', '👑', 1_500_000, 'legendary'],
+    ['crate_epic', '🧰', 200_000, 'epic'],
+    ['crate_legendary', '👑', 1_000_000, 'legendary'],
     ['crate_seasonal', '🎆', null, 'epic'],
   ].map(([key, emoji, price, rarity]) => ({
     key,

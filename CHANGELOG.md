@@ -4,6 +4,32 @@ Every release is a `## <version> - <date>` section. When the version in
 `package.json` changes, the bot posts that section to the support server's
 #changelog channel automatically (translations: `CHANGELOG.<locale>.md`).
 
+## 1.3.0 - 2026-12-21
+
+### ✨ New
+
+- **Notification settings:** `/settings` has a new **Notifications** tab. Choose which DMs you get: transfers, banking, robberies, markets, rewards, and the daily, energy and vote reminders, each on its own. Quick buttons turn everything on, only the important ones, or everything off. Ban and appeal messages always arrive.
+- **New `/stocks` board:** the stock market now looks and works like `/market`: a picture board with price, 24 h change and a mini chart for every company; tabs for all stocks, industry, services and your own shares; pages; and a top gainer / top loser summary. Buying, selling, orders, IPOs and charts work as before.
+
+### ⚖️ Balance
+
+Mintora's economy paid far more for luck and idle income than for actually playing. This update makes working, contracts, crafting and the market the main way to earn.
+
+- **Work pays more:** service job wages are up 60 %, and miners, farmers, lumberjacks and fishers gather about 50 % more per shift. Shop food costs 50 % more, so energy keeps the same value.
+- **Businesses:** revenue is about 70 % lower and running costs rise to 25 %. A business now pays for itself in roughly 3–4 weeks instead of a few days. You can own each business only once, and the auto manager costs 300,000 and only collects for players who played in the last 48 hours.
+- **Crates:** coin pouches in crates are much smaller (legendary 60k–200k, epic 15k–45k, seasonal 20k–60k, rare 3k–9k, common 500–1,500); item drops are unchanged. Epic and legendary crates are cheaper in the shop (200k and 1M). Crates no longer appear in daily deals, and the black market no longer sells legendary crates below the shop price.
+- **Season:** season prizes are now 250k / 125k / 50k / 20k. The free track gives common, rare and epic crates; the premium pass costs 250,000 and gives fewer high-tier crates, still ending with a legendary crate.
+- **Votes:** a vote pays 1,000 coins; vote crates come on every 5th (common) and 14th (rare) vote.
+- Weekly reward 5,000, monthly reward 15,000. Achievement coin rewards are lower at the higher tiers.
+- The starting casino bet limit is 10,000.
+
+### 🐛 Fixed
+
+- The same stock market news (trading halts) was posted again every ten minutes. A halted stock is no longer halted again for the same move, and news is never posted twice.
+- Sector news is calmer: fewer headlines, no opposite news about the same sector within a few hours, and smaller price jumps.
+- Giveaway wins are now delivered by DM.
+- Overdue loan warnings are kept in your inbox when your DMs are closed.
+
 ## 1.2.1 - 2026-12-17
 
 ### ⚖️ Balance

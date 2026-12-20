@@ -2,6 +2,7 @@ import { reminders, users } from '@mintora/db';
 import { and, eq, lte, sql } from 'drizzle-orm';
 import { getDb } from '../db.js';
 import { DAILY_COOLDOWN } from '../economy/rewards.js';
+import { resolveNotificationPrefs } from '../notifications/prefs.js';
 import { notify } from '../ports/notifier.js';
 import { energyOf, userLocale } from '../users/index.js';
 
@@ -12,10 +13,18 @@ import { energyOf, userLocale } from '../users/index.js';
  */
 export const REMINDER_KINDS = Object.freeze(['daily', 'energy', 'vote']);
 
-export const remindersEnabled = (user) => user?.settings?.reminders === true;
-/** Vote reminders have their own opt-in (toggled in /vote or /settings). */
-export const reminderEnabled = (user, kind) =>
-  kind === 'vote' ? user?.settings?.voteReminders === true : remindersEnabled(user);
+export const remindersEnabled = (user) => {
+  const prefs = resolveNotificationPrefs(user?.settings);
+  return prefs.reminderDaily || prefs.reminderEnergy;
+};
+/** Per-kind reminder opt-in (`daily`, `energy`, `vote`), with legacy fallback. */
+export const reminderEnabled = (user, kind) => {
+  const prefs = resolveNotificationPrefs(user?.settings);
+  if (kind === 'daily') return prefs.reminderDaily;
+  if (kind === 'energy') return prefs.reminderEnergy;
+  if (kind === 'vote') return prefs.reminderVote;
+  return false;
+};
 
 export async function scheduleReminder(executor, userId, kind, dueAt, meta = {}) {
   if (!REMINDER_KINDS.includes(kind) || !dueAt) return null;
@@ -78,6 +87,7 @@ export async function sendDueReminders({ db = getDb(), now = new Date(), limit =
       locale: userLocale(user),
       kind: reminder.kind,
       meta: reminder.meta,
+      _settings: user.settings,
     });
     if (result.delivered !== false) sent++;
   }

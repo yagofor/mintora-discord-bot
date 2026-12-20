@@ -14,7 +14,7 @@ import { addItem, countItem, getItem } from './index.js';
 export const CRATE_LOOT = Object.freeze({
   common: {
     drops: [1, 2],
-    coins: [600, 2_500],
+    coins: [500, 1_500],
     pool: [
       { item: 'bread', qty: [1, 3], weight: 12 },
       { item: 'coffee_cup', qty: [1, 2], weight: 10 },
@@ -30,7 +30,7 @@ export const CRATE_LOOT = Object.freeze({
   },
   rare: {
     drops: [2, 3],
-    coins: [6_000, 22_000],
+    coins: [3_000, 9_000],
     pool: [
       { item: 'pizza', qty: [1, 3], weight: 10 },
       { item: 'energy_potion', qty: [1, 2], weight: 10 },
@@ -46,7 +46,7 @@ export const CRATE_LOOT = Object.freeze({
   },
   epic: {
     drops: [2, 4],
-    coins: [40_000, 140_000],
+    coins: [15_000, 45_000],
     pool: [
       { item: 'sushi', qty: [2, 4], weight: 10 },
       { item: 'xp_boost', qty: [1, 2], weight: 8 },
@@ -61,7 +61,7 @@ export const CRATE_LOOT = Object.freeze({
   },
   legendary: {
     drops: [3, 4],
-    coins: [250_000, 900_000],
+    coins: [60_000, 200_000],
     pool: [
       { item: 'golden_feast', qty: [1, 2], weight: 8 },
       { item: 'luck_potion', qty: [1, 2], weight: 8 },
@@ -75,7 +75,7 @@ export const CRATE_LOOT = Object.freeze({
   },
   seasonal: {
     drops: [2, 3],
-    coins: [60_000, 200_000],
+    coins: [20_000, 60_000],
     pool: [
       { item: 'xp_boost', qty: [1, 2], weight: 10 },
       { item: 'work_boost', qty: [1, 2], weight: 8 },

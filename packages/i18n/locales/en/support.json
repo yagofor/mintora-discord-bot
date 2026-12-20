@@ -243,6 +243,8 @@
     "left": "You left the giveaway.",
     "rerolled": "New winner(s): {{users}}",
     "congrats": "🎉 Congratulations {{users}} — you won **{{title}}**! The prize is already in your wallet.",
+    "notify_title": "You won a giveaway!",
+    "notify": "You won **{{title}}** — your prize has been delivered.",
     "started": "Giveaway #{{id}} started.",
     "ended_manual": "Giveaway ended with {{count}} winner(s).",
     "titles": {

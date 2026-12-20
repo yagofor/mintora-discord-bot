@@ -11,6 +11,42 @@
   "passive": "Mode passif",
   "passive_hint": "Le mode passif te protège des vols, mais tu ne peux pas voler les autres. Changer de mode a un délai de 24 h.",
   "passive_locked": "tu pourras changer à nouveau {{when}}",
+  "tabs": {
+    "general": "Général",
+    "notifications": "Notifications"
+  },
+  "notifications_summary": "{{enabled}}/{{total}} activées",
+  "notifications": {
+    "placeholder": "Choisis les notifications par MP à recevoir…",
+    "events_heading": "Notifications d'événements",
+    "reminders_heading": "Rappels",
+    "moderation_note": "Les MP de modération (bannissements, appels) ne peuvent pas être désactivés. Les événements importants coupés restent visibles dans ta boîte.",
+    "presets": {
+      "all": "Tout activer",
+      "essential": "Essentiel uniquement",
+      "none": "Tout couper"
+    },
+    "categories": {
+      "transfers": "Virements",
+      "banking": "Banque et impôts",
+      "crime": "Crime et vols",
+      "markets": "Marchés et bourse",
+      "rewards": "Récompenses et concours",
+      "reminderDaily": "Récompense quotidienne",
+      "reminderEnergy": "Énergie pleine",
+      "reminderVote": "Rappel de vote"
+    },
+    "desc": {
+      "transfers": "Quand quelqu'un t'envoie de l'argent",
+      "banking": "Dépôts arrivés à terme, prêts en retard et impôt sur la fortune",
+      "crime": "Quand quelqu'un essaie de te voler",
+      "markets": "Ventes aux enchères, introductions en bourse et contrats",
+      "rewards": "Prix de saison, loterie, parrainages, concours et votes",
+      "reminderDaily": "Me prévenir quand ma récompense quotidienne est prête",
+      "reminderEnergy": "Me prévenir quand mon énergie est pleine",
+      "reminderVote": "Me prévenir quand je peux voter à nouveau"
+    }
+  },
   "server": {
     "title": "Paramètres du serveur",
     "language": "Langue par défaut",

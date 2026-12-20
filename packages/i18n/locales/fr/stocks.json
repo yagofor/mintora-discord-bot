@@ -18,7 +18,19 @@
     "title": "Bourse",
     "subtitle": "Les cours réagissent à l'actualité, au cycle économique et à l'activité réelle des joueurs",
     "choose": "Ouvrir une action…",
-    "hint": "Les actions minières montent quand les joueurs minent beaucoup, l'alimentaire quand ils mangent — le marché reflète l'économie réelle."
+    "hint": "Les actions minières montent quand les joueurs minent beaucoup, l'alimentaire quand ils mangent — le marché reflète l'économie réelle.",
+    "tabs": {
+      "all": "Toutes",
+      "production": "Production",
+      "services": "Services",
+      "mine": "Mes actions"
+    },
+    "page": "Page {{page}}/{{pages}}",
+    "top_up": "Plus forte hausse",
+    "top_down": "Plus forte baisse",
+    "mine_value": "Portefeuille : **{{amount}}** ({{pnl}})",
+    "board_hint": "Choisis une action pour négocier ou voir son graphique. Les cours réagissent à l'actualité et à l'activité réelle.",
+    "halted_short": "Suspendue"
   },
   "view": {
     "chart_24h": "Dernières 24 heures",
