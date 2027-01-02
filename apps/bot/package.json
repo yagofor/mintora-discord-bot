@@ -16,7 +16,7 @@
     "@mintora/db": "workspace:*",
     "@mintora/discord-ui": "workspace:*",
     "@mintora/i18n": "workspace:*",
-    "discord.js": "14.28.1",
+    "discord.js": "14.29.0",
     "drizzle-orm": "0.45.4",
     "nanoid": "6.0.2"
   }
